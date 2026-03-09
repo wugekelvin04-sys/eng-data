@@ -1,0 +1,52 @@
+[
+  {
+    "id": "beginner",
+    "name": "入门必备",
+    "level": "入门",
+    "icon": "🌱",
+    "color": "#4A90E2",
+    "description": "200句日常地道美式表达",
+    "idStart": 1,
+    "idEnd": 200
+  },
+  {
+    "id": "advanced",
+    "name": "进阶突破",
+    "level": "进阶",
+    "icon": "🚀",
+    "color": "#7B5EA7",
+    "description": "500句复杂地道表达，挑战更高水平",
+    "idStart": 201,
+    "idEnd": 700
+  },
+  {
+    "id": "travel",
+    "name": "旅行场景",
+    "level": "场景",
+    "icon": "✈️",
+    "color": "#FF7A00",
+    "description": "200句旅行必备英语",
+    "idStart": 701,
+    "idEnd": 900
+  },
+  {
+    "id": "restaurant",
+    "name": "餐厅场景",
+    "level": "场景",
+    "icon": "🍽️",
+    "color": "#52C41A",
+    "description": "200句餐厅点餐英语",
+    "idStart": 901,
+    "idEnd": 1100
+  },
+  {
+    "id": "social",
+    "name": "社交场景",
+    "level": "场景",
+    "icon": "🎉",
+    "color": "#F759AB",
+    "description": "200句社交派对英语",
+    "idStart": 1101,
+    "idEnd": 1300
+  }
+]
