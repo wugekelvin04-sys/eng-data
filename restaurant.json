@@ -1,0 +1,6867 @@
+[
+  {
+    "id": 901,
+    "text": "Can we get a table for four, please?",
+    "translation": "我们能要一张四人桌吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can we get a table for four, please?",
+          true
+        ],
+        [
+          "B",
+          "Of course! Right this way.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Welcome! Do you have a reservation?",
+          false
+        ],
+        [
+          "B",
+          "No, we don't. Can we get a table for four, please?",
+          true
+        ],
+        [
+          "A",
+          "Sure, give me just a moment.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 902,
+    "text": "Do you have a reservation?",
+    "translation": "您有预订吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Good evening! Do you have a reservation?",
+          true
+        ],
+        [
+          "B",
+          "Yes, under the name Johnson, party of two.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Hi there, table for three?",
+          false
+        ],
+        [
+          "B",
+          "Yes, please.",
+          false
+        ],
+        [
+          "A",
+          "Do you have a reservation?",
+          true
+        ],
+        [
+          "B",
+          "No, we just walked in.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 903,
+    "text": "I'd like to make a reservation for Saturday night.",
+    "translation": "我想预订周六晚上的位子。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like to make a reservation for Saturday night.",
+          true
+        ],
+        [
+          "B",
+          "Of course! What time and how many guests?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Thank you for calling. How can I help you?",
+          false
+        ],
+        [
+          "B",
+          "Hi, I'd like to make a reservation for Saturday night around 7.",
+          true
+        ],
+        [
+          "A",
+          "We have availability at 7:15 — does that work?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 904,
+    "text": "Could we see the menu, please?",
+    "translation": "我们能看菜单吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could we see the menu, please?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, here you go. I'll be back in a few minutes.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Welcome! Can I get you some water to start?",
+          false
+        ],
+        [
+          "B",
+          "Yes, please. And could we see the menu, please?",
+          true
+        ],
+        [
+          "A",
+          "Of course!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 905,
+    "text": "What do you recommend?",
+    "translation": "您推荐什么？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What do you recommend?",
+          true
+        ],
+        [
+          "B",
+          "The grilled salmon is really popular tonight. I'd go with that.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you ready to order, or do you need a minute?",
+          false
+        ],
+        [
+          "B",
+          "I think I'm ready. What do you recommend?",
+          true
+        ],
+        [
+          "A",
+          "Honestly, the short rib is incredible — best thing on the menu.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 906,
+    "text": "What's the soup of the day?",
+    "translation": "今日例汤是什么？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's the soup of the day?",
+          true
+        ],
+        [
+          "B",
+          "It's a roasted tomato bisque — really good on a cold night.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I start you off with something?",
+          false
+        ],
+        [
+          "B",
+          "What's the soup of the day?",
+          true
+        ],
+        [
+          "A",
+          "French onion with a gruyère crust.",
+          false
+        ],
+        [
+          "B",
+          "Perfect, I'll have that.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 907,
+    "text": "I'll have the salmon, please.",
+    "translation": "我要三文鱼，谢谢。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What can I get for you tonight?",
+          false
+        ],
+        [
+          "B",
+          "I'll have the salmon, please.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "And for your entrée?",
+          false
+        ],
+        [
+          "B",
+          "I'll have the salmon, please. Is it wild-caught?",
+          true
+        ],
+        [
+          "A",
+          "It is — Pacific salmon, comes with roasted asparagus.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 908,
+    "text": "Can I substitute the fries for a salad?",
+    "translation": "我可以把薯条换成沙拉吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I substitute the fries for a salad?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, no problem at all.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The burger comes with fries and a pickle.",
+          false
+        ],
+        [
+          "B",
+          "Can I substitute the fries for a salad?",
+          true
+        ],
+        [
+          "A",
+          "Sure, house or Caesar?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 909,
+    "text": "How would you like your steak cooked?",
+    "translation": "您的牛排要几分熟？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How would you like your steak cooked?",
+          true
+        ],
+        [
+          "B",
+          "Medium rare, please.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Great choice! How would you like your steak cooked?",
+          true
+        ],
+        [
+          "B",
+          "Can I do medium? Not too pink, but not dry either.",
+          false
+        ],
+        [
+          "A",
+          "Perfect, that's exactly how the chef recommends it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 910,
+    "text": "Medium rare, please.",
+    "translation": "请来三分熟。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "And how would you like that cooked?",
+          false
+        ],
+        [
+          "B",
+          "Medium rare, please.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "How would you like your steak?",
+          false
+        ],
+        [
+          "B",
+          "Medium rare, please — nice and pink in the center.",
+          true
+        ],
+        [
+          "A",
+          "You got it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 911,
+    "text": "Is the pasta made fresh here?",
+    "translation": "这里的意大利面是新鲜制作的吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is the pasta made fresh here?",
+          true
+        ],
+        [
+          "B",
+          "Yes! Our pasta is made in-house every morning.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm deciding between the pasta and the risotto.",
+          false
+        ],
+        [
+          "B",
+          "Both are great. Is the pasta made fresh here?",
+          true
+        ],
+        [
+          "A",
+          "It is — hand-rolled daily.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 912,
+    "text": "What comes with the entrée?",
+    "translation": "主菜配什么？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What comes with the entrée?",
+          true
+        ],
+        [
+          "B",
+          "It comes with your choice of soup or salad, and a side dish.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll go with the roasted chicken.",
+          false
+        ],
+        [
+          "B",
+          "Excellent choice. What comes with the entrée?",
+          true
+        ],
+        [
+          "A",
+          "It's served with mashed potatoes and seasonal vegetables.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 913,
+    "text": "I'd like to start with the Caesar salad.",
+    "translation": "我想先点一份凯撒沙拉。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I take your starter order?",
+          false
+        ],
+        [
+          "B",
+          "I'd like to start with the Caesar salad.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you ready to order?",
+          false
+        ],
+        [
+          "B",
+          "I'd like to start with the Caesar salad, and then the pasta for my main.",
+          true
+        ],
+        [
+          "A",
+          "Great, I'll put that in.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 914,
+    "text": "Can we get some bread for the table?",
+    "translation": "能给我们桌子上来些面包吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can we get some bread for the table?",
+          true
+        ],
+        [
+          "B",
+          "Of course! I'll bring some right out.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "While you're looking over the menu, can we get some bread for the table?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, coming right up.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 915,
+    "text": "I'll have whatever she's having.",
+    "translation": "我要和她点的一样。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "And what about you, sir?",
+          false
+        ],
+        [
+          "B",
+          "Honestly, I'll have whatever she's having.",
+          true
+        ],
+        [
+          "A",
+          "Two salmon, coming up!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The risotto is excellent tonight.",
+          false
+        ],
+        [
+          "B",
+          "It really is. You know what, I'll have whatever she's having.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 916,
+    "text": "What are today's specials?",
+    "translation": "今天有什么特别推荐？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What are today's specials?",
+          true
+        ],
+        [
+          "B",
+          "We have a pan-seared halibut and a dry-aged ribeye tonight.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Before I look at the menu — what are today's specials?",
+          true
+        ],
+        [
+          "B",
+          "Great question. The chef is doing a short rib with truffle polenta. It's been selling out fast.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 917,
+    "text": "Do you have a kids' menu?",
+    "translation": "你们有儿童菜单吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have a kids' menu?",
+          true
+        ],
+        [
+          "B",
+          "We do! It's on the back of the menu — mac and cheese, chicken tenders, that sort of thing.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We have a 6-year-old with us. Do you have a kids' menu?",
+          true
+        ],
+        [
+          "B",
+          "Of course, let me grab one for you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 918,
+    "text": "Can I get extra sauce on the side?",
+    "translation": "能另外给我多加一些酱汁吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get extra sauce on the side?",
+          true
+        ],
+        [
+          "B",
+          "Of course, no problem.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Anything else I can get for you?",
+          false
+        ],
+        [
+          "B",
+          "Actually, can I get extra sauce on the side? I love the chimichurri.",
+          true
+        ],
+        [
+          "A",
+          "Sure thing, I'll bring a ramekin.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 919,
+    "text": "I'd like to add a fried egg to my burger.",
+    "translation": "我想在汉堡上加一个煎蛋。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Any modifications to your burger?",
+          false
+        ],
+        [
+          "B",
+          "Yes, I'd like to add a fried egg to my burger, please.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd like to add a fried egg to my burger.",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — is a sunny side up okay?",
+          false
+        ],
+        [
+          "A",
+          "Perfect.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 920,
+    "text": "Is the chicken grilled or fried?",
+    "translation": "这道鸡肉是烤的还是炸的？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is the chicken grilled or fried?",
+          true
+        ],
+        [
+          "B",
+          "It's grilled — marinated in lemon and herbs.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm thinking about the chicken sandwich.",
+          false
+        ],
+        [
+          "B",
+          "Good choice! Is the chicken grilled or fried?",
+          true
+        ],
+        [
+          "A",
+          "Fried, but we can do grilled on request.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 921,
+    "text": "What's in the house dressing?",
+    "translation": "招牌酱汁里面有什么？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's in the house dressing?",
+          true
+        ],
+        [
+          "B",
+          "It's a lemon-herb vinaigrette with a little garlic and Dijon.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have a mustard allergy. What's in the house dressing?",
+          true
+        ],
+        [
+          "B",
+          "It does have a touch of Dijon, so I'd recommend the olive oil and balsamic instead.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 922,
+    "text": "I'd like dressing on the side.",
+    "translation": "酱汁请单独放一边。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What dressing would you like on your salad?",
+          false
+        ],
+        [
+          "B",
+          "Ranch, please — and I'd like dressing on the side.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd like dressing on the side, please.",
+          true
+        ],
+        [
+          "B",
+          "Of course. Any particular dressing?",
+          false
+        ],
+        [
+          "A",
+          "Balsamic vinaigrette.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 923,
+    "text": "Can we order a bottle of wine?",
+    "translation": "我们能点一瓶葡萄酒吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can we order a bottle of wine?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely! Can I show you our wine list?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can we order a bottle of wine to share?",
+          true
+        ],
+        [
+          "B",
+          "Of course. Are you thinking red or white?",
+          false
+        ],
+        [
+          "A",
+          "Something red that goes well with red meat.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 924,
+    "text": "Do you have any craft beers on tap?",
+    "translation": "你们有生啤精酿吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have any craft beers on tap?",
+          true
+        ],
+        [
+          "B",
+          "Yes! We have six rotating taps — all local breweries.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What can I get you to drink?",
+          false
+        ],
+        [
+          "B",
+          "Do you have any craft beers on tap?",
+          true
+        ],
+        [
+          "A",
+          "We have an IPA, a stout, and a wheat ale right now.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 925,
+    "text": "I'll just have water for now.",
+    "translation": "我现在就喝水就好了。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What can I get you to drink?",
+          false
+        ],
+        [
+          "B",
+          "I'll just have water for now.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I start you with something from the bar?",
+          false
+        ],
+        [
+          "B",
+          "I'll just have water for now — still, please.",
+          true
+        ],
+        [
+          "A",
+          "Of course.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 926,
+    "text": "Can I get a refill on my coffee?",
+    "translation": "我的咖啡能续杯吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get a refill on my coffee?",
+          true
+        ],
+        [
+          "B",
+          "Of course! I'll be right back with the pot.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there anything else I can bring you?",
+          false
+        ],
+        [
+          "B",
+          "Can I get a refill on my coffee? It's great.",
+          true
+        ],
+        [
+          "A",
+          "Coming right up!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 927,
+    "text": "Is the lobster bisque very spicy?",
+    "translation": "龙虾浓汤辣吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is the lobster bisque very spicy?",
+          true
+        ],
+        [
+          "B",
+          "Not at all — it's creamy and mild with a hint of sherry.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd recommend the lobster bisque as a starter.",
+          false
+        ],
+        [
+          "B",
+          "Is the lobster bisque very spicy?",
+          true
+        ],
+        [
+          "A",
+          "No, it's actually quite rich and smooth. Very crowd-pleasing.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 928,
+    "text": "We're ready to order.",
+    "translation": "我们准备好点餐了。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We're ready to order.",
+          true
+        ],
+        [
+          "B",
+          "Great! I'll be right with you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Take your time — no rush.",
+          false
+        ],
+        [
+          "B",
+          "Actually, we're ready to order whenever you are.",
+          true
+        ],
+        [
+          "A",
+          "Perfect, what can I get for you?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 929,
+    "text": "Could we have a few more minutes to decide?",
+    "translation": "我们能再多几分钟考虑吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you ready to order?",
+          false
+        ],
+        [
+          "B",
+          "Could we have a few more minutes to decide?",
+          true
+        ],
+        [
+          "A",
+          "Of course, take your time.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Everything looks so good. Could we have a few more minutes to decide?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, I'll check back shortly.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 930,
+    "text": "Do you do half portions?",
+    "translation": "你们有半份的吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you do half portions?",
+          true
+        ],
+        [
+          "B",
+          "We do for the pasta dishes — just let us know.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The entrées look a little big for me. Do you do half portions?",
+          true
+        ],
+        [
+          "B",
+          "We can do a smaller size for most dishes. I'll check with the kitchen.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 931,
+    "text": "What size pizzas do you have?",
+    "translation": "你们有什么尺寸的披萨？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What size pizzas do you have?",
+          true
+        ],
+        [
+          "B",
+          "We have personal, medium, and large.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We're a group of five — what size pizzas do you have?",
+          true
+        ],
+        [
+          "B",
+          "We do 12-inch and 16-inch. Two larges should be plenty.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 932,
+    "text": "Can I customize my order?",
+    "translation": "我可以定制我的点餐吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I customize my order?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — just tell me what you'd like to change.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have some preferences. Can I customize my order?",
+          true
+        ],
+        [
+          "B",
+          "Of course! We're happy to accommodate where we can.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 933,
+    "text": "I'd like the combo meal, please.",
+    "translation": "我要套餐，谢谢。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What can I get for you?",
+          false
+        ],
+        [
+          "B",
+          "I'd like the combo meal, please — the number three.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd like the combo meal, please.",
+          true
+        ],
+        [
+          "B",
+          "Great choice. What would you like to drink with that?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 934,
+    "text": "Do you have seasonal dishes right now?",
+    "translation": "你们现在有时令菜肴吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have seasonal dishes right now?",
+          true
+        ],
+        [
+          "B",
+          "Yes! We have a butternut squash risotto that's only on in the fall.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you have seasonal dishes right now?",
+          true
+        ],
+        [
+          "B",
+          "We do — the asparagus tart and a spring pea soup are both on this week.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 935,
+    "text": "Could I try a sample of the wine?",
+    "translation": "我可以试喝一点葡萄酒吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could I try a sample of the wine before committing to a bottle?",
+          true
+        ],
+        [
+          "B",
+          "Of course! Which one were you interested in?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm torn between the Pinot and the Cab. Could I try a sample of the wine?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, I'll bring you a taste of each.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 936,
+    "text": "I'd like to see the dessert menu.",
+    "translation": "我想看看甜点菜单。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get you anything else?",
+          false
+        ],
+        [
+          "B",
+          "I'd like to see the dessert menu, please.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Was everything to your liking tonight?",
+          false
+        ],
+        [
+          "B",
+          "Yes, wonderful! I'd like to see the dessert menu.",
+          true
+        ],
+        [
+          "A",
+          "Of course, I'll grab one right now.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 937,
+    "text": "What's your most popular dish?",
+    "translation": "你们最受欢迎的菜是什么？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's your most popular dish?",
+          true
+        ],
+        [
+          "B",
+          "Hands down, the braised short rib. We sell out of it almost every night.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I've never been here before. What's your most popular dish?",
+          true
+        ],
+        [
+          "B",
+          "The truffle pasta is a fan favorite — definitely worth trying.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 938,
+    "text": "Is the burger served with anything?",
+    "translation": "汉堡附带什么吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is the burger served with anything?",
+          true
+        ],
+        [
+          "B",
+          "It comes with fries and a house pickle.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll do the classic burger.",
+          false
+        ],
+        [
+          "B",
+          "Great! Is the burger served with anything, or do I need to add sides?",
+          true
+        ],
+        [
+          "A",
+          "It comes with fries included.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 939,
+    "text": "I'll try the chef's tasting menu.",
+    "translation": "我要试试主厨品尝套餐。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Have you decided?",
+          false
+        ],
+        [
+          "B",
+          "I'll try the chef's tasting menu — I've heard great things.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll try the chef's tasting menu, please.",
+          true
+        ],
+        [
+          "B",
+          "Excellent! It's seven courses tonight. Any dietary restrictions I should note?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 940,
+    "text": "Can I get that to go?",
+    "translation": "我能打包带走吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get that to go?",
+          true
+        ],
+        [
+          "B",
+          "Of course, I'll have the kitchen box it up.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I realized I'm running short on time. Can I get that to go?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, I'll pack everything up for you right away.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 941,
+    "text": "Is this dish very filling?",
+    "translation": "这道菜分量很足吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is this dish very filling?",
+          true
+        ],
+        [
+          "B",
+          "It's a pretty generous portion — most people are satisfied with just the entrée.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm not super hungry. Is this dish very filling?",
+          true
+        ],
+        [
+          "B",
+          "The pasta is on the lighter side, but the lamb shank is quite hearty.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 942,
+    "text": "We'll share the appetizer.",
+    "translation": "我们要共享一份开胃菜。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you getting a starter?",
+          false
+        ],
+        [
+          "B",
+          "We'll share the appetizer — the calamari looks good.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "We'll share the appetizer, and then we each have our own entrée.",
+          true
+        ],
+        [
+          "B",
+          "Perfect, I'll bring the bruschetta out first then.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 943,
+    "text": "Can you hold the onions?",
+    "translation": "能不放洋葱吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you hold the onions on my sandwich?",
+          true
+        ],
+        [
+          "B",
+          "No problem at all.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any modifications to your burger?",
+          false
+        ],
+        [
+          "B",
+          "Can you hold the onions? I just don't love them.",
+          true
+        ],
+        [
+          "A",
+          "Sure, I'll make a note.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 944,
+    "text": "I'd like extra cheese, please.",
+    "translation": "请多加一些芝士。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Any changes to your order?",
+          false
+        ],
+        [
+          "B",
+          "I'd like extra cheese, please.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd like extra cheese on the pizza, please.",
+          true
+        ],
+        [
+          "B",
+          "You got it — we'll pile it on.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 945,
+    "text": "How long will the wait be?",
+    "translation": "需要等多长时间？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How long will the wait be?",
+          true
+        ],
+        [
+          "B",
+          "About 20 to 25 minutes for a table, I'm afraid.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We don't have a reservation. How long will the wait be?",
+          true
+        ],
+        [
+          "B",
+          "It's pretty busy tonight — probably about half an hour.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 946,
+    "text": "We'd like to sit by the window.",
+    "translation": "我们想坐在窗边。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We'd like to sit by the window, if possible.",
+          true
+        ],
+        [
+          "B",
+          "Let me see what's available — follow me.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any preference on seating?",
+          false
+        ],
+        [
+          "B",
+          "We'd like to sit by the window.",
+          true
+        ],
+        [
+          "A",
+          "I have a great spot opening up in just a minute.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 947,
+    "text": "Is there a tasting flight for the cocktails?",
+    "translation": "鸡尾酒有品鉴套组吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a tasting flight for the cocktails?",
+          true
+        ],
+        [
+          "B",
+          "We don't do cocktail flights, but our happy hour sampler has three mini drinks.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "This cocktail menu is incredible. Is there a tasting flight for the cocktails?",
+          true
+        ],
+        [
+          "B",
+          "We actually just started offering one — four minis for $22.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 948,
+    "text": "Can you make that dish without cream?",
+    "translation": "这道菜能不放奶油吗？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you make that dish without cream?",
+          true
+        ],
+        [
+          "B",
+          "I'll check with the kitchen, but I believe we can use olive oil instead.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm dairy-free. Can you make that dish without cream?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — the chef can substitute coconut cream for you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 949,
+    "text": "I'd like to order an appetizer and an entrée.",
+    "translation": "我想点一道开胃菜和一道主菜。",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Ready to order?",
+          false
+        ],
+        [
+          "B",
+          "Yes — I'd like to order an appetizer and an entrée.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd like to order an appetizer and an entrée, but no dessert tonight.",
+          true
+        ],
+        [
+          "B",
+          "Of course! What were you thinking for starters?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 950,
+    "text": "What's the catch of the day?",
+    "translation": "今天的特供鱼是什么？",
+    "category": "点餐菜单",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's the catch of the day?",
+          true
+        ],
+        [
+          "B",
+          "It's a beautiful sea bass, pan-seared with capers and lemon butter.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm a big seafood fan. What's the catch of the day?",
+          true
+        ],
+        [
+          "B",
+          "Wild halibut, comes with roasted fingerlings and a citrus glaze.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 951,
+    "text": "I'm allergic to shellfish.",
+    "translation": "我对贝类过敏。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Before you order, any allergies I should know about?",
+          false
+        ],
+        [
+          "B",
+          "Yes — I'm allergic to shellfish.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "The seafood platter comes with shrimp, scallops, and clams.",
+          false
+        ],
+        [
+          "B",
+          "I'm allergic to shellfish, so I'll have to skip that one.",
+          true
+        ],
+        [
+          "A",
+          "Noted — let me suggest something else.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 952,
+    "text": "Does this dish contain any nuts?",
+    "translation": "这道菜含有坚果吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Does this dish contain any nuts?",
+          true
+        ],
+        [
+          "B",
+          "Let me check — the pesto does have pine nuts in it.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My daughter has a nut allergy. Does this dish contain any nuts?",
+          true
+        ],
+        [
+          "B",
+          "I'll confirm with the kitchen, but I believe this one is nut-free.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 953,
+    "text": "I'm lactose intolerant.",
+    "translation": "我有乳糖不耐症。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Any dietary needs before I take your order?",
+          false
+        ],
+        [
+          "B",
+          "Yes — I'm lactose intolerant, so I need to avoid dairy.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "The pasta comes in a cream sauce.",
+          false
+        ],
+        [
+          "B",
+          "I'm lactose intolerant — is there a way to make it without the cream?",
+          true
+        ],
+        [
+          "A",
+          "We can do a marinara base instead.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 954,
+    "text": "Is there a gluten-free menu?",
+    "translation": "你们有无麸质菜单吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a gluten-free menu?",
+          true
+        ],
+        [
+          "B",
+          "Yes, we have a dedicated GF menu — let me grab one for you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have celiac disease. Is there a gluten-free menu?",
+          true
+        ],
+        [
+          "B",
+          "We do, and our kitchen takes cross-contamination seriously.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 955,
+    "text": "I'm vegan — no animal products at all.",
+    "translation": "我是纯素食者——不吃任何动物制品。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm vegan — no animal products at all.",
+          true
+        ],
+        [
+          "B",
+          "Got it. I can point out all the vegan options on our menu.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any restrictions I should know about?",
+          false
+        ],
+        [
+          "B",
+          "I'm vegan — no animal products at all, including honey.",
+          true
+        ],
+        [
+          "A",
+          "Understood, I'll make sure the kitchen is aware.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 956,
+    "text": "I'm vegetarian, so no meat please.",
+    "translation": "我是素食者，请不要放肉。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm vegetarian, so no meat please.",
+          true
+        ],
+        [
+          "B",
+          "Of course. We have several great vegetarian options tonight.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Does the risotto have any meat in it?",
+          false
+        ],
+        [
+          "B",
+          "It has pancetta — I'm vegetarian, so no meat please.",
+          true
+        ],
+        [
+          "A",
+          "We can absolutely make it without.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 957,
+    "text": "I keep kosher.",
+    "translation": "我遵守犹太饮食规定。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I keep kosher, so I need to be careful about what I order.",
+          true
+        ],
+        [
+          "B",
+          "I appreciate you letting me know. Let me get the manager to help you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any dietary restrictions?",
+          false
+        ],
+        [
+          "B",
+          "I keep kosher — is there anything on the menu that works?",
+          true
+        ],
+        [
+          "A",
+          "Let me check with the kitchen and see what we can do.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 958,
+    "text": "I don't eat pork for religious reasons.",
+    "translation": "出于宗教原因我不吃猪肉。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I don't eat pork for religious reasons — is the sausage in this pork?",
+          true
+        ],
+        [
+          "B",
+          "It is. We can substitute chicken sausage if you'd like.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Does the pasta sauce contain any meat?",
+          false
+        ],
+        [
+          "B",
+          "It has pancetta, which is pork-based.",
+          false
+        ],
+        [
+          "A",
+          "I don't eat pork for religious reasons, so I'll need a different option.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 959,
+    "text": "Does this have any dairy in it?",
+    "translation": "这里面有奶制品吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Does this have any dairy in it?",
+          true
+        ],
+        [
+          "B",
+          "The sauce does have butter — let me ask if they can leave it out.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm dairy-free. Does this have any dairy in it?",
+          true
+        ],
+        [
+          "B",
+          "I'll check with the kitchen. The bread might have butter on it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 960,
+    "text": "I have a severe peanut allergy.",
+    "translation": "我对花生有严重过敏。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I have a severe peanut allergy — please let the kitchen know.",
+          true
+        ],
+        [
+          "B",
+          "Absolutely. I'll flag it right now.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Before I order, I have a severe peanut allergy.",
+          true
+        ],
+        [
+          "B",
+          "Thank you for telling us. I'll inform the chef immediately so they can take precautions.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 961,
+    "text": "Can you make this dish without gluten?",
+    "translation": "这道菜能不含麸质吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you make this dish without gluten?",
+          true
+        ],
+        [
+          "B",
+          "The pasta can be swapped for a gluten-free version, yes.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have celiac. Can you make this dish without gluten?",
+          true
+        ],
+        [
+          "B",
+          "I'll check with the chef — we do have GF alternatives for several items.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 962,
+    "text": "Is there any MSG in the food?",
+    "translation": "食物里有味精吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there any MSG in the food?",
+          true
+        ],
+        [
+          "B",
+          "We don't add MSG to anything — all our seasonings are natural.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there any MSG in the food? I tend to get headaches from it.",
+          true
+        ],
+        [
+          "B",
+          "None of our dishes use MSG. You should be fine.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 963,
+    "text": "I'm on a low-sodium diet.",
+    "translation": "我在进行低钠饮食。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm on a low-sodium diet — is the chef able to go easy on the salt?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, just remind me and I'll put a note on your ticket.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any dietary concerns?",
+          false
+        ],
+        [
+          "B",
+          "I'm on a low-sodium diet due to blood pressure issues.",
+          true
+        ],
+        [
+          "A",
+          "Understood. I'd suggest the grilled fish — it's naturally lower in sodium.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 964,
+    "text": "Can I get this without the sauce?",
+    "translation": "这道菜能不加酱汁吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get this without the sauce?",
+          true
+        ],
+        [
+          "B",
+          "Of course — I'll let the kitchen know.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm watching my calories. Can I get this without the sauce?",
+          true
+        ],
+        [
+          "B",
+          "No problem. Would you like olive oil and lemon on the side instead?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 965,
+    "text": "Does the chef use a shared fryer?",
+    "translation": "厨师用的是共用炸锅吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Does the chef use a shared fryer?",
+          true
+        ],
+        [
+          "B",
+          "Yes, everything fried goes through the same fryer.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have a shellfish allergy. Does the chef use a shared fryer?",
+          true
+        ],
+        [
+          "B",
+          "We do use one shared fryer, so cross-contamination is possible. I'd recommend avoiding fried items.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 966,
+    "text": "I need to avoid raw fish.",
+    "translation": "我需要避免吃生鱼。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I need to avoid raw fish — is there anything on the sushi menu that's cooked?",
+          true
+        ],
+        [
+          "B",
+          "Yes, we have shrimp tempura rolls and fully cooked options.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you interested in our sashimi platter?",
+          false
+        ],
+        [
+          "B",
+          "I need to avoid raw fish for health reasons.",
+          true
+        ],
+        [
+          "A",
+          "No problem — our kitchen can prepare everything cooked for you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 967,
+    "text": "Can I see the ingredients list?",
+    "translation": "我可以看配料表吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I see the ingredients list for this dish?",
+          true
+        ],
+        [
+          "B",
+          "I'll ask the kitchen — they should be able to print one for you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have multiple allergies. Can I see the ingredients list?",
+          true
+        ],
+        [
+          "B",
+          "Of course — let me get the chef to come out and speak with you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 968,
+    "text": "Is the soup made with a meat broth?",
+    "translation": "这道汤是用肉汤做的吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is the soup made with a meat broth?",
+          true
+        ],
+        [
+          "B",
+          "Yes, it's a beef stock base.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm vegetarian. Is the soup made with a meat broth?",
+          true
+        ],
+        [
+          "B",
+          "The vegetable minestrone is entirely plant-based.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 969,
+    "text": "I avoid anything with too much sugar.",
+    "translation": "我避免吃含糖量太高的东西。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I avoid anything with too much sugar — what would you suggest?",
+          true
+        ],
+        [
+          "B",
+          "The grilled fish and the salads are your safest bets tonight.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I ask about the teriyaki sauce?",
+          false
+        ],
+        [
+          "B",
+          "Sure — it has some sweetness to it.",
+          false
+        ],
+        [
+          "A",
+          "I avoid anything with too much sugar, so maybe I'll skip that.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 970,
+    "text": "Are there any hidden allergens in this dish?",
+    "translation": "这道菜里有隐藏的过敏原吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are there any hidden allergens in this dish?",
+          true
+        ],
+        [
+          "B",
+          "The sauce has anchovy paste, which some people aren't expecting.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have several food allergies. Are there any hidden allergens in this dish?",
+          true
+        ],
+        [
+          "B",
+          "Let me get the full ingredient list from the kitchen for you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 971,
+    "text": "Can you prepare my meal in a separate pan?",
+    "translation": "能用单独的锅给我准备食物吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you prepare my meal in a separate pan?",
+          true
+        ],
+        [
+          "B",
+          "I'll absolutely pass that along to the kitchen.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My allergy is pretty serious. Can you prepare my meal in a separate pan?",
+          true
+        ],
+        [
+          "B",
+          "Yes, we can do that. I'll make sure the kitchen uses a clean, dedicated pan.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 972,
+    "text": "I follow a halal diet.",
+    "translation": "我遵守清真饮食。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I follow a halal diet — is the meat here halal-certified?",
+          true
+        ],
+        [
+          "B",
+          "I'm not certain, but let me check with the manager for you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any dietary needs I should know?",
+          false
+        ],
+        [
+          "B",
+          "Yes — I follow a halal diet.",
+          true
+        ],
+        [
+          "A",
+          "I'll find out which dishes meet those requirements for you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 973,
+    "text": "Does the pasta have eggs in it?",
+    "translation": "意大利面里有鸡蛋吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Does the pasta have eggs in it?",
+          true
+        ],
+        [
+          "B",
+          "Our fresh pasta does, yes. The dried pasta doesn't.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm vegan. Does the pasta have eggs in it?",
+          true
+        ],
+        [
+          "B",
+          "The egg-free option is the penne — I'll put that in for you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 974,
+    "text": "I'm trying to eat low-carb.",
+    "translation": "我在尽量低碳水饮食。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm trying to eat low-carb — what would you recommend?",
+          true
+        ],
+        [
+          "B",
+          "The grilled steak with vegetables is a great choice.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm trying to eat low-carb, so I'd like to swap the rice for extra veggies.",
+          true
+        ],
+        [
+          "B",
+          "Not a problem at all — we can do that.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 975,
+    "text": "Can you leave the cheese off?",
+    "translation": "能不放芝士吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you leave the cheese off my burger?",
+          true
+        ],
+        [
+          "B",
+          "Of course — no cheese, got it.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm dairy-free. Can you leave the cheese off?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, I'll make a note on your order.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 976,
+    "text": "I'd like a dairy-free alternative for the cream sauce.",
+    "translation": "我想要奶油酱汁的无乳替代品。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like a dairy-free alternative for the cream sauce, if possible.",
+          true
+        ],
+        [
+          "B",
+          "We can do a cashew cream or a tomato base — which would you prefer?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm lactose intolerant. I'd like a dairy-free alternative for the cream sauce.",
+          true
+        ],
+        [
+          "B",
+          "Our chef can substitute an oat-based cream. It's really delicious.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 977,
+    "text": "My son has a tree nut allergy.",
+    "translation": "我儿子对树坚果过敏。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "My son has a tree nut allergy — is the pesto safe for him?",
+          true
+        ],
+        [
+          "B",
+          "Our pesto has pine nuts, so I'd suggest something else for him.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My son has a tree nut allergy, so we need to be very careful.",
+          true
+        ],
+        [
+          "B",
+          "Absolutely. I'll flag it with the kitchen right away.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 978,
+    "text": "Is this dish suitable for diabetics?",
+    "translation": "这道菜适合糖尿病患者吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is this dish suitable for diabetics?",
+          true
+        ],
+        [
+          "B",
+          "The sauce is quite sweet. I'd recommend asking the kitchen to adjust it.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is this dish suitable for diabetics?",
+          true
+        ],
+        [
+          "B",
+          "The grilled salmon and salad are generally good options — lower carb, no added sugar.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 979,
+    "text": "Can I get extra vegetables instead of the rice?",
+    "translation": "我能用多加蔬菜来替换米饭吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get extra vegetables instead of the rice?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, we can do that.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm watching my carbs. Can I get extra vegetables instead of the rice?",
+          true
+        ],
+        [
+          "B",
+          "Of course — we have roasted broccoli and seasonal squash tonight.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 980,
+    "text": "Does this contain any alcohol?",
+    "translation": "这里面含有酒精吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Does this contain any alcohol?",
+          true
+        ],
+        [
+          "B",
+          "The sauce does have a splash of wine — I can ask the chef to leave it out.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I don't drink alcohol. Does this contain any alcohol?",
+          true
+        ],
+        [
+          "B",
+          "The dessert does have a rum glaze, but everything else should be fine.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 981,
+    "text": "I only eat organic food when possible.",
+    "translation": "我尽可能只吃有机食品。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I only eat organic food when possible — do you source organic produce?",
+          true
+        ],
+        [
+          "B",
+          "Most of our vegetables are from local organic farms.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I only eat organic food when possible. Is the chicken free-range?",
+          true
+        ],
+        [
+          "B",
+          "Yes, all our poultry is free-range and organic.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 982,
+    "text": "Can you make the dish less spicy?",
+    "translation": "能把这道菜做得不那么辣吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you make the dish less spicy?",
+          true
+        ],
+        [
+          "B",
+          "Of course — I'll ask the chef to go light on the chili.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The curry looks amazing but I'm worried about heat. Can you make the dish less spicy?",
+          true
+        ],
+        [
+          "B",
+          "Definitely — we can do mild, medium, or hot. What's your preference?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 983,
+    "text": "I'm very sensitive to spicy food.",
+    "translation": "我对辣食非常敏感。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm very sensitive to spicy food — which dishes should I avoid?",
+          true
+        ],
+        [
+          "B",
+          "The Thai curry and the buffalo chicken are quite spicy. The pasta and salmon are mild.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is the salsa very hot?",
+          false
+        ],
+        [
+          "B",
+          "It has a medium kick.",
+          false
+        ],
+        [
+          "A",
+          "I'm very sensitive to spicy food, so I might skip it.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 984,
+    "text": "Is the oil you cook with soy-based?",
+    "translation": "你们用来烹饪的油是大豆油吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is the oil you cook with soy-based?",
+          true
+        ],
+        [
+          "B",
+          "We mainly use canola oil and olive oil.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have a soy allergy. Is the oil you cook with soy-based?",
+          true
+        ],
+        [
+          "B",
+          "Let me confirm with the kitchen — it may vary by dish.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 985,
+    "text": "I'd prefer a smaller portion.",
+    "translation": "我想要份量小一点的。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd prefer a smaller portion, if that's possible.",
+          true
+        ],
+        [
+          "B",
+          "We can do a half order on most entrées — just let me know which one.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The portions here are huge. I'd prefer a smaller portion.",
+          true
+        ],
+        [
+          "B",
+          "We can box half before we bring it out so you're not tempted to overeat!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 986,
+    "text": "Can you confirm this dish is nut-free?",
+    "translation": "能确认这道菜不含坚果吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you confirm this dish is nut-free?",
+          true
+        ],
+        [
+          "B",
+          "Let me double-check with the kitchen before I put in your order.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My allergy is severe. Can you confirm this dish is nut-free?",
+          true
+        ],
+        [
+          "B",
+          "I'll go ask the chef personally — back in a moment.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 987,
+    "text": "I don't eat anything fried.",
+    "translation": "我不吃任何油炸食品。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I don't eat anything fried — what are my grilled or baked options?",
+          true
+        ],
+        [
+          "B",
+          "The salmon, the chicken breast, and the roasted vegetables are all non-fried.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Would you like the calamari — it's very popular?",
+          false
+        ],
+        [
+          "B",
+          "I don't eat anything fried, so I'll pass on that one.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 988,
+    "text": "My doctor put me on a strict low-fat diet.",
+    "translation": "我的医生让我严格进行低脂饮食。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "My doctor put me on a strict low-fat diet — can you help me find something appropriate?",
+          true
+        ],
+        [
+          "B",
+          "Of course. The steamed fish and the salad with oil on the side are your best bets.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any dietary needs?",
+          false
+        ],
+        [
+          "B",
+          "My doctor put me on a strict low-fat diet, so nothing creamy or buttery for me.",
+          true
+        ],
+        [
+          "A",
+          "Understood — I'll steer you toward the lighter options.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 989,
+    "text": "Can I get almond milk instead of regular milk?",
+    "translation": "我能用杏仁奶代替普通牛奶吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get almond milk instead of regular milk in my latte?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, we have almond, oat, and soy.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm dairy-free. Can I get almond milk instead of regular milk?",
+          true
+        ],
+        [
+          "B",
+          "Of course — almond or oat milk are both available.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 990,
+    "text": "Does the bread contain gluten?",
+    "translation": "面包含有麸质吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Does the bread contain gluten?",
+          true
+        ],
+        [
+          "B",
+          "Yes, our regular bread does. We do have a gluten-free roll option though.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have celiac. Does the bread contain gluten?",
+          true
+        ],
+        [
+          "B",
+          "It does, but I can bring you our GF rolls instead.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 991,
+    "text": "I avoid all processed sugar.",
+    "translation": "我避免一切加工糖。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I avoid all processed sugar — is there anything sweet on the menu that's naturally sweetened?",
+          true
+        ],
+        [
+          "B",
+          "Our fruit sorbet is sweetened only with honey, if that works for you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I avoid all processed sugar, so I have to be careful with sauces and dressings.",
+          true
+        ],
+        [
+          "B",
+          "I'll check the ingredients on a few items for you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 992,
+    "text": "Can this be made with tofu instead of chicken?",
+    "translation": "这道菜能用豆腐代替鸡肉吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can this be made with tofu instead of chicken?",
+          true
+        ],
+        [
+          "B",
+          "Yes, we can substitute firm tofu — it works really well in this dish.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm vegetarian. Can this be made with tofu instead of chicken?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, and we'll marinate it the same way so the flavor is just as good.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 993,
+    "text": "I'm pregnant, so I need to avoid certain foods.",
+    "translation": "我怀孕了，所以我需要避免某些食物。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm pregnant, so I need to avoid certain foods like raw fish and soft cheeses.",
+          true
+        ],
+        [
+          "B",
+          "Of course — I'll make sure everything is fully cooked for you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any allergies or restrictions?",
+          false
+        ],
+        [
+          "B",
+          "I'm pregnant, so I need to avoid certain foods — anything with raw eggs or unpasteurized cheese.",
+          true
+        ],
+        [
+          "A",
+          "I'll flag everything to the kitchen.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 994,
+    "text": "No cilantro for me, please.",
+    "translation": "请不要放香菜。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "No cilantro for me, please.",
+          true
+        ],
+        [
+          "B",
+          "Got it — I'll make a note.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any modifications?",
+          false
+        ],
+        [
+          "B",
+          "No cilantro for me, please — I just can't stand the taste of it.",
+          true
+        ],
+        [
+          "A",
+          "Not a problem at all.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 995,
+    "text": "Is there a way to make this dish vegan?",
+    "translation": "这道菜有办法做成纯素的吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a way to make this dish vegan?",
+          true
+        ],
+        [
+          "B",
+          "We can swap the butter for olive oil and leave out the parmesan.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm vegan. Is there a way to make this dish vegan?",
+          true
+        ],
+        [
+          "B",
+          "I'll ask the kitchen — a few simple swaps and it should work.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 996,
+    "text": "Do you have plant-based protein options?",
+    "translation": "你们有植物蛋白选项吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have plant-based protein options?",
+          true
+        ],
+        [
+          "B",
+          "Yes — we have a Beyond Burger, lentil dishes, and grilled tofu.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm plant-based. Do you have plant-based protein options?",
+          true
+        ],
+        [
+          "B",
+          "We do! The tempeh bowl is really popular with our vegan guests.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 997,
+    "text": "Please don't add any butter to my vegetables.",
+    "translation": "请不要在我的蔬菜上加黄油。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Please don't add any butter to my vegetables — just olive oil is fine.",
+          true
+        ],
+        [
+          "B",
+          "Of course, I'll make sure the kitchen knows.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The vegetables come sautéed in butter.",
+          false
+        ],
+        [
+          "B",
+          "Please don't add any butter to my vegetables.",
+          true
+        ],
+        [
+          "A",
+          "No problem — olive oil instead?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 998,
+    "text": "Can you make sure there's no cross-contamination with shellfish?",
+    "translation": "能确保不与贝类交叉污染吗？",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you make sure there's no cross-contamination with shellfish?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — I'll speak directly with the chef.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My allergy is life-threatening. Can you make sure there's no cross-contamination with shellfish?",
+          true
+        ],
+        [
+          "B",
+          "I completely understand. I'll have the manager come speak with you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 999,
+    "text": "I just realized I forgot to mention my allergy.",
+    "translation": "我刚意识到我忘了提我的过敏情况。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I just realized I forgot to mention my allergy — I can't have tree nuts.",
+          true
+        ],
+        [
+          "B",
+          "Thank you for telling me now. Let me check whether your dish is safe.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Actually, wait — I just realized I forgot to mention my allergy to shellfish.",
+          true
+        ],
+        [
+          "B",
+          "Let me go back to the kitchen right away and confirm your dish is safe.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1000,
+    "text": "Thank you for accommodating my dietary needs.",
+    "translation": "感谢你们照顾到我的饮食需求。",
+    "category": "饮食需求",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Thank you for accommodating my dietary needs — it really means a lot.",
+          true
+        ],
+        [
+          "B",
+          "Of course! We want every guest to have a great experience.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Thank you for accommodating my dietary needs tonight.",
+          true
+        ],
+        [
+          "B",
+          "It was our pleasure. Please come back anytime.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1001,
+    "text": "Excuse me, could I get some service over here?",
+    "translation": "打扰一下，这边能有人服务吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Excuse me, could I get some service over here?",
+          true
+        ],
+        [
+          "B",
+          "I'm so sorry — I'll be right with you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Excuse me, could I get some service over here? We've been waiting a while.",
+          true
+        ],
+        [
+          "B",
+          "My apologies! Let me grab your server.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1002,
+    "text": "We've been waiting for 20 minutes.",
+    "translation": "我们已经等了20分钟了。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We've been waiting for 20 minutes and no one has taken our order.",
+          true
+        ],
+        [
+          "B",
+          "I sincerely apologize — I'll take your order right now.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is everything okay over here?",
+          false
+        ],
+        [
+          "B",
+          "We've been waiting for 20 minutes. Could you check on our food?",
+          true
+        ],
+        [
+          "A",
+          "I'm so sorry — let me look into it immediately.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1003,
+    "text": "I think there's been a mistake with my order.",
+    "translation": "我觉得我的点餐有错误。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I think there's been a mistake with my order — I ordered the salmon, not the chicken.",
+          true
+        ],
+        [
+          "B",
+          "I'm so sorry about that. Let me get that fixed right away.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How is everything tasting?",
+          false
+        ],
+        [
+          "B",
+          "Actually, I think there's been a mistake with my order.",
+          true
+        ],
+        [
+          "A",
+          "I'm sorry about that — what did you receive?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1004,
+    "text": "This isn't what I ordered.",
+    "translation": "这不是我点的。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Here's your pasta primavera!",
+          false
+        ],
+        [
+          "B",
+          "This isn't what I ordered — I had the carbonara.",
+          true
+        ],
+        [
+          "A",
+          "I'm so sorry, let me fix that.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "This isn't what I ordered.",
+          true
+        ],
+        [
+          "B",
+          "I apologize — let me check your ticket and sort this out.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1005,
+    "text": "Could you please check on our food?",
+    "translation": "您能帮我们查一下我们的食物吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could you please check on our food?",
+          true
+        ],
+        [
+          "B",
+          "Of course — I'll go back and find out where it is.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "It's been a while. Could you please check on our food?",
+          true
+        ],
+        [
+          "B",
+          "I'm so sorry for the wait — I'll find out right now.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1006,
+    "text": "The soup is cold. Can you heat it up?",
+    "translation": "汤是凉的，能帮我加热一下吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The soup is cold. Can you heat it up, please?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — I'm so sorry about that. I'll take it right back.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How's your soup?",
+          false
+        ],
+        [
+          "B",
+          "The soup is cold. Can you heat it up?",
+          true
+        ],
+        [
+          "A",
+          "Of course, I'll take care of that immediately.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1007,
+    "text": "Can I speak with the manager?",
+    "translation": "我可以和经理说话吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I speak with the manager, please?",
+          true
+        ],
+        [
+          "B",
+          "Of course — I'll go get them right away.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I hate to say this, but can I speak with the manager?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — is there something I can help with first?",
+          false
+        ],
+        [
+          "A",
+          "I'd prefer to speak with the manager directly, thank you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1008,
+    "text": "This steak is overcooked.",
+    "translation": "这块牛排煮得太熟了。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "This steak is overcooked — I asked for medium rare.",
+          true
+        ],
+        [
+          "B",
+          "I sincerely apologize. I'll have the kitchen prepare a new one.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How is everything?",
+          false
+        ],
+        [
+          "B",
+          "Honestly, this steak is overcooked.",
+          true
+        ],
+        [
+          "A",
+          "I'm really sorry — let me take care of that for you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1009,
+    "text": "My food arrived before my drink.",
+    "translation": "我的食物比饮料先来了。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "My food arrived before my drink — I still don't have my water.",
+          true
+        ],
+        [
+          "B",
+          "I'm sorry about that, I'll get your drink right now.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is everything okay over here?",
+          false
+        ],
+        [
+          "B",
+          "My food arrived before my drink, and I'm still waiting on my wine.",
+          true
+        ],
+        [
+          "A",
+          "I'll bring that out immediately.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1010,
+    "text": "Could we get some more napkins?",
+    "translation": "我们能多要一些餐巾纸吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could we get some more napkins?",
+          true
+        ],
+        [
+          "B",
+          "Sure, I'll bring a stack right over.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We have a little one with us — could we get some more napkins?",
+          true
+        ],
+        [
+          "B",
+          "Of course, coming right up!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1011,
+    "text": "I dropped my fork, could I get a new one?",
+    "translation": "我的叉子掉了，能给我换一个吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I dropped my fork, could I get a new one?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — let me grab one for you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Excuse me, I dropped my fork, could I get a new one please?",
+          true
+        ],
+        [
+          "B",
+          "Of course!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1012,
+    "text": "Could we move to a different table?",
+    "translation": "我们能换张桌子吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could we move to a different table?",
+          true
+        ],
+        [
+          "B",
+          "Is there something wrong with this one?",
+          false
+        ],
+        [
+          "A",
+          "It's a bit drafty by the door.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Could we move to a different table? It's very loud next to the kitchen.",
+          true
+        ],
+        [
+          "B",
+          "Let me see what I have available — give me a moment.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1013,
+    "text": "It's a little too loud in here.",
+    "translation": "这里有点太吵了。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "It's a little too loud in here — is there a quieter section?",
+          true
+        ],
+        [
+          "B",
+          "We have some tables toward the back that are much calmer.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is everything okay with your table?",
+          false
+        ],
+        [
+          "B",
+          "Honestly, it's a little too loud in here with the bar noise.",
+          true
+        ],
+        [
+          "A",
+          "I'm sorry about that — I'll see if we can move you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1014,
+    "text": "The service has been really wonderful tonight.",
+    "translation": "今晚的服务真的非常好。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The service has been really wonderful tonight.",
+          true
+        ],
+        [
+          "B",
+          "That means so much — thank you for saying that!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I just wanted to say, the service has been really wonderful tonight.",
+          true
+        ],
+        [
+          "B",
+          "You're so kind! Is there anything else I can do for you?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1015,
+    "text": "Our server hasn't come by in a while.",
+    "translation": "我们的服务员已经好一阵子没过来了。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Our server hasn't come by in a while — could you find out where they are?",
+          true
+        ],
+        [
+          "B",
+          "Of course, I'll let them know right away.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I help you with something?",
+          false
+        ],
+        [
+          "B",
+          "Our server hasn't come by in a while and we'd like to order dessert.",
+          true
+        ],
+        [
+          "A",
+          "I'll send them over immediately.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1016,
+    "text": "I'd like to send this back to the kitchen.",
+    "translation": "我想把这个退回厨房。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like to send this back to the kitchen — the fish tastes off.",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — I'm so sorry. I'll have them prepare a fresh one.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How is the lamb?",
+          false
+        ],
+        [
+          "B",
+          "I'd like to send this back to the kitchen, it's not cooked the way I requested.",
+          true
+        ],
+        [
+          "A",
+          "I completely understand — I'll take care of it right away.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1017,
+    "text": "There's a hair in my food.",
+    "translation": "我的食物里有一根头发。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "There's a hair in my food.",
+          true
+        ],
+        [
+          "B",
+          "Oh no, I'm so sorry — let me take that and get you a fresh plate immediately.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Excuse me, there's a hair in my food.",
+          true
+        ],
+        [
+          "B",
+          "I sincerely apologize. I'll have a new dish out for you right away, on us.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1018,
+    "text": "The wine tastes like it's gone bad.",
+    "translation": "这瓶葡萄酒尝起来像是变质了。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The wine tastes like it's gone bad — it has a very vinegary smell.",
+          true
+        ],
+        [
+          "B",
+          "I'm sorry about that. Let me bring you a fresh bottle.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How's the wine?",
+          false
+        ],
+        [
+          "B",
+          "The wine tastes like it's gone bad, honestly.",
+          true
+        ],
+        [
+          "A",
+          "I'll take it back and get you a replacement right away.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1019,
+    "text": "Can we get a high chair for our toddler?",
+    "translation": "能给我们的幼儿拿一把高脚椅吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can we get a high chair for our toddler?",
+          true
+        ],
+        [
+          "B",
+          "Of course! I'll grab one right now.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Welcome! Can we get a high chair for our toddler?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — follow me to a table with more space.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1020,
+    "text": "Could you bring the food out all at once?",
+    "translation": "能把食物一次性都端上来吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could you bring the food out all at once?",
+          true
+        ],
+        [
+          "B",
+          "Of course — I'll let the kitchen know to coordinate the timing.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We'd prefer not to stagger the courses. Could you bring the food out all at once?",
+          true
+        ],
+        [
+          "B",
+          "Not a problem — I'll make sure everything comes together.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1021,
+    "text": "We're in a bit of a hurry.",
+    "translation": "我们有点赶时间。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We're in a bit of a hurry — do you have any dishes that come out quickly?",
+          true
+        ],
+        [
+          "B",
+          "The salads and sandwiches are fastest. I'll flag your order as a priority.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We're in a bit of a hurry — we have a show at 8.",
+          true
+        ],
+        [
+          "B",
+          "Got it, I'll put a rush on your order.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1022,
+    "text": "Can you make sure our appetizers come out first?",
+    "translation": "能确保开胃菜先上来吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you make sure our appetizers come out first?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — I'll put that in as a separate course.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We're in a bit of a hurry. Can you make sure our appetizers come out first?",
+          true
+        ],
+        [
+          "B",
+          "Of course, I'll have the kitchen prioritize those.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1023,
+    "text": "I'd like to compliment the chef.",
+    "translation": "我想称赞一下厨师。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like to compliment the chef — the duck was absolutely incredible.",
+          true
+        ],
+        [
+          "B",
+          "That's so wonderful to hear! I'll pass that along.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd like to compliment the chef personally, if possible.",
+          true
+        ],
+        [
+          "B",
+          "I'll see if she's available to come out and say hello.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1024,
+    "text": "This is the best meal I've had in years.",
+    "translation": "这是我多年来吃过的最好的一顿饭。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "This is the best meal I've had in years — I'm not exaggerating.",
+          true
+        ],
+        [
+          "B",
+          "That means everything to us, honestly.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How was your dinner?",
+          false
+        ],
+        [
+          "B",
+          "This is the best meal I've had in years.",
+          true
+        ],
+        [
+          "A",
+          "Wow, thank you so much! We'll be sure to tell the kitchen.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1025,
+    "text": "Please tell the kitchen I have a peanut allergy.",
+    "translation": "请告诉厨房我对花生过敏。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Please tell the kitchen I have a peanut allergy.",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — I'll note it on your order right now.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Before I forget — please tell the kitchen I have a peanut allergy.",
+          true
+        ],
+        [
+          "B",
+          "Of course, I'll flag it immediately.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1026,
+    "text": "We have a birthday tonight — can you do anything special?",
+    "translation": "我们今晚有人过生日——你们能做什么特别的安排吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We have a birthday tonight — can you do anything special?",
+          true
+        ],
+        [
+          "B",
+          "We'd love to! We can bring out a dessert with a candle — just let me know which guest.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We have a birthday tonight — can you do anything special?",
+          true
+        ],
+        [
+          "B",
+          "Of course! We can sing and bring a complimentary slice of birthday cake.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1027,
+    "text": "Is the kitchen still open?",
+    "translation": "厨房还在营业吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is the kitchen still open?",
+          true
+        ],
+        [
+          "B",
+          "It closes at 10, so you've got about 15 minutes to order.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We just arrived — is the kitchen still open?",
+          true
+        ],
+        [
+          "B",
+          "Barely! Last call for food is in five minutes.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1028,
+    "text": "The food was excellent, thank you.",
+    "translation": "食物非常棒，谢谢你。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The food was excellent, thank you.",
+          true
+        ],
+        [
+          "B",
+          "So glad to hear it! Can I get you anything else?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is everything all right over here?",
+          false
+        ],
+        [
+          "B",
+          "The food was excellent, thank you.",
+          true
+        ],
+        [
+          "A",
+          "Wonderful — I'll pass that on to the chef.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1029,
+    "text": "Could we get the dessert menu?",
+    "translation": "能给我们甜点菜单吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could we get the dessert menu, please?",
+          true
+        ],
+        [
+          "B",
+          "Of course — let me bring that right out for you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you done with your plates?",
+          false
+        ],
+        [
+          "B",
+          "Yes, thank you. Could we get the dessert menu?",
+          true
+        ],
+        [
+          "A",
+          "Sure, I'll grab one now.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1030,
+    "text": "Can you box up the leftovers?",
+    "translation": "能帮我把剩菜打包吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you box up the leftovers?",
+          true
+        ],
+        [
+          "B",
+          "Of course! I'll bring a to-go container.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm stuffed — can you box up the leftovers?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, this will make a great lunch tomorrow.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1031,
+    "text": "We're celebrating our anniversary tonight.",
+    "translation": "我们今晚在庆祝周年纪念日。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We're celebrating our anniversary tonight!",
+          true
+        ],
+        [
+          "B",
+          "Congratulations! Let me see what we can do to make it special.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is this a special occasion?",
+          false
+        ],
+        [
+          "B",
+          "Yes — we're celebrating our anniversary tonight.",
+          true
+        ],
+        [
+          "A",
+          "How wonderful! I'll mention it to the kitchen.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1032,
+    "text": "Could you dim the lights a bit?",
+    "translation": "能把灯光调暗一点吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could you dim the lights a bit?",
+          true
+        ],
+        [
+          "B",
+          "Of course — I'll adjust them for you right now.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there something I can help you with?",
+          false
+        ],
+        [
+          "B",
+          "Could you dim the lights a bit? It's a little bright for our taste.",
+          true
+        ],
+        [
+          "A",
+          "Sure, no problem.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1033,
+    "text": "This table wobbles a bit.",
+    "translation": "这张桌子有点摇晃。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "This table wobbles a bit — is there a fix for that?",
+          true
+        ],
+        [
+          "B",
+          "I'm sorry about that! Let me grab a wedge to stabilize it.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "This table wobbles a bit.",
+          true
+        ],
+        [
+          "B",
+          "Oh, I apologize! Let me move you to another table right away.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1034,
+    "text": "I have a 7 o'clock reservation.",
+    "translation": "我预订了7点的位子。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Good evening! Do you have a reservation?",
+          false
+        ],
+        [
+          "B",
+          "Yes — I have a 7 o'clock reservation under the name Chen.",
+          true
+        ],
+        [
+          "A",
+          "Perfect, follow me right this way.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have a 7 o'clock reservation but we're running a bit late.",
+          true
+        ],
+        [
+          "B",
+          "No worries — your table is ready whenever you are.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1035,
+    "text": "Can you recommend a wine that goes with the fish?",
+    "translation": "您能推荐一款搭配鱼的葡萄酒吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you recommend a wine that goes with the fish?",
+          true
+        ],
+        [
+          "B",
+          "I'd go with our Sauvignon Blanc — it's crisp and pairs beautifully with seafood.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm having the halibut. Can you recommend a wine that goes with the fish?",
+          true
+        ],
+        [
+          "B",
+          "The Pinot Grigio is a classic match — light and citrusy.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1036,
+    "text": "The music is a bit loud for conversation.",
+    "translation": "音乐对于聊天来说有点太响了。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The music is a bit loud for conversation.",
+          true
+        ],
+        [
+          "B",
+          "I'm sorry about that — let me check if we can turn it down a notch.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there anything I can help with?",
+          false
+        ],
+        [
+          "B",
+          "The music is a bit loud for conversation tonight.",
+          true
+        ],
+        [
+          "A",
+          "I'll let our manager know — sorry for the inconvenience.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1037,
+    "text": "We'd like separate seating from the bar area.",
+    "translation": "我们想要和吧台区分开坐。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We'd like separate seating from the bar area, if possible.",
+          true
+        ],
+        [
+          "B",
+          "Of course — I have a quiet table in the back.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any preference for seating?",
+          false
+        ],
+        [
+          "B",
+          "We'd like separate seating from the bar area — it can get a bit rowdy.",
+          true
+        ],
+        [
+          "A",
+          "Absolutely, follow me.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1038,
+    "text": "Is there a wait for a table?",
+    "translation": "等桌子需要等多久？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a wait for a table?",
+          true
+        ],
+        [
+          "B",
+          "About 15 minutes — would you like to wait at the bar?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there a wait for a table tonight?",
+          true
+        ],
+        [
+          "B",
+          "It's quite busy, so about 30 minutes. I can add your name to the list.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1039,
+    "text": "How much longer for our food?",
+    "translation": "我们的食物还要多久？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How much longer for our food?",
+          true
+        ],
+        [
+          "B",
+          "I just checked — it should be out in about five minutes.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We've been waiting quite a while. How much longer for our food?",
+          true
+        ],
+        [
+          "B",
+          "I'm so sorry — let me go find out right now.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1040,
+    "text": "Could you wipe down our table first?",
+    "translation": "您能先把我们的桌子擦一下吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could you wipe down our table first?",
+          true
+        ],
+        [
+          "B",
+          "Of course, I'll take care of that right now.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Here's your table!",
+          false
+        ],
+        [
+          "B",
+          "Thank you — could you wipe down our table first?",
+          true
+        ],
+        [
+          "A",
+          "Sure, give me just a second.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1041,
+    "text": "Can I get a to-go cup for my drink?",
+    "translation": "我能要一个外带杯装我的饮料吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get a to-go cup for my drink?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — I'll grab one for you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We're heading out — can I get a to-go cup for my drink?",
+          true
+        ],
+        [
+          "B",
+          "Of course, I'll have that ready in a second.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1042,
+    "text": "We're ready for the check whenever you get a chance.",
+    "translation": "您方便的时候我们想买单了。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We're ready for the check whenever you get a chance.",
+          true
+        ],
+        [
+          "B",
+          "I'll bring it right out.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there anything else I can get you?",
+          false
+        ],
+        [
+          "B",
+          "We're good — we're ready for the check whenever you get a chance.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1043,
+    "text": "I'd like to leave feedback about my experience.",
+    "translation": "我想留下关于我体验的反馈意见。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like to leave feedback about my experience tonight.",
+          true
+        ],
+        [
+          "B",
+          "We'd love to hear it — would you prefer to fill out a card or speak with the manager?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there anything else we can help with?",
+          false
+        ],
+        [
+          "B",
+          "I'd like to leave feedback about my experience, if possible.",
+          true
+        ],
+        [
+          "A",
+          "Of course — I'll get you a comment card.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1044,
+    "text": "The restrooms could use a bit of attention.",
+    "translation": "洗手间需要人来打理一下。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The restrooms could use a bit of attention — they're out of paper towels.",
+          true
+        ],
+        [
+          "B",
+          "Thank you for letting me know — I'll send someone immediately.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The restrooms could use a bit of attention.",
+          true
+        ],
+        [
+          "B",
+          "I appreciate the heads-up. I'll let the team know right away.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1045,
+    "text": "Thank you for being so patient with us.",
+    "translation": "感谢您对我们这么有耐心。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Thank you for being so patient with us — we couldn't decide at all!",
+          true
+        ],
+        [
+          "B",
+          "Not at all — take all the time you need.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "No rush at all on the order.",
+          false
+        ],
+        [
+          "B",
+          "Thank you for being so patient with us.",
+          true
+        ],
+        [
+          "A",
+          "It's my pleasure — enjoy your evening.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1046,
+    "text": "Could we sit outside on the patio?",
+    "translation": "我们能坐在外面的露台上吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could we sit outside on the patio?",
+          true
+        ],
+        [
+          "B",
+          "Of course! It's a beautiful evening — follow me.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any preference for seating?",
+          false
+        ],
+        [
+          "B",
+          "Could we sit outside on the patio, if there's space?",
+          true
+        ],
+        [
+          "A",
+          "We have a great table right by the garden.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1047,
+    "text": "The wait was totally worth it.",
+    "translation": "等待完全值得。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The wait was totally worth it — this food is incredible.",
+          true
+        ],
+        [
+          "B",
+          "That's so great to hear! Thank you so much.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Sorry again about the wait earlier.",
+          false
+        ],
+        [
+          "B",
+          "The wait was totally worth it, honestly.",
+          true
+        ],
+        [
+          "A",
+          "That means a lot — thank you for your patience.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1048,
+    "text": "I'll definitely be recommending this place to friends.",
+    "translation": "我一定会把这个地方推荐给朋友们。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'll definitely be recommending this place to friends.",
+          true
+        ],
+        [
+          "B",
+          "That's the best compliment we could ask for — thank you!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I hope everything was to your liking tonight.",
+          false
+        ],
+        [
+          "B",
+          "Absolutely — I'll definitely be recommending this place to friends.",
+          true
+        ],
+        [
+          "A",
+          "We truly appreciate that!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1049,
+    "text": "Can I get a straw for my drink?",
+    "translation": "能给我的饮料来根吸管吗？",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get a straw for my drink?",
+          true
+        ],
+        [
+          "B",
+          "Of course — paper or plastic?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Enjoy your lemonade!",
+          false
+        ],
+        [
+          "B",
+          "Thank you — can I get a straw for my drink?",
+          true
+        ],
+        [
+          "A",
+          "Sure, here you go.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1050,
+    "text": "Everything was absolutely perfect tonight.",
+    "translation": "今晚一切都完美极了。",
+    "category": "服务沟通",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Everything was absolutely perfect tonight.",
+          true
+        ],
+        [
+          "B",
+          "That truly makes our night — thank you for dining with us.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I hope you had a lovely evening!",
+          false
+        ],
+        [
+          "B",
+          "We did — everything was absolutely perfect tonight.",
+          true
+        ],
+        [
+          "A",
+          "We're so glad to hear that. Please come back soon.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1051,
+    "text": "Can we get the check, please?",
+    "translation": "我们能结账吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can we get the check, please?",
+          true
+        ],
+        [
+          "B",
+          "Of course — I'll bring it right over.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there anything else I can get for you?",
+          false
+        ],
+        [
+          "B",
+          "No, we're good — can we get the check, please?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1052,
+    "text": "Could you split the bill evenly?",
+    "translation": "能把账单平均分开吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could you split the bill evenly between the four of us?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — four ways, coming right up.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How would you like to pay?",
+          false
+        ],
+        [
+          "B",
+          "Could you split the bill evenly? We all ordered about the same.",
+          true
+        ],
+        [
+          "A",
+          "Sure, no problem.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1053,
+    "text": "I'd like to pay separately.",
+    "translation": "我想单独付账。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like to pay separately from the rest of the table.",
+          true
+        ],
+        [
+          "B",
+          "Of course — just let me know when you're ready.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you all on one check?",
+          false
+        ],
+        [
+          "B",
+          "I'd like to pay separately, please.",
+          true
+        ],
+        [
+          "A",
+          "Sure thing.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1054,
+    "text": "Do you accept Apple Pay?",
+    "translation": "你们接受Apple Pay吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you accept Apple Pay?",
+          true
+        ],
+        [
+          "B",
+          "Yes, we do — just tap your phone on the reader.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I left my wallet at home. Do you accept Apple Pay?",
+          true
+        ],
+        [
+          "B",
+          "We do — go right ahead.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1055,
+    "text": "Can I pay with cash?",
+    "translation": "我可以用现金付款吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I pay with cash?",
+          true
+        ],
+        [
+          "B",
+          "Of course — I'll get you your change.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How would you like to settle up?",
+          false
+        ],
+        [
+          "B",
+          "Can I pay with cash?",
+          true
+        ],
+        [
+          "A",
+          "Absolutely, no problem.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1056,
+    "text": "I think there's an error on the bill.",
+    "translation": "我觉得账单上有错误。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I think there's an error on the bill — we were charged for a bottle of wine we didn't order.",
+          true
+        ],
+        [
+          "B",
+          "Let me take a look — I'm sorry about that.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I think there's an error on the bill.",
+          true
+        ],
+        [
+          "B",
+          "What did you notice? I'll sort it out right away.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1057,
+    "text": "We didn't order this item.",
+    "translation": "我们没有点这个。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We didn't order this item — there's a steak on the bill but we only had fish.",
+          true
+        ],
+        [
+          "B",
+          "I apologize — let me adjust that for you right now.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is everything okay with the bill?",
+          false
+        ],
+        [
+          "B",
+          "We didn't order this item — the dessert wasn't ours.",
+          true
+        ],
+        [
+          "A",
+          "I'm sorry — I'll remove that immediately.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1058,
+    "text": "What's the service charge?",
+    "translation": "服务费是多少？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's the service charge?",
+          true
+        ],
+        [
+          "B",
+          "We add an 18% service charge for parties of six or more.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Before I pay, what's the service charge?",
+          true
+        ],
+        [
+          "B",
+          "It's 20% for large groups — it's already on the bill.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1059,
+    "text": "Is gratuity included?",
+    "translation": "含小费吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is gratuity included?",
+          true
+        ],
+        [
+          "B",
+          "Yes, for parties of eight or more we include an 18% gratuity.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I want to make sure I tip correctly. Is gratuity included?",
+          true
+        ],
+        [
+          "B",
+          "It is — you'll see it itemized at the bottom of the bill.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1060,
+    "text": "I'd like to leave an extra tip in cash.",
+    "translation": "我想额外用现金留小费。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like to leave an extra tip in cash on top of what's on the card.",
+          true
+        ],
+        [
+          "B",
+          "That's so generous — thank you so much.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The service was outstanding. I'd like to leave an extra tip in cash.",
+          true
+        ],
+        [
+          "B",
+          "You're very kind — our staff will really appreciate that.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1061,
+    "text": "How much should I tip?",
+    "translation": "我应该给多少小费？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How much should I tip?",
+          true
+        ],
+        [
+          "B",
+          "Typically 18 to 20% is standard, but anything is appreciated.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm not sure about tipping customs here. How much should I tip?",
+          true
+        ],
+        [
+          "B",
+          "15 to 20% is the norm for sit-down restaurants.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1062,
+    "text": "Can you charge it to my room?",
+    "translation": "能记到我的房间账上吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you charge it to my room?",
+          true
+        ],
+        [
+          "B",
+          "Of course — what's your room number?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How would you like to pay?",
+          false
+        ],
+        [
+          "B",
+          "Can you charge it to my room? I'm in room 412.",
+          true
+        ],
+        [
+          "A",
+          "No problem at all.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1063,
+    "text": "I have a gift card I'd like to use.",
+    "translation": "我有一张礼品卡想用。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I have a gift card I'd like to use.",
+          true
+        ],
+        [
+          "B",
+          "Of course — just hand it to me and I'll run it.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How are you paying tonight?",
+          false
+        ],
+        [
+          "B",
+          "I have a gift card I'd like to use first, then put the rest on my credit card.",
+          true
+        ],
+        [
+          "A",
+          "Perfect — hand it over whenever you're ready.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1064,
+    "text": "Do you have a rewards program?",
+    "translation": "你们有会员奖励计划吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have a rewards program?",
+          true
+        ],
+        [
+          "B",
+          "We do! You can sign up on our app and earn points on every visit.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you have a rewards program? I eat here all the time.",
+          true
+        ],
+        [
+          "B",
+          "We do — you can get a card at the host stand on your way out.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1065,
+    "text": "Can I get an itemized receipt?",
+    "translation": "我能要一张逐项列明的收据吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get an itemized receipt?",
+          true
+        ],
+        [
+          "B",
+          "Of course — this one shows every item and the tax breakdown.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I get an itemized receipt for my expense report?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — I'll print one out for you right now.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1066,
+    "text": "I have a coupon I'd like to use.",
+    "translation": "我有一张优惠券想用。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I have a coupon I'd like to use — it's on my phone.",
+          true
+        ],
+        [
+          "B",
+          "Go ahead and pull it up and I'll scan it.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Before you run the bill, I have a coupon I'd like to use.",
+          true
+        ],
+        [
+          "B",
+          "Sure, what kind — printed or digital?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1067,
+    "text": "Can we use two separate credit cards?",
+    "translation": "我们能用两张不同的信用卡吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can we use two separate credit cards?",
+          true
+        ],
+        [
+          "B",
+          "Not a problem — just tell me how to split it.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How would you like to pay?",
+          false
+        ],
+        [
+          "B",
+          "Can we use two separate credit cards?",
+          true
+        ],
+        [
+          "A",
+          "Of course — half and half?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1068,
+    "text": "My card was declined — let me try another one.",
+    "translation": "我的卡被拒了——让我试试另一张。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "My card was declined — let me try another one.",
+          true
+        ],
+        [
+          "B",
+          "No worries, take your time.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm sorry, your card isn't going through.",
+          false
+        ],
+        [
+          "B",
+          "My card was declined — let me try another one.",
+          true
+        ],
+        [
+          "A",
+          "Of course, no rush.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1069,
+    "text": "I need a receipt for my expense report.",
+    "translation": "我需要一张收据用于报销。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I need a receipt for my expense report — can you itemize it?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — I'll print a detailed one for you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I need a receipt for my expense report.",
+          true
+        ],
+        [
+          "B",
+          "Sure — paper or email?",
+          false
+        ],
+        [
+          "A",
+          "Both, if you don't mind.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1070,
+    "text": "Do you take Venmo or Zelle?",
+    "translation": "你们接受Venmo或Zelle吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you take Venmo or Zelle?",
+          true
+        ],
+        [
+          "B",
+          "We don't, unfortunately — cash or card only.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I don't have cash on me. Do you take Venmo or Zelle?",
+          true
+        ],
+        [
+          "B",
+          "We accept cards and Apple Pay, but not Venmo or Zelle.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1071,
+    "text": "I'd like to treat my friend to dinner.",
+    "translation": "我想请我的朋友吃晚饭。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like to treat my friend to dinner tonight.",
+          true
+        ],
+        [
+          "B",
+          "How sweet! I'll put it all on one check for you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Separate checks?",
+          false
+        ],
+        [
+          "B",
+          "No, I'd like to treat my friend to dinner — put it all on mine.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1072,
+    "text": "It's my turn to pick up the tab.",
+    "translation": "这次该我买单了。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "It's my turn to pick up the tab.",
+          true
+        ],
+        [
+          "B",
+          "Are you sure? Let me at least get the tip.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Should we split?",
+          false
+        ],
+        [
+          "B",
+          "No, no — it's my turn to pick up the tab.",
+          true
+        ],
+        [
+          "A",
+          "You're too generous — thank you!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1073,
+    "text": "Let me get this one.",
+    "translation": "这次让我来付。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Let me get this one.",
+          true
+        ],
+        [
+          "B",
+          "You sure? You got it last time too!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll grab the check.",
+          false
+        ],
+        [
+          "B",
+          "No, let me get this one.",
+          true
+        ],
+        [
+          "A",
+          "Okay, but I'm getting next time for sure.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1074,
+    "text": "We'll go Dutch tonight.",
+    "translation": "今晚我们各付各的。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How are we doing the bill?",
+          false
+        ],
+        [
+          "B",
+          "We'll go Dutch tonight — easiest that way.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "We'll go Dutch tonight, so we'll need separate checks.",
+          true
+        ],
+        [
+          "B",
+          "No problem — I'll print two.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1075,
+    "text": "Can you break a hundred?",
+    "translation": "您能找开一张百元大钞吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you break a hundred?",
+          true
+        ],
+        [
+          "B",
+          "Let me check the till — yes, I can.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm paying in cash. Can you break a hundred?",
+          true
+        ],
+        [
+          "B",
+          "Sure, I'll be right back with your change.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1076,
+    "text": "Keep the change.",
+    "translation": "零钱不用找了。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Here's your change, sir.",
+          false
+        ],
+        [
+          "B",
+          "Keep the change.",
+          true
+        ],
+        [
+          "A",
+          "Thank you so much!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Keep the change — great service tonight.",
+          true
+        ],
+        [
+          "B",
+          "That's very kind of you, thank you!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1077,
+    "text": "Is there a minimum charge for credit cards?",
+    "translation": "信用卡付款有最低消费吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a minimum charge for credit cards?",
+          true
+        ],
+        [
+          "B",
+          "Yes, it's $10 minimum for card payments.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My bill is only $8. Is there a minimum charge for credit cards?",
+          true
+        ],
+        [
+          "B",
+          "We do have a $10 minimum, but a coffee will get you there.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1078,
+    "text": "Can I put half on one card and half on another?",
+    "translation": "我能一半刷这张卡一半刷另一张吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I put half on one card and half on another?",
+          true
+        ],
+        [
+          "B",
+          "Of course — just tell me the amounts.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I put half on one card and half on another? I'm almost at my limit.",
+          true
+        ],
+        [
+          "B",
+          "No problem at all — how would you like to split it?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1079,
+    "text": "The total doesn't seem right.",
+    "translation": "总金额好像不对。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The total doesn't seem right — I'm counting less than what's listed.",
+          true
+        ],
+        [
+          "B",
+          "Let me go over it with you line by line.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The total doesn't seem right.",
+          true
+        ],
+        [
+          "B",
+          "I'm sorry — what specifically seems off?",
+          false
+        ],
+        [
+          "A",
+          "We had two entrées, not three.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1080,
+    "text": "We had the lunch special — is that reflected here?",
+    "translation": "我们点了午餐特价套餐——这里体现出来了吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We had the lunch special — is that reflected here?",
+          true
+        ],
+        [
+          "B",
+          "Let me take a look — yes, the discount is applied.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The bill seems a little high. We had the lunch special — is that reflected here?",
+          true
+        ],
+        [
+          "B",
+          "I'll check — it should be. One moment.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1081,
+    "text": "Can I get a digital receipt via email?",
+    "translation": "我能通过电子邮件收到电子收据吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get a digital receipt via email?",
+          true
+        ],
+        [
+          "B",
+          "Of course — just write your email here.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I prefer going paperless. Can I get a digital receipt via email?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — we can send it to you right after payment.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1082,
+    "text": "Do you add a fee for splitting?",
+    "translation": "分单要加收费用吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you add a fee for splitting?",
+          true
+        ],
+        [
+          "B",
+          "No, we don't charge anything extra to split the bill.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We need to split the check six ways. Do you add a fee for splitting?",
+          true
+        ],
+        [
+          "B",
+          "No fee at all — we're happy to do it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1083,
+    "text": "I'd like to pay for the whole table.",
+    "translation": "我想付全桌的餐费。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like to pay for the whole table.",
+          true
+        ],
+        [
+          "B",
+          "Are you sure? That's very generous of you!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd like to pay for the whole table — it's a special occasion.",
+          true
+        ],
+        [
+          "B",
+          "Of course — I'll bring you one combined bill.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1084,
+    "text": "Can you run my card for just the drinks?",
+    "translation": "能只刷我饮料的钱吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you run my card for just the drinks?",
+          true
+        ],
+        [
+          "B",
+          "Sure — that'll be $32 for the drinks.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My friend is covering the food. Can you run my card for just the drinks?",
+          true
+        ],
+        [
+          "B",
+          "Not a problem — let me separate those out.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1085,
+    "text": "I forgot my wallet — can I pay by phone?",
+    "translation": "我忘了带钱包——我可以用手机付款吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I forgot my wallet — can I pay by phone?",
+          true
+        ],
+        [
+          "B",
+          "Yes, we accept Apple Pay and Google Pay.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I forgot my wallet — can I pay by phone?",
+          true
+        ],
+        [
+          "B",
+          "Of course — just tap on the reader when you're ready.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1086,
+    "text": "Can I pay now and come back for dessert?",
+    "translation": "我能现在先结账，然后回来再点甜点吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I pay now and come back for dessert?",
+          true
+        ],
+        [
+          "B",
+          "Of course — we'll start a new tab when you return.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We need to step out briefly. Can I pay now and come back for dessert?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, no problem at all.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1087,
+    "text": "There's a 3% credit card surcharge, right?",
+    "translation": "刷信用卡有3%的附加费，对吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "There's a 3% credit card surcharge, right?",
+          true
+        ],
+        [
+          "B",
+          "Yes, that's correct — it's listed at the bottom of the menu.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I want to make sure I'm not surprised. There's a 3% credit card surcharge, right?",
+          true
+        ],
+        [
+          "B",
+          "Yes, but if you pay cash there's no surcharge.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1088,
+    "text": "What's the total with tax?",
+    "translation": "含税后总共多少钱？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's the total with tax?",
+          true
+        ],
+        [
+          "B",
+          "With tax it comes to $67.40.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What's the total with tax?",
+          true
+        ],
+        [
+          "B",
+          "Let me add that up — it's $54.85 including the 8% sales tax.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1089,
+    "text": "We used a Groupon for this visit.",
+    "translation": "我们这次使用了Groupon优惠券。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We used a Groupon for this visit.",
+          true
+        ],
+        [
+          "B",
+          "Great — can you show me the code on your phone?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Before you print the bill, we used a Groupon for this visit.",
+          true
+        ],
+        [
+          "B",
+          "No problem — I'll apply it right now.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1090,
+    "text": "Can I add the tip on the card?",
+    "translation": "我可以把小费加在卡上吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I add the tip on the card?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — there's a line on the receipt for that.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I add the tip on the card, or do you prefer cash?",
+          true
+        ],
+        [
+          "B",
+          "Either works for us — card is totally fine.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1091,
+    "text": "We each owe about $35 with tip.",
+    "translation": "算上小费每人大约欠35美元。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We each owe about $35 with tip — does that sound right to you?",
+          true
+        ],
+        [
+          "B",
+          "Yeah, that checks out. I'll Venmo you my share.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How should we split this?",
+          false
+        ],
+        [
+          "B",
+          "We each owe about $35 with tip.",
+          true
+        ],
+        [
+          "A",
+          "That works for me.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1092,
+    "text": "I'll Venmo you my share.",
+    "translation": "我用Venmo把我的那份钱转给你。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'll cover the bill for now.",
+          false
+        ],
+        [
+          "B",
+          "Thanks — I'll Venmo you my share later tonight.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll Venmo you my share — what's your username?",
+          true
+        ],
+        [
+          "B",
+          "It's the same as my phone number.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1093,
+    "text": "Can I see an itemized list of what we ordered?",
+    "translation": "我可以看到我们点的东西的详细清单吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I see an itemized list of what we ordered?",
+          true
+        ],
+        [
+          "B",
+          "Sure — the bill has every item listed.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The total seems off. Can I see an itemized list of what we ordered?",
+          true
+        ],
+        [
+          "B",
+          "Of course — here you go.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1094,
+    "text": "We'd like to close out the tab now.",
+    "translation": "我们现在想结清账单。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We'd like to close out the tab now, please.",
+          true
+        ],
+        [
+          "B",
+          "Sure — I'll run your card right away.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Another round?",
+          false
+        ],
+        [
+          "B",
+          "No thanks — we'd like to close out the tab now.",
+          true
+        ],
+        [
+          "A",
+          "Coming right up with the bill.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1095,
+    "text": "I noticed I was charged twice for the appetizer.",
+    "translation": "我注意到开胃菜被收费两次了。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I noticed I was charged twice for the appetizer.",
+          true
+        ],
+        [
+          "B",
+          "I'm so sorry — let me fix that right away.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I noticed I was charged twice for the appetizer on this bill.",
+          true
+        ],
+        [
+          "B",
+          "You're right — my apologies. I'll print a corrected receipt.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1096,
+    "text": "Is the tax already included in the price?",
+    "translation": "税已经含在价格里了吗？",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is the tax already included in the price?",
+          true
+        ],
+        [
+          "B",
+          "No, tax is added at checkout — it's 8.5% here.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is the tax already included in the price on the menu?",
+          true
+        ],
+        [
+          "B",
+          "Menu prices are pre-tax — the final total will be a bit higher.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1097,
+    "text": "Thank you so much — dinner was absolutely delicious.",
+    "translation": "非常感谢——晚餐真的非常美味。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Thank you so much — dinner was absolutely delicious.",
+          true
+        ],
+        [
+          "B",
+          "We're so happy to hear that! Please come back soon.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Hope you enjoyed your evening!",
+          false
+        ],
+        [
+          "B",
+          "Thank you so much — dinner was absolutely delicious.",
+          true
+        ],
+        [
+          "A",
+          "That means so much — have a great night!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1098,
+    "text": "We'll definitely be back.",
+    "translation": "我们一定会再来的。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We'll definitely be back.",
+          true
+        ],
+        [
+          "B",
+          "We'd love to have you! Thank you for coming in.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I hope you enjoyed your visit!",
+          false
+        ],
+        [
+          "B",
+          "We absolutely did — we'll definitely be back.",
+          true
+        ],
+        [
+          "A",
+          "Wonderful — we look forward to seeing you again.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1099,
+    "text": "Please thank the chef for us.",
+    "translation": "请代我们感谢厨师。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Please thank the chef for us — everything was outstanding.",
+          true
+        ],
+        [
+          "B",
+          "I will! I know she'll be thrilled to hear that.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there anything you'd like me to pass along?",
+          false
+        ],
+        [
+          "B",
+          "Please thank the chef for us — the lamb was incredible.",
+          true
+        ],
+        [
+          "A",
+          "I'll make sure she knows.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1100,
+    "text": "Have a great night — we really enjoyed ourselves.",
+    "translation": "晚安——我们真的玩得很开心。",
+    "category": "结账付款",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Have a great night — we really enjoyed ourselves.",
+          true
+        ],
+        [
+          "B",
+          "So glad to hear it! Drive safe!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Thank you so much for coming in.",
+          false
+        ],
+        [
+          "B",
+          "Have a great night — we really enjoyed ourselves.",
+          true
+        ],
+        [
+          "A",
+          "It was our pleasure — see you next time!",
+          false
+        ]
+      ]
+    ]
+  }
+]

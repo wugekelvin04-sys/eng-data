@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 201,
+    "text": "I've been burning the midnight oil on this project.",
+    "translation": "我为这个项目熬了不少夜。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 202,
+    "text": "She really hit the nail on the head with that observation.",
+    "translation": "她那个观察真是一针见血。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 203,
+    "text": "We need to think outside the box if we want to stay competitive.",
+    "translation": "我们需要跳出思维定式才能保持竞争力。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 204,
+    "text": "Don't put all your eggs in one basket — diversify your investments.",
+    "translation": "别把鸡蛋放在一个篮子里——要分散投资。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 205,
+    "text": "He let the cat out of the bag before the surprise party was ready.",
+    "translation": "他在惊喜派对准备好之前就把秘密泄露了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 206,
+    "text": "That deal fell through at the last minute.",
+    "translation": "那笔交易在最后一刻告吹了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 207,
+    "text": "I'll cross that bridge when I come to it.",
+    "translation": "船到桥头自然直，到时候再说。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 208,
+    "text": "She's been on the fence about moving to Seattle.",
+    "translation": "她一直在犹豫要不要搬去西雅图。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 209,
+    "text": "That whole situation was a blessing in disguise.",
+    "translation": "整件事其实是因祸得福。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 210,
+    "text": "He bit off more than he could chew with that contract.",
+    "translation": "他接那份合同是自不量力。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 211,
+    "text": "Let's not beat around the bush — the numbers aren't good.",
+    "translation": "别绕弯子了——数据很不乐观。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 212,
+    "text": "She's been under the weather since the conference.",
+    "translation": "她自从开完会就一直身体不舒服。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 213,
+    "text": "The project is back on track after a rocky start.",
+    "translation": "项目开局不顺后现在重回正轨了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 214,
+    "text": "He's been dragging his feet on submitting the report.",
+    "translation": "他一直在拖延提交报告。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 215,
+    "text": "We should iron out the details before the client call.",
+    "translation": "在与客户通话之前，我们应该把细节都理清楚。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 216,
+    "text": "She threw me under the bus in front of the whole team.",
+    "translation": "她当着整个团队的面出卖了我。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 217,
+    "text": "That comment really hit below the belt.",
+    "translation": "那句话真的是往人痛处打。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 218,
+    "text": "I'm not going to sugarcoat it — this quarter was rough.",
+    "translation": "我就不粉饰太平了——这个季度很艰难。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 219,
+    "text": "He has a chip on his shoulder about not getting the promotion.",
+    "translation": "他因为没有得到晋升而心怀怨恨。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 220,
+    "text": "Let's table this discussion until we have more data.",
+    "translation": "在我们获得更多数据之前，先把这个讨论搁置一下。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 221,
+    "text": "She always goes the extra mile for her clients.",
+    "translation": "她总是为客户付出额外的努力。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 222,
+    "text": "Don't rock the boat — things are finally stable.",
+    "translation": "别惹麻烦了——事情终于稳定下来了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 223,
+    "text": "The ball is in your court now.",
+    "translation": "现在轮到你了，主动权在你手里。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 224,
+    "text": "They're trying to cut corners on the safety inspections.",
+    "translation": "他们试图在安全检查上走捷径、偷工减料。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 225,
+    "text": "He pulled the rug out from under us without any warning.",
+    "translation": "他毫无预警地撤回了对我们的支持。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 226,
+    "text": "She passed the buck instead of taking responsibility.",
+    "translation": "她把责任推卸给别人，而不是自己承担。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 227,
+    "text": "We're going to have to bite the bullet and make some layoffs.",
+    "translation": "我们不得不咬紧牙关进行一些裁员。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 228,
+    "text": "The meeting went off the rails pretty quickly.",
+    "translation": "会议很快就偏离了主题。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 229,
+    "text": "That's a hard pill to swallow for the entire department.",
+    "translation": "对整个部门来说，这都是难以接受的现实。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 230,
+    "text": "She has a lot on her plate right now.",
+    "translation": "她现在手头事情很多。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 231,
+    "text": "He keeps muddying the waters with his contradictory statements.",
+    "translation": "他不断用自相矛盾的说法把事情搞得更复杂。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 232,
+    "text": "This acquisition could be a game changer for the industry.",
+    "translation": "这次收购可能会改变整个行业的格局。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 233,
+    "text": "Let's not reinvent the wheel — there are templates we can use.",
+    "translation": "我们不要重复造轮子——有现成的模板可以用。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 234,
+    "text": "She's a tough nut to crack but worth getting to know.",
+    "translation": "她是个难以接近的人，但值得深入了解。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 235,
+    "text": "He really stepped up to the plate during the crisis.",
+    "translation": "他在危机期间真的挺身而出，担起了责任。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 236,
+    "text": "That's just the tip of the iceberg — there are bigger issues.",
+    "translation": "这只是冰山一角——还有更大的问题。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 237,
+    "text": "We're skating on thin ice with this regulatory approach.",
+    "translation": "我们这种监管应对方式是在如履薄冰。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 238,
+    "text": "She hit the ground running on day one.",
+    "translation": "她第一天上班就全力以赴、立刻进入状态。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 239,
+    "text": "I think we're barking up the wrong tree here.",
+    "translation": "我认为我们在这件事上方向搞错了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 240,
+    "text": "He really opened a can of worms by bringing that up.",
+    "translation": "他提起那件事真是捅了马蜂窝。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 241,
+    "text": "She took the bull by the horns and confronted the issue directly.",
+    "translation": "她勇敢地迎难而上，直接面对了这个问题。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 242,
+    "text": "The company is trying to get its ducks in a row before the IPO.",
+    "translation": "公司在上市前正努力把一切安排妥当。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 243,
+    "text": "That project is dead in the water without more funding.",
+    "translation": "没有更多资金，那个项目就彻底完了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 244,
+    "text": "He always plays devil's advocate in team meetings.",
+    "translation": "他在团队会议中总是喜欢唱反调、提出反面意见。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 245,
+    "text": "We need to keep our cards close to our chest during negotiations.",
+    "translation": "谈判期间我们要把底牌藏好，不能轻易透露。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 246,
+    "text": "She rubbed a lot of people the wrong way with her bluntness.",
+    "translation": "她的直率让很多人感到不舒服。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 247,
+    "text": "This is a pivotal moment — we can't drop the ball.",
+    "translation": "这是关键时刻——我们不能搞砸。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 248,
+    "text": "He tends to blow things out of proportion.",
+    "translation": "他总是喜欢把事情夸大。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 249,
+    "text": "Let's circle back on that after the holidays.",
+    "translation": "假期后我们再回头讨论这件事。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 250,
+    "text": "She managed to turn things around in just one quarter.",
+    "translation": "她仅用一个季度就扭转了局面。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 251,
+    "text": "We need to move the needle on customer satisfaction scores.",
+    "translation": "我们需要切实提高客户满意度分数。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 252,
+    "text": "Let's align on the deliverables before we loop in the client.",
+    "translation": "在联系客户之前，我们先统一一下交付物。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 253,
+    "text": "Can you take ownership of the onboarding process for the new hires?",
+    "translation": "你能负责新员工的入职培训流程吗？",
+    "category": "职场进阶"
+  },
+  {
+    "id": 254,
+    "text": "We need to leverage our existing partnerships to scale faster.",
+    "translation": "我们需要利用现有的合作关系来加快规模扩张。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 255,
+    "text": "She's been very proactive about identifying bottlenecks in the pipeline.",
+    "translation": "她在识别流程瓶颈方面非常主动。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 256,
+    "text": "The stakeholders want a clearer roadmap for Q3.",
+    "translation": "利益相关者希望看到第三季度更清晰的路线图。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 257,
+    "text": "We're trying to streamline our approval workflow to cut down on lag.",
+    "translation": "我们正努力精简审批流程，以减少延误。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 258,
+    "text": "His bandwidth is stretched pretty thin across three projects right now.",
+    "translation": "他目前同时兼顾三个项目，精力已经非常有限了。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 259,
+    "text": "We need to do a post-mortem on why the launch failed.",
+    "translation": "我们需要对此次发布失败做一个复盘分析。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 260,
+    "text": "Can we get granular on the cost breakdown?",
+    "translation": "我们能对成本明细做更细致的分析吗？",
+    "category": "职场进阶"
+  },
+  {
+    "id": 261,
+    "text": "She's been a real force multiplier on our engineering team.",
+    "translation": "她在我们工程团队里是真正的倍增器，极大地提升了团队效能。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 262,
+    "text": "We'll need to socialize this proposal with the board before moving forward.",
+    "translation": "在推进之前，我们需要先让董事会了解这个提案。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 263,
+    "text": "Let's make sure we're not siloed — communication across teams is key.",
+    "translation": "我们要确保不各自为政——跨团队沟通是关键。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 264,
+    "text": "The KPIs are lagging — we need to course correct immediately.",
+    "translation": "关键绩效指标在滞后——我们需要立即纠偏。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 265,
+    "text": "He's been very visible in leadership meetings lately.",
+    "translation": "他最近在管理层会议上的存在感很强。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 266,
+    "text": "We should sunset that legacy system by end of year.",
+    "translation": "我们应该在年底前淘汰那个老旧系统。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 267,
+    "text": "Her ability to context-switch under pressure is impressive.",
+    "translation": "她在压力下快速切换工作情境的能力令人印象深刻。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 268,
+    "text": "We need to double-click on that metric — the trend is concerning.",
+    "translation": "我们需要深入研究那个指标——这个趋势令人担忧。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 269,
+    "text": "This is a high-stakes presentation — we can't wing it.",
+    "translation": "这是一个高风险的演示——我们不能临时发挥。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 270,
+    "text": "Let's put a pin in that and revisit after the product review.",
+    "translation": "先把这个问题标记一下，产品审查结束后再重新讨论。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 271,
+    "text": "She was able to read the room and pivoted her pitch on the spot.",
+    "translation": "她能读懂现场氛围，当场调整了自己的推介方向。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 272,
+    "text": "We're looking to fast-track the approval for this vendor.",
+    "translation": "我们希望加快对这家供应商的审批。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 273,
+    "text": "Can you loop me in on the status of the beta rollout?",
+    "translation": "你能把我拉进来，让我了解一下测试版上线的进展吗？",
+    "category": "职场进阶"
+  },
+  {
+    "id": 274,
+    "text": "He has a real talent for distilling complex ideas into simple messaging.",
+    "translation": "他很擅长把复杂的想法提炼成简洁易懂的信息。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 275,
+    "text": "We're going to need executive sponsorship to push this through.",
+    "translation": "我们需要高管层的支持才能推动这件事落地。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 276,
+    "text": "The friction in the checkout flow is hurting conversion rates.",
+    "translation": "结账流程中的阻力正在影响转化率。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 277,
+    "text": "Let's gut-check this strategy before we pitch it to the VP.",
+    "translation": "在向副总裁汇报之前，我们先直觉验证一下这个策略。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 278,
+    "text": "She's been operating in a gray area with the new compliance rules.",
+    "translation": "她一直在新合规规定的灰色地带行事。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 279,
+    "text": "We need to have a frank conversation about resource allocation.",
+    "translation": "我们需要就资源分配进行一次坦诚的对话。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 280,
+    "text": "His work ethic is unmatched — he's first in and last out every day.",
+    "translation": "他的职业精神无人能及——每天第一个到、最后一个走。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 281,
+    "text": "This is a greenfield opportunity — we get to build from scratch.",
+    "translation": "这是一个从零开始的全新机会——我们可以白手起家。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 282,
+    "text": "She needs to manage expectations better with the client.",
+    "translation": "她需要更好地管理客户的期望值。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 283,
+    "text": "Let's make sure we have air cover from legal before proceeding.",
+    "translation": "在推进之前，我们要确保有法务部门的支持和保障。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 284,
+    "text": "He's great at synthesizing data into actionable insights.",
+    "translation": "他非常擅长把数据综合提炼成可执行的洞察。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 285,
+    "text": "We need to protect the roadmap from scope creep.",
+    "translation": "我们需要防止需求蔓延侵蚀产品路线图。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 286,
+    "text": "She's been tasked with building a scalable go-to-market strategy.",
+    "translation": "她被委以构建可扩展的市场推广策略的任务。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 287,
+    "text": "We should pressure-test our assumptions before the board meeting.",
+    "translation": "在董事会会议之前，我们应该对自己的假设进行压力测试。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 288,
+    "text": "He's been working to build more consensus across the leadership team.",
+    "translation": "他一直致力于在领导团队中建立更多共识。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 289,
+    "text": "The roadmap is subject to change based on customer feedback.",
+    "translation": "路线图可能会根据客户反馈进行调整。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 290,
+    "text": "She's driving a lot of cross-functional initiatives this quarter.",
+    "translation": "这个季度她在推动很多跨职能项目。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 291,
+    "text": "We need to create a more inclusive environment for hybrid workers.",
+    "translation": "我们需要为混合办公的员工创造更具包容性的环境。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 292,
+    "text": "He presented the findings with remarkable intellectual humility.",
+    "translation": "他以令人钦佩的知识谦逊态度呈现了研究结果。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 293,
+    "text": "We're trying to operationalize the new values across the organization.",
+    "translation": "我们正努力在整个组织中将新价值观付诸实践。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 294,
+    "text": "Her ability to give candid feedback without being harsh is a real skill.",
+    "translation": "她能坦率地给出反馈而不显得苛刻，这是真正的技能。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 295,
+    "text": "We need to figure out a sustainable pace for the team — burnout is real.",
+    "translation": "我们需要为团队找到一个可持续的工作节奏——职业倦怠是真实存在的。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 296,
+    "text": "She's really good at connecting the dots between different workstreams.",
+    "translation": "她非常擅长将不同工作流之间的关联串联起来。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 297,
+    "text": "Let's make this decision data-driven rather than based on gut feel.",
+    "translation": "我们要让这个决定基于数据，而不是凭直觉。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 298,
+    "text": "We've been running a lot of A/B tests to optimize the user journey.",
+    "translation": "我们进行了大量A/B测试来优化用户旅程。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 299,
+    "text": "Her emotional intelligence really sets her apart as a leader.",
+    "translation": "她的情商真的让她作为领导者脱颖而出。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 300,
+    "text": "Can we carve out time to do a proper retrospective on this sprint?",
+    "translation": "我们能否专门抽出时间对这次冲刺做一个正式的回顾？",
+    "category": "职场进阶"
+  },
+  {
+    "id": 301,
+    "text": "I'm at a loss for words — I didn't expect that at all.",
+    "translation": "我无言以对——完全没想到会这样。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 302,
+    "text": "She's been carrying a lot of unresolved grief from the loss.",
+    "translation": "她一直背负着因失去亲人而产生的诸多未解的悲伤。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 303,
+    "text": "I have such mixed feelings about the whole situation.",
+    "translation": "对整件事我有非常复杂的情感。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 304,
+    "text": "He's been struggling with a lot of low-grade anxiety lately.",
+    "translation": "他最近一直在与持续的低度焦虑作斗争。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 305,
+    "text": "I feel like I'm constantly walking on eggshells around her.",
+    "translation": "我感觉在她面前总是如履薄冰、小心翼翼。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 306,
+    "text": "There's a sense of melancholy I can't quite shake.",
+    "translation": "有一种忧郁感我怎么都甩不掉。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 307,
+    "text": "I've been feeling really emotionally drained after those conversations.",
+    "translation": "那些对话之后我感到情感上非常疲惫。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 308,
+    "text": "She has a deep-seated fear of abandonment that affects her relationships.",
+    "translation": "她对被遗弃有根深蒂固的恐惧，这影响了她的人际关系。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 309,
+    "text": "He tends to intellectualize his feelings rather than actually process them.",
+    "translation": "他倾向于用理智来分析感受，而不是真正去消化它们。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 310,
+    "text": "I'm still trying to wrap my head around what happened.",
+    "translation": "我还在努力消化发生的一切。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 311,
+    "text": "That movie left me feeling genuinely unsettled for days.",
+    "translation": "那部电影让我真实地感到不安，持续了好几天。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 312,
+    "text": "She's been oscillating between hope and despair all week.",
+    "translation": "整整一周她都在希望与绝望之间来回摇摆。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 313,
+    "text": "I felt a surge of pride watching my kid cross the finish line.",
+    "translation": "看到我的孩子冲过终点线，我感到一阵自豪涌上心头。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 314,
+    "text": "He's been numbing himself with work instead of dealing with his feelings.",
+    "translation": "他一直用工作来麻木自己，而不是去面对自己的感受。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 315,
+    "text": "I was overcome with a sense of longing I couldn't explain.",
+    "translation": "我被一种无法言说的渴望感所淹没。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 316,
+    "text": "There's a fine line between confidence and arrogance.",
+    "translation": "自信与傲慢之间只有一线之隔。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 317,
+    "text": "She masks her insecurity with humor, but it's not hard to see through.",
+    "translation": "她用幽默掩盖自己的不安全感，但不难看穿。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 318,
+    "text": "I felt a complicated mix of relief and guilt when it was finally over.",
+    "translation": "事情终于结束时，我感到一种复杂的宽慰与愧疚交织在一起。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 319,
+    "text": "He's been in a funk since the breakup and can't seem to snap out of it.",
+    "translation": "他自从分手后就一直情绪低落，似乎无法从中走出来。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 320,
+    "text": "I genuinely feel seen when she listens to me like that.",
+    "translation": "当她那样倾听我时，我真的感到被看见、被理解了。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 321,
+    "text": "That rejection stung more than I expected.",
+    "translation": "那次拒绝比我预料的更刺痛了我。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 322,
+    "text": "I've been having a hard time sitting with uncertainty.",
+    "translation": "我一直很难安然接受不确定性。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 323,
+    "text": "She exudes a quiet confidence that draws people to her.",
+    "translation": "她散发着一种低调的自信，让人不由自主地被她吸引。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 324,
+    "text": "I'm not angry — I'm deeply disappointed, which is worse.",
+    "translation": "我不是生气——我是深深地失望，这比生气更难受。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 325,
+    "text": "He's been projecting his own frustrations onto the rest of the team.",
+    "translation": "他一直在把自己的挫败感转移到团队其他人身上。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 326,
+    "text": "I couldn't quite put my finger on why I felt so uneasy.",
+    "translation": "我说不清楚为什么感到如此不安。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 327,
+    "text": "There's a bittersweet quality to watching your kids grow up.",
+    "translation": "看着孩子们长大，有一种甜蜜又心酸的感觉。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 328,
+    "text": "She's been grappling with imposter syndrome since her promotion.",
+    "translation": "自从升职以来，她一直在与冒充者综合征作斗争。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 329,
+    "text": "I was blindsided by how emotional I got at the ceremony.",
+    "translation": "我在典礼上情绪激动的程度让自己都始料未及。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 330,
+    "text": "He tends to catastrophize even minor setbacks.",
+    "translation": "他连小挫折也容易过度悲观，往最坏处想。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 331,
+    "text": "I feel a deep sense of gratitude I don't always know how to express.",
+    "translation": "我心中有一种深深的感激，却不总是知道如何表达。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 332,
+    "text": "She carries the emotional labor in that relationship almost entirely alone.",
+    "translation": "那段关系中的情感劳动几乎完全由她一个人承担。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 333,
+    "text": "I'm learning to sit with discomfort instead of running from it.",
+    "translation": "我正在学习与不适共处，而不是逃避它。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 334,
+    "text": "He has trouble being vulnerable even with people he loves.",
+    "translation": "即使面对自己爱的人，他也很难敞开心扉、展示脆弱。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 335,
+    "text": "I feel a simmering resentment that I haven't been able to let go of.",
+    "translation": "我心底积压着一种挥之不去的怨恨。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 336,
+    "text": "She's finally starting to unpack some of her childhood trauma.",
+    "translation": "她终于开始梳理和面对一些童年创伤了。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 337,
+    "text": "I feel a kind of wistfulness whenever I drive through my old neighborhood.",
+    "translation": "每次开车经过老街坊，我都会涌起一种淡淡的怀旧与惆怅。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 338,
+    "text": "That apology finally gave me the closure I needed.",
+    "translation": "那次道歉终于给了我久违的释然与了结。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 339,
+    "text": "I've been feeling emotionally raw since the diagnosis.",
+    "translation": "自从得到诊断结果，我一直情绪上非常脆弱、不堪一击。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 340,
+    "text": "She seemed indifferent on the surface but was clearly hurting inside.",
+    "translation": "她表面上看起来漠然，但内心显然在痛苦挣扎。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 341,
+    "text": "I've been hyper-vigilant ever since that incident.",
+    "translation": "自那件事之后，我一直处于高度警觉的状态。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 342,
+    "text": "He struggles with an ingrained need for external validation.",
+    "translation": "他一直在与根深蒂固的外部认可需求作斗争。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 343,
+    "text": "I find it hard to celebrate my wins without immediately downplaying them.",
+    "translation": "我很难在庆祝自己的成就的同时不立刻轻描淡写地贬低它。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 344,
+    "text": "There's something deeply comforting about being fully understood.",
+    "translation": "被人完全理解是一种深深的慰藉。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 345,
+    "text": "She felt an unexpected wave of nostalgia at the smell of fresh rain.",
+    "translation": "新雨的气息让她意外地涌起了一阵怀旧之情。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 346,
+    "text": "I'm not sure if what I'm feeling is sadness or just exhaustion.",
+    "translation": "我不确定我现在的感受是悲伤还是单纯的疲惫。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 347,
+    "text": "He finally opened up about the shame he'd been carrying for years.",
+    "translation": "他终于倾诉了多年来一直压在心底的羞耻感。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 348,
+    "text": "I feel simultaneously proud and terrified about this new chapter.",
+    "translation": "对于这个新阶段，我同时感到既骄傲又恐惧。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 349,
+    "text": "She's learned to recognize her triggers and respond rather than react.",
+    "translation": "她已经学会识别自己的情绪触发点，并选择回应而非被动反应。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 350,
+    "text": "That conversation left me with a lot to sit with and reflect on.",
+    "translation": "那次对话让我有很多需要慢慢消化和反思的东西。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 351,
+    "text": "He's been going through a lot — cut him some slack.",
+    "translation": "他最近经历了很多——对他宽容一点吧。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 352,
+    "text": "I'm lowkey obsessed with this new show on Netflix.",
+    "translation": "我低调地迷上了网飞上的这个新剧。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 353,
+    "text": "She absolutely bodied that presentation.",
+    "translation": "她那个演示完全碾压全场。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 354,
+    "text": "That's a major red flag — I wouldn't trust him.",
+    "translation": "那是个大大的红旗警告——我不会信任他的。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 355,
+    "text": "We're all just out here doing our best, honestly.",
+    "translation": "老实说，我们都只是在尽力而为。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 356,
+    "text": "No cap, that was the best meal I've had all year.",
+    "translation": "不开玩笑，那是我今年吃过的最好的一顿饭。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 357,
+    "text": "She really said what she said and I respect that.",
+    "translation": "她确实说了她说的话，我很欣赏这一点。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 358,
+    "text": "I'm not even going to touch that topic — it's way too controversial.",
+    "translation": "我根本不打算碰那个话题——太有争议性了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 359,
+    "text": "This whole thing has me in my feels.",
+    "translation": "这整件事让我情绪好复杂。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 360,
+    "text": "She's been chronically online — it's starting to affect her real life.",
+    "translation": "她已经网络成瘾了——这开始影响她的现实生活。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 361,
+    "text": "I called him out and he got super defensive about it.",
+    "translation": "我当面指出了他的问题，他对此变得非常防御。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 362,
+    "text": "That explanation was so unnecessarily convoluted — just keep it simple.",
+    "translation": "那个解释绕得毫无必要——简单说就好。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 363,
+    "text": "She's in her villain era and honestly I respect it.",
+    "translation": "她现在进入了'反派模式'，说实话我挺欣赏的。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 364,
+    "text": "He completely ghosted after three weeks of daily texting.",
+    "translation": "每天聊了三个星期后，他突然完全消失不见了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 365,
+    "text": "I need to touch grass — I've been inside for four days straight.",
+    "translation": "我需要出去透透气——我已经连续在家待了四天了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 366,
+    "text": "This situation is giving very chaotic energy.",
+    "translation": "这个情况散发着一种混乱的气场。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 367,
+    "text": "She's the main character and she knows it.",
+    "translation": "她就是主角本人，而且她清楚地知道这一点。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 368,
+    "text": "That take is so hot I'm surprised it didn't burn the internet down.",
+    "translation": "那个观点真是太火辣了，我很惊讶它没把互联网烧掉。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 369,
+    "text": "I'm not in the headspace for drama right now.",
+    "translation": "我现在没有心情处理这些鸡毛蒜皮的事。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 370,
+    "text": "He really said 'new phone, who dis' to accountability.",
+    "translation": "他对责任感真的来了个'新手机，你是谁'——完全不认账。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 371,
+    "text": "We love to see it — that's a W for the whole community.",
+    "translation": "太棒了——这对整个社区来说都是一场胜利。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 372,
+    "text": "She's really out here living her best life.",
+    "translation": "她真的在过自己最精彩的生活。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 373,
+    "text": "This generation really said 'soft life only' and I'm here for it.",
+    "translation": "这一代人真的说了'只要安逸的生活'，我完全支持。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 374,
+    "text": "Stop gatekeeping the good restaurants — share the wealth.",
+    "translation": "别把好餐厅藏着掖着了——大家一起分享嘛。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 375,
+    "text": "He really fumbled the bag on that negotiation.",
+    "translation": "他在那次谈判中真的是自毁前程、白白错失了机会。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 376,
+    "text": "The way she handled that was so unhinged, but kind of iconic.",
+    "translation": "她处理那件事的方式真的很离谱，但某种程度上又很标志性。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 377,
+    "text": "I'm going to romanticize my commute — it's the only way to survive it.",
+    "translation": "我要把通勤时间浪漫化——这是熬过去的唯一方法。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 378,
+    "text": "That movie lives rent-free in my head.",
+    "translation": "那部电影在我脑海里免费住下了，挥之不去。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 379,
+    "text": "She secured the bag and we're all proud of her.",
+    "translation": "她成功拿到了那笔钱，我们都为她感到骄傲。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 380,
+    "text": "This is such a vibe — I could stay here forever.",
+    "translation": "这氛围太对了——我可以永远待在这里。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 381,
+    "text": "He's always in his bag when he's working on music.",
+    "translation": "他在创作音乐时总是进入最佳状态。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 382,
+    "text": "The audacity of some people genuinely astounds me.",
+    "translation": "有些人的厚颜无耻真的让我瞠目结舌。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 383,
+    "text": "We been knew — that was obvious months ago.",
+    "translation": "我们早就知道了——几个月前就很明显了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 384,
+    "text": "She's built different and that's not an insult.",
+    "translation": "她就是不一样的存在，这可不是在骂人。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 385,
+    "text": "That's giving exactly what it was supposed to give.",
+    "translation": "那恰好给出了它应有的感觉，完全对味。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 386,
+    "text": "I feel like this era of my life is very much a character-building arc.",
+    "translation": "我感觉我人生的这个阶段非常像一段塑造性格的剧情弧。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 387,
+    "text": "He was absolutely eating on that dance floor.",
+    "translation": "他在舞池里表现得太精彩了，完全闪耀全场。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 388,
+    "text": "I'm trying to move in silence until things are ready to announce.",
+    "translation": "我想低调行事，等到时机成熟再公布。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 389,
+    "text": "She passed the vibe check immediately.",
+    "translation": "她立刻通过了氛围检验，大家都觉得她很合拍。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 390,
+    "text": "The way this all played out is genuinely unhinged.",
+    "translation": "这整件事发展的方式真的让人匪夷所思。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 391,
+    "text": "He who laughs last laughs best — just wait for it.",
+    "translation": "笑到最后的人笑得最开心——等着瞧吧。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 392,
+    "text": "You can't have your cake and eat it too.",
+    "translation": "鱼与熊掌不可兼得。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 393,
+    "text": "She's been sweeping her problems under the rug for years.",
+    "translation": "多年来她一直在掩盖自己的问题，假装没事。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 394,
+    "text": "He tried to talk his way out of it and dug himself deeper.",
+    "translation": "他试图用嘴皮子解脱困境，结果越陷越深。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 395,
+    "text": "When push comes to shove, you'll know who's really in your corner.",
+    "translation": "关键时刻，你才会知道谁是真正支持你的人。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 396,
+    "text": "She's been living on borrowed time with that business model.",
+    "translation": "她那种商业模式是在透支未来、苟延残喘。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 397,
+    "text": "Actions speak louder than words, and his actions say a lot.",
+    "translation": "行动胜于言辞，他的行动说明了很多问题。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 398,
+    "text": "He tried to get the best of both worlds and ended up with neither.",
+    "translation": "他想两全其美，结果两头落空。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 399,
+    "text": "Don't count your chickens before they hatch.",
+    "translation": "不要在事情成功之前就过早地庆祝。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 400,
+    "text": "She tends to wear her heart on her sleeve.",
+    "translation": "她总是把感情挂在脸上，从不掩饰。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 401,
+    "text": "There's no point in crying over spilled milk.",
+    "translation": "覆水难收，为已发生的事情哭泣毫无意义。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 402,
+    "text": "He's been trying to read between the lines of her messages.",
+    "translation": "他一直在试图解读她信息背后的弦外之音。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 403,
+    "text": "She threw caution to the wind and quit her job to travel.",
+    "translation": "她不顾一切，辞掉工作去旅行了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 404,
+    "text": "The proof is in the pudding — results speak for themselves.",
+    "translation": "事实胜于雄辩——结果自会说明一切。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 405,
+    "text": "He burned bridges he'll wish he hadn't once the dust settles.",
+    "translation": "他断绝了一些关系，等尘埃落定后他会后悔的。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 406,
+    "text": "She's always trying to kill two birds with one stone.",
+    "translation": "她总是试图一石二鸟，一举两得。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 407,
+    "text": "Don't throw the baby out with the bathwater when restructuring.",
+    "translation": "重组时不要因噎废食，不要连好的部分也一起丢掉。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 408,
+    "text": "He likes to play both sides and it's going to catch up with him.",
+    "translation": "他喜欢两面讨好，这迟早会让他付出代价。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 409,
+    "text": "I took everything with a grain of salt after her track record.",
+    "translation": "鉴于她的过往记录，我对她说的一切都半信半疑。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 410,
+    "text": "She's in way over her head with this project.",
+    "translation": "她完全没有能力驾驭这个项目，已经超出她的能力范围了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 411,
+    "text": "He's been playing it by ear since the plan fell apart.",
+    "translation": "计划泡汤后，他一直在随机应变。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 412,
+    "text": "Sometimes you just have to let sleeping dogs lie.",
+    "translation": "有时候你只能让那些麻烦的事情就这么过去，别再去挑起旧事端。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 413,
+    "text": "She managed to get a foot in the door at a top firm.",
+    "translation": "她成功在一家顶级公司打入了大门，获得了进入的机会。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 414,
+    "text": "He finally showed his true colors when things got difficult.",
+    "translation": "当事情变得困难时，他终于暴露了真实面目。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 415,
+    "text": "We're all just riding out the storm at this point.",
+    "translation": "我们现在都只是在默默熬过这场风暴。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 416,
+    "text": "She called a spade a spade and the room went silent.",
+    "translation": "她直言不讳，整个房间瞬间安静下来。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 417,
+    "text": "He's been stretching the truth so long he believes it himself.",
+    "translation": "他撒谎撒了太久，连自己都信以为真了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 418,
+    "text": "Once bitten, twice shy — she's not rushing into anything new.",
+    "translation": "一朝被蛇咬，十年怕井绳——她不会急着开始新的事情了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 419,
+    "text": "He went against the grain and it worked out in his favor.",
+    "translation": "他选择了逆流而行，结果对他有利。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 420,
+    "text": "She's always picking up the slack that others leave behind.",
+    "translation": "她总是在弥补别人留下的空缺。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 421,
+    "text": "Can we get everyone on the same page before the kickoff?",
+    "translation": "我们能在启动会之前让所有人达成共识吗？",
+    "category": "职场进阶"
+  },
+  {
+    "id": 422,
+    "text": "She's been quarterbacking this initiative from day one.",
+    "translation": "她从第一天起就在主导这个项目。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 423,
+    "text": "We need to harden our SLAs before we take on more enterprise clients.",
+    "translation": "在接纳更多企业客户之前，我们需要强化服务水平协议。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 424,
+    "text": "He's been heads-down on the technical architecture all week.",
+    "translation": "他整整一周都在埋头研究技术架构。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 425,
+    "text": "Let's not let perfect be the enemy of good here.",
+    "translation": "在这里我们不要因为追求完美而耽误了推进。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 426,
+    "text": "We need to build in more redundancy to avoid single points of failure.",
+    "translation": "我们需要增加更多冗余，以避免单点故障。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 427,
+    "text": "She's been a strong advocate for psychological safety on the team.",
+    "translation": "她一直是团队心理安全感的有力倡导者。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 428,
+    "text": "We're going to need to reprioritize given the latest constraints.",
+    "translation": "鉴于最新的限制条件，我们需要重新调整优先级。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 429,
+    "text": "He gave a thorough debrief after the client site visit.",
+    "translation": "他在客户现场参观结束后进行了详尽的汇报总结。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 430,
+    "text": "We should benchmark against industry leaders, not just direct competitors.",
+    "translation": "我们应该以行业领导者为标杆，而不仅仅是直接竞争对手。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 431,
+    "text": "She runs very tight meetings — you won't find much dead air.",
+    "translation": "她主持的会议效率很高——你不会发现有多少冷场时间。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 432,
+    "text": "We're trying to de-risk this launch by doing a limited beta first.",
+    "translation": "我们先进行小范围测试来降低此次发布的风险。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 433,
+    "text": "He's been coaching his direct reports toward more strategic thinking.",
+    "translation": "他一直在引导他的直属下属培养更具战略性的思维。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 434,
+    "text": "We need to create a more compelling value proposition for this segment.",
+    "translation": "我们需要为这个细分市场打造更有说服力的价值主张。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 435,
+    "text": "The feedback loop between sales and product is broken — we need to fix it.",
+    "translation": "销售和产品之间的反馈循环已经断了——我们需要修复它。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 436,
+    "text": "She's been instrumental in rebuilding trust with that key account.",
+    "translation": "她在重建与那个关键客户的信任方面起到了至关重要的作用。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 437,
+    "text": "Let's be intentional about how we structure this conversation.",
+    "translation": "我们要有意识地去把握这场对话的结构框架。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 438,
+    "text": "He consistently brings a collaborative spirit to cross-team work.",
+    "translation": "他在跨团队合作中始终体现出协作精神。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 439,
+    "text": "We need to reduce our dependency on manual processes — it's not scalable.",
+    "translation": "我们需要减少对手工流程的依赖——这不可扩展。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 440,
+    "text": "She's been championing diversity hiring at the executive level.",
+    "translation": "她一直在高管层面积极推动多元化招聘。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 441,
+    "text": "He's trying to build a narrative around the company's turnaround story.",
+    "translation": "他正试图围绕公司的转型故事构建一套叙事逻辑。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 442,
+    "text": "Let's make sure we have the right people in the room for this decision.",
+    "translation": "我们要确保参与这个决策的都是合适的人。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 443,
+    "text": "She has a strong bias for action — she rarely waits for perfect information.",
+    "translation": "她有很强的行动倾向——她很少等待完美的信息才行动。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 444,
+    "text": "We need to harden our defensibility story before the investor meeting.",
+    "translation": "在投资者会议之前，我们需要强化我们的护城河叙述。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 445,
+    "text": "I'd like to propose we establish a more formalized feedback cadence.",
+    "translation": "我建议我们建立一个更正式的反馈节奏机制。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 446,
+    "text": "He needs to learn how to disagree and commit rather than just sulking.",
+    "translation": "他需要学会如何在异议后选择承诺执行，而不是一味消极抵触。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 447,
+    "text": "We should surface these risks to leadership before they become issues.",
+    "translation": "我们应该在这些风险变成问题之前就向领导层提出来。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 448,
+    "text": "She's been modeling the behavior she wants to see across the org.",
+    "translation": "她一直在以自己的行为为整个组织树立榜样。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 449,
+    "text": "We're looking to aggressively expand our total addressable market.",
+    "translation": "我们正积极寻求大幅扩大我们的总可寻址市场。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 450,
+    "text": "He flagged the dependency early and it saved us weeks of rework.",
+    "translation": "他很早就指出了这个依赖关系，为我们节省了数周的返工。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 451,
+    "text": "I'm feeling really depleted — I think I need a mental health day.",
+    "translation": "我感到精力严重透支——我想我需要休一天心理健康假。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 452,
+    "text": "She's learning to validate her own feelings instead of seeking approval.",
+    "translation": "她正在学着认可自己的感受，而不是寻求别人的认同。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 453,
+    "text": "He tends to shut down emotionally when things get intense.",
+    "translation": "当事情变得激烈时，他倾向于情感上的自我关闭。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 454,
+    "text": "I've been holding onto this anger for way too long.",
+    "translation": "我这种愤怒已经憋得太久了。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 455,
+    "text": "There's something liberating about letting go of people-pleasing.",
+    "translation": "放弃取悦他人有一种解放感。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 456,
+    "text": "She's been working on her self-compassion and it shows.",
+    "translation": "她一直在培养自我慈悲，这从她身上看得出来。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 457,
+    "text": "He internalized a lot of criticism growing up and it still affects him.",
+    "translation": "他成长过程中内化了很多批评，这至今仍影响着他。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 458,
+    "text": "I struggle with feeling like I'm never doing enough.",
+    "translation": "我总是觉得自己做得不够，这让我很困扰。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 459,
+    "text": "She's been reclaiming her sense of identity after the divorce.",
+    "translation": "离婚后她一直在重新找回自我认同感。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 460,
+    "text": "I feel a kind of existential dread whenever I think too far into the future.",
+    "translation": "每当我想太远的未来，就会涌起一种存在主义式的恐惧感。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 461,
+    "text": "He's more emotionally available now than he's ever been.",
+    "translation": "他现在在情感上比以往任何时候都更有担当和开放度。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 462,
+    "text": "I've been doing a lot of self-reflection lately — it's uncomfortable but necessary.",
+    "translation": "我最近做了很多自我反思——很不舒服，但很有必要。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 463,
+    "text": "She had a panic attack in the middle of the night and called me.",
+    "translation": "她半夜突然惊恐发作，打电话给了我。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 464,
+    "text": "I finally feel like myself again after a really hard two years.",
+    "translation": "经历了非常艰难的两年后，我终于再次感觉到了自我。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 465,
+    "text": "He's been grappling with a sense of purposelessness since retiring.",
+    "translation": "退休以来他一直在与一种无目的感作斗争。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 466,
+    "text": "I don't want to minimize what she's going through.",
+    "translation": "我不想轻视她正在经历的一切。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 467,
+    "text": "She carries herself with a dignity that commands respect.",
+    "translation": "她举止中透露出一种令人肃然起敬的尊严。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 468,
+    "text": "I've been more attuned to my emotional needs since starting therapy.",
+    "translation": "自从开始接受心理咨询，我对自己的情感需求更加关注了。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 469,
+    "text": "He felt a deep sense of shame he hadn't anticipated.",
+    "translation": "他感受到了一种他意料之外的深深羞耻感。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 470,
+    "text": "I'm realizing that grief doesn't follow a straight line.",
+    "translation": "我逐渐意识到，悲伤并不是按直线推进的。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 471,
+    "text": "She finds it incredibly hard to ask for help even when she's struggling.",
+    "translation": "即使在挣扎中，她也觉得向别人寻求帮助极其困难。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 472,
+    "text": "I've been sitting with a lot of unspoken words lately.",
+    "translation": "最近我一直憋着很多没说出口的话。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 473,
+    "text": "He genuinely lit up when talking about his kids.",
+    "translation": "谈到他的孩子们时，他眼睛里真的放出了光。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 474,
+    "text": "I'm trying to hold space for her without trying to fix everything.",
+    "translation": "我在试着为她提供情感支撑，而不是急于修复一切。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 475,
+    "text": "She's been learning to separate her self-worth from her productivity.",
+    "translation": "她一直在学习把自我价值与生产力分开看待。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 476,
+    "text": "I slid into her DMs and somehow it worked out.",
+    "translation": "我私信了她，结果居然成了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 477,
+    "text": "He went full goblin mode after working from home for two years.",
+    "translation": "在家工作了两年后，他完全进入了'懒惰蜷缩'模式。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 478,
+    "text": "She's been doom-scrolling for hours and now she's spiraling.",
+    "translation": "她已经刷了好几个小时的负面信息流，现在整个人陷入了焦虑漩涡。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 479,
+    "text": "I'm doing a digital detox this weekend — no phone, no social media.",
+    "translation": "这个周末我要做数字排毒——不用手机，不刷社交媒体。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 480,
+    "text": "That's such a boomer take — things have changed.",
+    "translation": "那真是老一代人的想法——时代已经变了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 481,
+    "text": "The plot twist I did not see coming.",
+    "translation": "这个剧情反转我完全没想到。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 482,
+    "text": "She's been quiet quitting for months and management hasn't noticed.",
+    "translation": "她已经'安静离职'好几个月了，管理层还没发现。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 483,
+    "text": "This looks like a case of nepo baby energy if I'm being honest.",
+    "translation": "说实话，这看起来就是靠关系上位的典型案例。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 484,
+    "text": "I can't believe he actually went through with it — absolute legend.",
+    "translation": "我不敢相信他真的做到了——绝对的传奇人物。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 485,
+    "text": "She understood the assignment and delivered something iconic.",
+    "translation": "她领会了任务的精髓，交出了一件标志性的作品。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 486,
+    "text": "That's the most cursed thing I've seen all week.",
+    "translation": "这是我这周看到的最诡异的东西。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 487,
+    "text": "He's been soft-launching his new girlfriend on Instagram.",
+    "translation": "他一直在Instagram上偷偷预热介绍他的新女友。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 488,
+    "text": "The way the fandom collectively lost their minds over that finale.",
+    "translation": "粉丝群体在那个大结局上集体崩溃的方式，真的太夸张了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 489,
+    "text": "She's giving 'I just got out of a long relationship' and it's showing.",
+    "translation": "她表现出一副'我刚走出长期关系'的样子，而且很明显。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 490,
+    "text": "I'm not going to yuck someone else's yum.",
+    "translation": "我不会去扫别人的兴、否定别人喜欢的东西。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 491,
+    "text": "He's been gaslighting himself into thinking it's fine.",
+    "translation": "他一直在自我洗脑，让自己相信一切都没问题。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 492,
+    "text": "The collective delusion is real — everyone knows this brand is struggling.",
+    "translation": "集体幻觉是真实存在的——大家都知道这个品牌在苦苦挣扎。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 493,
+    "text": "She's in her flop era but she's owning it completely.",
+    "translation": "她正处于'摆烂期'，但她完全坦然接受。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 494,
+    "text": "I refuse to engage with that level of discourse online.",
+    "translation": "我拒绝在网上与那种层次的讨论纠缠。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 495,
+    "text": "That was rent-free real estate in everyone's brain for weeks.",
+    "translation": "那件事在大家脑海里无偿住了好几周。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 496,
+    "text": "She's always been the 'girl who has it together' archetype in her friend group.",
+    "translation": "在她的朋友圈里，她一直是那个'凡事都安排妥当'的形象代表。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 497,
+    "text": "He tried to ratio the CEO and it backfired spectacularly.",
+    "translation": "他试图在评论区压过CEO的帖子，结果引发了惨烈的反效果。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 498,
+    "text": "We don't talk about that era of the internet — it was unhinged.",
+    "translation": "我们不谈那个互联网时代——那真的太疯狂了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 499,
+    "text": "She's radiating main character energy today.",
+    "translation": "她今天散发着十足的主角气场。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 500,
+    "text": "I love the plot of my life even when it's messy.",
+    "translation": "即使一团糟，我也热爱我生命的这段剧情。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 501,
+    "text": "She's got a knack for making everyone in the room feel comfortable.",
+    "translation": "她有一种天赋，能让房间里的每个人都感到舒适自在。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 502,
+    "text": "He really struck while the iron was hot.",
+    "translation": "他真的是趁热打铁，抓住了最佳时机。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 503,
+    "text": "She always gives credit where credit is due.",
+    "translation": "她总是该表扬谁就表扬谁，从不抢功。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 504,
+    "text": "He's been sitting on the fence about whether to accept the offer.",
+    "translation": "他一直在犹豫要不要接受这个邀约。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 505,
+    "text": "They really pulled out all the stops for the launch event.",
+    "translation": "他们为发布活动真的是全力以赴、不遗余力。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 506,
+    "text": "She turned the tables on her critics with that performance.",
+    "translation": "她用那次表演彻底扭转了局面，让批评者哑口无言。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 507,
+    "text": "He keeps adding fuel to the fire instead of calming things down.",
+    "translation": "他不断地火上浇油，而不是让事情平息下来。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 508,
+    "text": "She managed to weather the storm without losing her composure.",
+    "translation": "她在风暴中坚持下来，始终保持镇定。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 509,
+    "text": "He's been trying to get back on the horse after the failure.",
+    "translation": "失败后他一直在努力重整旗鼓、东山再起。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 510,
+    "text": "We're not out of the woods yet — there's still a lot of risk.",
+    "translation": "我们还没有走出险境——仍然存在很大的风险。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 511,
+    "text": "She tends to get cold feet right before committing to anything big.",
+    "translation": "在承诺任何重大事项之前，她往往会临阵退缩。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 512,
+    "text": "He's been trying to mend fences with his former business partner.",
+    "translation": "他一直试图修复与前商业伙伴之间的关系。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 513,
+    "text": "She drew a line in the sand and they respected it.",
+    "translation": "她划定了底线，他们也予以了尊重。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 514,
+    "text": "He's been spinning his wheels without making any real progress.",
+    "translation": "他一直在原地打转，毫无实质性的进展。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 515,
+    "text": "That's water under the bridge — we've moved past it.",
+    "translation": "那都是陈年旧事了——我们已经翻篇了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 516,
+    "text": "She laid all her cards on the table during the negotiation.",
+    "translation": "她在谈判中把底牌全部摊开了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 517,
+    "text": "He's always the one to break the ice in awkward social situations.",
+    "translation": "在尴尬的社交场合，他总是第一个打破僵局的人。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 518,
+    "text": "She moved the goalposts halfway through the project.",
+    "translation": "她在项目进行到一半时改变了目标和要求。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 519,
+    "text": "He threw a wrench in the entire plan with his last-minute concerns.",
+    "translation": "他在最后一刻提出的担忧搅乱了整个计划。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 520,
+    "text": "She's been keeping her options open instead of committing.",
+    "translation": "她一直在广撒网、保留选项，而不愿意作出承诺。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 521,
+    "text": "He needs to take a step back and look at the bigger picture.",
+    "translation": "他需要退一步看清楚更宏观的全局。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 522,
+    "text": "We're at a crossroads and the decision we make now will define us.",
+    "translation": "我们正处在一个十字路口，现在做出的决定将会定义我们。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 523,
+    "text": "She really hit it out of the park with the annual report.",
+    "translation": "她在年度报告上的表现真的是精彩绝伦，远超预期。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 524,
+    "text": "He's been barking up the wrong tree with that solution.",
+    "translation": "他那个解决方案完全找错了方向。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 525,
+    "text": "That deal was a real coup for our small team.",
+    "translation": "那笔交易对我们这个小团队来说是真正的重大胜利。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 526,
+    "text": "We need to take the bull by the horns on this compliance issue.",
+    "translation": "我们需要主动出击，正面解决这个合规问题。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 527,
+    "text": "She's been doing a lot of heavy lifting across multiple departments.",
+    "translation": "她一直在多个部门扛着大量的重活。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 528,
+    "text": "Let's not let this opportunity slip through our fingers.",
+    "translation": "我们不能让这个机会从指缝间溜走。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 529,
+    "text": "He needs to learn when to delegate instead of doing everything himself.",
+    "translation": "他需要学会何时授权给别人，而不是事事亲力亲为。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 530,
+    "text": "We're trying to future-proof our infrastructure before the next growth phase.",
+    "translation": "我们正在为下一个增长阶段对基础设施进行前瞻性布局。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 531,
+    "text": "She's been laser-focused on the metrics that actually matter.",
+    "translation": "她一直聚焦于真正重要的关键指标。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 532,
+    "text": "The team is feeling a lot of change fatigue right now.",
+    "translation": "团队现在感受到了很严重的变革疲劳。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 533,
+    "text": "We need to find ways to democratize access to leadership opportunities.",
+    "translation": "我们需要找到让更多人平等获得领导力发展机会的方式。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 534,
+    "text": "He's been really consistent in following through on his commitments.",
+    "translation": "他在兑现承诺方面一直非常稳定可靠。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 535,
+    "text": "She managed to get executive buy-in with a surprisingly short pitch.",
+    "translation": "她用一个出乎意料简短的陈述获得了高管层的认可。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 536,
+    "text": "We need to create more white space in our planning for unforeseen issues.",
+    "translation": "我们需要在规划中留出更多缓冲空间，以应对不可预见的问题。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 537,
+    "text": "He's been doing a lot of stakeholder management behind the scenes.",
+    "translation": "他一直在幕后进行大量的利益相关者管理工作。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 538,
+    "text": "Can you ballpark the cost before we submit the proposal?",
+    "translation": "在我们提交提案之前，你能大概估算一下成本吗？",
+    "category": "职场进阶"
+  },
+  {
+    "id": 539,
+    "text": "She's been very good at managing up throughout this process.",
+    "translation": "在整个过程中，她非常擅长向上管理。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 540,
+    "text": "We should build in some buffer time before the hard deadline.",
+    "translation": "在硬截止日期之前，我们应该预留一些缓冲时间。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 541,
+    "text": "He's been very good at connecting individual work to the big-picture mission.",
+    "translation": "他非常擅长将个人的具体工作与宏观使命目标联系起来。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 542,
+    "text": "Let's make sure the handoff process is airtight before she goes on leave.",
+    "translation": "在她休假之前，我们要确保交接流程万无一失。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 543,
+    "text": "She's been the glue holding the team together during this transition.",
+    "translation": "在这次过渡期间，她一直是凝聚团队的核心力量。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 544,
+    "text": "We need to run a more structured discovery process with new prospects.",
+    "translation": "我们需要对新的潜在客户进行更系统化的需求探索。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 545,
+    "text": "He's been putting in the work and the numbers are finally reflecting it.",
+    "translation": "他一直在努力付出，数字终于开始体现出来了。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 546,
+    "text": "We should do a competitive teardown to see where we're lagging.",
+    "translation": "我们应该做一次竞争对手拆解分析，看看我们落后在哪里。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 547,
+    "text": "She's always a few steps ahead — it's what makes her so effective.",
+    "translation": "她总是提前几步布局——这就是她如此高效的原因。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 548,
+    "text": "Let's make sure we're capturing lessons learned at the end of each sprint.",
+    "translation": "我们要确保在每次冲刺结束时都总结经验教训。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 549,
+    "text": "He's been thinking long-term when most people are focused on the quarter.",
+    "translation": "当大多数人关注单季业绩时，他一直在进行长远思考。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 550,
+    "text": "We need to make sure this initiative is tightly scoped before we kick it off.",
+    "translation": "在启动这个项目之前，我们需要确保其范围被清晰界定。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 551,
+    "text": "I've been unpacking why I react so strongly to criticism.",
+    "translation": "我一直在探究为什么我对批评的反应如此强烈。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 552,
+    "text": "She's been working on setting boundaries without feeling guilty about it.",
+    "translation": "她一直在练习设定边界，同时不为此感到内疚。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 553,
+    "text": "There's a quiet desperation under his cheerful exterior.",
+    "translation": "在他开朗的外表下隐藏着一种无声的绝望。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 554,
+    "text": "I feel an overwhelming urge to fix things that aren't mine to fix.",
+    "translation": "我有一种强烈的冲动想去修复那些并不属于我的问题。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 555,
+    "text": "She's been journaling to process everything she can't say out loud.",
+    "translation": "她一直在用写日记来消化所有无法大声说出口的感受。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 556,
+    "text": "He's slowly learning that vulnerability is not weakness.",
+    "translation": "他正在慢慢领悟，脆弱并不是软弱。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 557,
+    "text": "I feel an odd sense of relief now that the worst has happened.",
+    "translation": "最坏的事情已经发生了，我现在反而感到一种奇怪的释怀。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 558,
+    "text": "She struggles with a pervasive sense of not being enough.",
+    "translation": "她一直被一种根深蒂固的'自己不够好'的感受所困扰。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 559,
+    "text": "He learned to hold his emotions with more curiosity than judgment.",
+    "translation": "他学会了带着好奇而非评判去看待自己的情绪。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 560,
+    "text": "There's a particular kind of loneliness that comes with leadership.",
+    "translation": "领导力带来一种特殊的孤独感。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 561,
+    "text": "I felt a rush of adrenaline before stepping on stage.",
+    "translation": "走上舞台前我感到一阵肾上腺素飙升。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 562,
+    "text": "She's been learning that not everything needs her emotional reaction.",
+    "translation": "她正在学着明白，不是每件事都需要她作出情感反应。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 563,
+    "text": "I've been struggling with a creeping sense of irrelevance.",
+    "translation": "我一直在与一种悄然蔓延的被时代遗忘感作斗争。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 564,
+    "text": "He processed the rejection silently and resurfaced stronger.",
+    "translation": "他默默地消化了那次拒绝，再次出现时变得更加强大。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 565,
+    "text": "I'm trying not to let fear of failure hold me back from trying.",
+    "translation": "我努力不让对失败的恐惧阻止我去尝试。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 566,
+    "text": "She's been gently confronting the stories she tells herself.",
+    "translation": "她一直在温和地审视和质疑她对自己讲述的那些故事。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 567,
+    "text": "There's an ache in watching something you built slowly fade away.",
+    "translation": "看着自己一手打造的东西慢慢消逝，心里有一种隐隐的疼痛。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 568,
+    "text": "He still carries the weight of decisions made under impossible pressure.",
+    "translation": "他仍然背负着在难以承受的压力下作出的那些决定的重量。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 569,
+    "text": "I've been learning to distinguish between intuition and anxiety.",
+    "translation": "我一直在学习区分直觉与焦虑之间的差别。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 570,
+    "text": "She's been riding a wave of contentment she doesn't want to question.",
+    "translation": "她正处于一种满足感的浪潮中，不想去质疑它。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 571,
+    "text": "I feel a low-level guilt about things that happened years ago.",
+    "translation": "我对多年前发生的事情仍有一种低频的愧疚感。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 572,
+    "text": "He genuinely struggles with the silence between conversations.",
+    "translation": "他真的很难接受对话之间的沉默空白。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 573,
+    "text": "She's learned to name her emotions before acting on them.",
+    "translation": "她学会了在付诸行动之前先给自己的情绪命名。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 574,
+    "text": "I felt a deep sense of peace in that moment that I rarely experience.",
+    "translation": "在那一刻我感受到了一种我很少体验的深沉平静。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 575,
+    "text": "He's been quietly struggling with loneliness despite being surrounded by people.",
+    "translation": "尽管身边围绕着很多人，他内心却一直悄悄地感到孤独。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 576,
+    "text": "That's such a niche reference — I'm impressed you caught it.",
+    "translation": "那个梗太小众了——你能get到，我很佩服。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 577,
+    "text": "She's been on her villain arc since the breakup and I'm not mad at it.",
+    "translation": "分手后她一直在走反派路线，我一点都不反对。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 578,
+    "text": "The discourse online about this is absolutely cooked.",
+    "translation": "网上对这件事的讨论已经完全走偏了、乱成一锅粥了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 579,
+    "text": "He's been lowkey spiraling but refusing to admit it.",
+    "translation": "他其实一直在悄悄情绪失控，但死不承认。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 580,
+    "text": "We love a redemption arc — the internet is rooting for her now.",
+    "translation": "我们爱看逆袭剧情——网络上现在都在为她加油。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 581,
+    "text": "She's got that 'I woke up like this' energy and it's completely genuine.",
+    "translation": "她那种'我天生如此'的气质是完全真实的。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 582,
+    "text": "This is giving very 'early 2000s internet' vibes and I love it.",
+    "translation": "这给我一种非常'2000年代初期互联网'的感觉，我爱了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 583,
+    "text": "He thinks he's the main character of every situation he enters.",
+    "translation": "他认为在他进入的每个场景里，他都是主角。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 584,
+    "text": "I can't tell if that's ironic or sincere anymore — the line is too blurry.",
+    "translation": "我已经分不清那是讽刺还是真诚了——界线太模糊了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 585,
+    "text": "She's clearly doing the most and not getting enough credit for it.",
+    "translation": "她明显付出了最多，却没有得到足够的认可。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 586,
+    "text": "That's the energy we need to protect at all costs.",
+    "translation": "那种氛围是我们必须不惜一切代价去守护的。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 587,
+    "text": "He tried to gatekeep the information and got called out immediately.",
+    "translation": "他试图垄断那些信息，立刻就被人当面指出来了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 588,
+    "text": "She went absolutely feral at the concert and it was glorious.",
+    "translation": "她在演唱会上完全放飞自我了，那场面太壮观了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 589,
+    "text": "The algorithm has decided I need to see this content and I'm not complaining.",
+    "translation": "算法决定让我看这类内容，我没有意见。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 590,
+    "text": "We don't gatekeep good vibes in this household.",
+    "translation": "在我们这里，好心情是不搞独占的，大家一起享受。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 591,
+    "text": "She low-key carried the whole squad on her back this year.",
+    "translation": "今年她低调地扛起了整个团队，是真正的顶梁柱。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 592,
+    "text": "He's giving 'I peaked in high school' and it's actually quite sad.",
+    "translation": "他给人一种'我在高中时期达到了人生巅峰'的感觉，说实话挺让人心疼的。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 593,
+    "text": "That's such a 'city girl summer' move, honestly.",
+    "translation": "说真的，那动作完全是'都市女孩的夏天'风格。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 594,
+    "text": "This is the crossover episode I didn't know I needed.",
+    "translation": "这是我不知道自己有多需要的联动特别篇。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 595,
+    "text": "He came out of left field with that opinion and honestly it slapped.",
+    "translation": "他突然冒出那个观点，完全出乎意料，说实话还挺震撼的。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 596,
+    "text": "She manifested this opportunity and now it's actually happening.",
+    "translation": "她靠意念引力法则吸引来了这个机会，现在它真的实现了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 597,
+    "text": "This conversation is so raw and real — the comments section gets it.",
+    "translation": "这段对话如此真实、赤裸——评论区的人们都能感同身受。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 598,
+    "text": "He has main character syndrome but he's also genuinely interesting.",
+    "translation": "他有主角综合征，但他本人确实也挺有意思的。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 599,
+    "text": "We don't do toxic productivity in this house — rest is sacred.",
+    "translation": "我们家不搞有毒的过度勤奋文化——休息是神圣的。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 600,
+    "text": "She walked so the rest of us could run — true pioneer energy.",
+    "translation": "她披荆斩棘，让我们得以奔跑——真正的开拓者精神。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 601,
+    "text": "He threw himself into the deep end and figured it out as he went.",
+    "translation": "他直接一头扎进深水区，一边做一边摸索。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 602,
+    "text": "That's exactly the kind of out-of-the-box thinking we need more of.",
+    "translation": "这正是我们需要更多的那种打破常规的思维方式。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 603,
+    "text": "She ran circles around the competition at the pitch competition.",
+    "translation": "在推介大赛上，她把竞争对手远远甩在了身后。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 604,
+    "text": "He rose to the occasion when no one else would step up.",
+    "translation": "在没有人愿意挺身而出的时候，他不负所望地承担了下来。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 605,
+    "text": "We're trying to make hay while the sun shines.",
+    "translation": "我们正努力趁着好时机抓紧行动，不虚度光阴。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 606,
+    "text": "She connected the dots in a way no one else had.",
+    "translation": "她以一种其他人都没想到的方式把各个线索串联起来了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 607,
+    "text": "He bit the hand that fed him and now he's on his own.",
+    "translation": "他恩将仇报，现在只能靠自己了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 608,
+    "text": "This has all the hallmarks of a deal that's going to fall through.",
+    "translation": "这笔交易具备了所有告吹的典型特征。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 609,
+    "text": "She swept the board and came home with five awards.",
+    "translation": "她横扫全场，带回了五个奖项。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 610,
+    "text": "He's been trying to stay in good standing with both sides.",
+    "translation": "他一直在努力与双方都保持良好的关系。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 611,
+    "text": "We need to nip this problem in the bud before it escalates.",
+    "translation": "我们需要在问题升级之前将其扼杀在萌芽阶段。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 612,
+    "text": "She finally pulled herself up by her bootstraps after a rough patch.",
+    "translation": "经历了一段艰难时期后，她终于靠自己的努力重新振作起来了。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 613,
+    "text": "He's a tough act to follow — whoever comes next has big shoes to fill.",
+    "translation": "他太难超越了——接替他的人将面临巨大的压力。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 614,
+    "text": "That's the elephant in the room that no one wants to acknowledge.",
+    "translation": "那是房间里的大象，人人都看见却没人愿意提起。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 615,
+    "text": "She's been playing hardball in the salary negotiation.",
+    "translation": "她在薪资谈判中一直采取强硬立场。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 616,
+    "text": "He needs to stop putting words in my mouth.",
+    "translation": "他需要停止断章取义、曲解我的意思。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 617,
+    "text": "She fought tooth and nail for that contract.",
+    "translation": "她为那份合同拼命争取，竭尽全力。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 618,
+    "text": "We're going to have to bite the hand that feeds us if things don't change.",
+    "translation": "如果情况不改变，我们将不得不对供养我们的人发起挑战。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 619,
+    "text": "He turned over a new leaf after the diagnosis changed everything.",
+    "translation": "诊断结果改变了一切之后，他痛改前非，重新做人。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 620,
+    "text": "She tends to read too much into things and it causes her anxiety.",
+    "translation": "她总是想太多、过度解读，这给她带来了焦虑。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 621,
+    "text": "That's a hill I'm willing to die on.",
+    "translation": "这是我愿意为之坚持到底的立场。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 622,
+    "text": "He's been burning bridges faster than he can build new ones.",
+    "translation": "他断绝关系的速度比建立新关系的速度还快。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 623,
+    "text": "She had the room eating out of the palm of her hand.",
+    "translation": "她让全场的人都对她心悦诚服、着了迷。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 624,
+    "text": "He tends to speak before he thinks and it gets him into trouble.",
+    "translation": "他总是想到什么说什么，这给他惹了不少麻烦。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 625,
+    "text": "She put her foot down and refused to compromise on that point.",
+    "translation": "她态度强硬，拒绝在那一点上妥协。",
+    "category": "高级惯用语"
+  },
+  {
+    "id": 626,
+    "text": "We need to think about incentive structures that actually move the needle.",
+    "translation": "我们需要思考真正能起到激励作用、推动成效的激励机制。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 627,
+    "text": "She's been doing a remarkable job of balancing short-term and long-term goals.",
+    "translation": "她在平衡短期目标和长期目标方面做得非常出色。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 628,
+    "text": "We need to rethink the org structure if we want to scale efficiently.",
+    "translation": "如果我们想要高效扩张，就需要重新思考组织架构。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 629,
+    "text": "He's been creating a lot of noise without much signal in his updates.",
+    "translation": "他的汇报中充斥着大量噪音，真正有价值的信号很少。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 630,
+    "text": "She's been an incredible mentor without making it transactional.",
+    "translation": "她是一位了不起的导师，从不把指导变成利益交换。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 631,
+    "text": "We should avoid overengineering the solution for what is a simple problem.",
+    "translation": "对于一个简单的问题，我们应该避免过度设计解决方案。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 632,
+    "text": "He has a gift for translating technical complexity into plain English.",
+    "translation": "他有一种天赋，能把技术上的复杂性用通俗易懂的语言表达出来。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 633,
+    "text": "She's been spearheading the cultural transformation efforts this year.",
+    "translation": "她今年一直在引领推动文化变革的努力。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 634,
+    "text": "We need to evaluate the return on effort for each initiative.",
+    "translation": "我们需要评估每项举措的努力回报率。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 635,
+    "text": "He's been very effective at building relationships with external partners.",
+    "translation": "他在与外部合作伙伴建立关系方面非常有成效。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 636,
+    "text": "Let's run a sensitivity analysis before we commit to the budget.",
+    "translation": "在我们确定预算之前，先做一下敏感性分析。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 637,
+    "text": "She's been pioneering a more humane approach to performance reviews.",
+    "translation": "她一直在开创一种更人性化的绩效评估方法。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 638,
+    "text": "We're trying to eliminate the single-threaded thinking on this team.",
+    "translation": "我们正在努力消除这个团队中的单线程思维方式。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 639,
+    "text": "He has an exceptional ability to build trust quickly with new stakeholders.",
+    "translation": "他有一种出色的能力，能够迅速与新的利益相关者建立信任。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 640,
+    "text": "We need to get tighter around our definition of success for this project.",
+    "translation": "我们需要更清晰地界定这个项目的成功标准。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 641,
+    "text": "She's been operating at a much higher level since her leadership coaching.",
+    "translation": "自从接受了领导力辅导后，她的工作水准提升了很多。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 642,
+    "text": "Let's make sure we're not solving for the wrong problem here.",
+    "translation": "我们要确保没有在错误的问题上找解决方案。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 643,
+    "text": "He's been a real catalyst for change within the organization.",
+    "translation": "他一直是组织内变革的真正推动催化剂。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 644,
+    "text": "We need to think about this from the end user's perspective, not just internally.",
+    "translation": "我们需要从最终用户的角度来思考这个问题，而不只是从内部视角出发。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 645,
+    "text": "She's been navigating office politics with a lot of grace and intention.",
+    "translation": "她在应对职场政治方面表现得非常优雅而有目的性。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 646,
+    "text": "Let's be more rigorous about tracking leading versus lagging indicators.",
+    "translation": "我们应该更严格地追踪领先指标与滞后指标的区别。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 647,
+    "text": "He manages to stay calm under fire and that's a rare quality.",
+    "translation": "他在压力下能保持冷静，这是一种难得的品质。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 648,
+    "text": "We need to tighten up our messaging around the value proposition.",
+    "translation": "我们需要优化关于价值主张的信息表达。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 649,
+    "text": "She's been doing a lot of thankless work that finally got noticed.",
+    "translation": "她一直在做很多默默无闻的工作，这些努力终于得到了关注。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 650,
+    "text": "We should establish clearer guardrails so teams can operate with more autonomy.",
+    "translation": "我们应该建立更清晰的边界框架，让团队能够更自主地运作。",
+    "category": "职场进阶"
+  },
+  {
+    "id": 651,
+    "text": "I've been struggling to accept that I can't control everything.",
+    "translation": "我一直在努力接受一个事实：我无法掌控一切。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 652,
+    "text": "She has a way of making you feel understood without even speaking.",
+    "translation": "她有一种能力，无需开口就能让你感到被理解。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 653,
+    "text": "He's been confronting his avoidant tendencies in therapy.",
+    "translation": "他在心理咨询中一直在正面应对自己的回避倾向。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 654,
+    "text": "I feel a visceral resistance whenever someone tells me what to do.",
+    "translation": "每当有人告诉我该怎么做，我就会在内心感到一种本能的抵触。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 655,
+    "text": "She's been learning to honor her own needs without apologizing for them.",
+    "translation": "她一直在学习如何尊重自己的需求，而不为此道歉。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 656,
+    "text": "I feel a complex mixture of pride and envy when I see her succeed.",
+    "translation": "看到她成功时，我心里涌起一种复杂的骄傲与嫉妒交织的感觉。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 657,
+    "text": "He's been realizing how much of his identity was tied to his job.",
+    "translation": "他越来越意识到自己的身份认同有多少是与工作捆绑在一起的。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 658,
+    "text": "She has a very high tolerance for ambiguity — it's genuinely impressive.",
+    "translation": "她对模糊性有非常高的容忍度——这真的令人印象深刻。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 659,
+    "text": "I've been sitting with unresolved feelings about that conversation for weeks.",
+    "translation": "那次对话留下的未解情结，我已经独自消化了好几周了。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 660,
+    "text": "He's slowly building the courage to be more authentic in his relationships.",
+    "translation": "他正在慢慢积累勇气，在人际关系中展现更真实的自我。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 661,
+    "text": "I feel deeply unseen in environments where I can't be myself.",
+    "translation": "在无法做自己的环境中，我感到深深地被忽视和隐形。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 662,
+    "text": "She's been doing the inner work and it's starting to show on the outside.",
+    "translation": "她一直在进行内心的修炼，这已经开始从外在体现出来了。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 663,
+    "text": "I find comfort in routine when everything else feels uncertain.",
+    "translation": "当一切都感觉不确定时，规律的生活作息给我带来了慰藉。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 664,
+    "text": "He's been grappling with what success actually means to him.",
+    "translation": "他一直在思考和探究成功对他自己究竟意味着什么。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 665,
+    "text": "I feel an almost irrational attachment to places I used to live.",
+    "translation": "对于我曾经住过的地方，我有一种近乎非理性的深厚眷恋。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 666,
+    "text": "She finally articulated something she'd been feeling for years but couldn't name.",
+    "translation": "她终于说出了一种她多年来一直感受却无法言说的东西。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 667,
+    "text": "He's been quietly grieving the version of his life he thought he'd have.",
+    "translation": "他一直在默默哀悼那个他以为自己会拥有的人生。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 668,
+    "text": "I feel a strange guilt about being happy when others are struggling.",
+    "translation": "当别人都在挣扎时，我为自己的幸福感到一种奇怪的愧疚。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 669,
+    "text": "She's reclaiming joy in the small things after a long period of numbness.",
+    "translation": "经过一段漫长的麻木期后，她正在重新从小事中寻找快乐。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 670,
+    "text": "I've been reflecting on the gap between who I am and who I want to be.",
+    "translation": "我一直在思考我现在的自己与我想成为的那个人之间的差距。",
+    "category": "高级情绪"
+  },
+  {
+    "id": 671,
+    "text": "That's sending me — I haven't laughed this hard in weeks.",
+    "translation": "这把我给整笑了——好几周没笑得这么开心了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 672,
+    "text": "She put the haters on read and kept winning.",
+    "translation": "她无视了那些黑她的人，继续赢下去了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 673,
+    "text": "I'm in my healing era and I'm not taking any questions.",
+    "translation": "我正在经历我的疗愈阶段，不接受任何质疑。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 674,
+    "text": "He got humbled very quickly and it was a long time coming.",
+    "translation": "他很快就被现实教做人了，这一天早就该来了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 675,
+    "text": "That's such a slay — she really went for it.",
+    "translation": "太帅了——她真的豁出去了，完全拿捏。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 676,
+    "text": "This is not the era to be playing it safe with your creative choices.",
+    "translation": "现在不是在创作选择上求稳的时代。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 677,
+    "text": "She's been loud and proud about her boundaries and I respect it.",
+    "translation": "她高调且坦然地维护自己的边界，我很尊重这一点。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 678,
+    "text": "He tried to be low-key about it but the internet found out anyway.",
+    "translation": "他想低调处理，但网络上还是发现了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 679,
+    "text": "This is such a nothing burger — why is everyone talking about it?",
+    "translation": "这根本就是个没什么内容的事——为什么所有人都在讨论它？",
+    "category": "文化俚语"
+  },
+  {
+    "id": 680,
+    "text": "She ate and left no crumbs — the performance was flawless.",
+    "translation": "她全力以赴、无懈可击——那次表演堪称完美。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 681,
+    "text": "We're talking absolute chaos energy — in the best possible way.",
+    "translation": "这简直是彻底的混乱气场——但是最好的那种混乱。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 682,
+    "text": "He really chose violence with that comment.",
+    "translation": "他那句评论真的是主动挑衅、主动找事。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 683,
+    "text": "She's been on her grind and it's finally paying off.",
+    "translation": "她一直在拼命努力，现在终于开始有回报了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 684,
+    "text": "That's rent-free real estate I did not ask for.",
+    "translation": "那个东西在我脑子里无偿安家，我可没邀请它。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 685,
+    "text": "The vibe shift was palpable the moment he walked in.",
+    "translation": "他一走进来，氛围的转变是显而易见的。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 686,
+    "text": "She doesn't gatekeep her skincare routine — she shares everything openly.",
+    "translation": "她的护肤程序从不保密——她什么都公开分享。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 687,
+    "text": "He's been posting his unfiltered thoughts and I'm genuinely here for it.",
+    "translation": "他一直在发布未经滤化的真实想法，我真的很支持这种做法。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 688,
+    "text": "That's giving 'rich aunt who travels solo and doesn't explain herself.'",
+    "translation": "这感觉就是那种'独自旅行、从不解释自己的有钱阿姨'的风格。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 689,
+    "text": "She's been going through her awakening and we love that for her.",
+    "translation": "她正在经历她的觉醒期，我们都为她感到高兴。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 690,
+    "text": "That's an unhinged decision and I mean that as a compliment.",
+    "translation": "那是个疯狂的决定，我说这话是在夸你。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 691,
+    "text": "He finally stopped playing it safe and went full send.",
+    "translation": "他终于不再求稳，全力以赴地放手一搏了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 692,
+    "text": "She radiates the energy of someone who has healed a lot.",
+    "translation": "她散发着一种经历了大量疗愈之后的能量。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 693,
+    "text": "This friend group absolutely slaps — the chemistry is unreal.",
+    "translation": "这个朋友圈真的太棒了——大家之间的默契感简直超乎想象。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 694,
+    "text": "I'm going through something and I need everyone to vibe accordingly.",
+    "translation": "我正在经历一些事情，需要大家配合一下我的状态。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 695,
+    "text": "She stays unbothered in the most iconic way.",
+    "translation": "她以最标志性的方式保持着岿然不动的从容。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 696,
+    "text": "That was a power move and he knew exactly what he was doing.",
+    "translation": "那是一记强势操作，而且他清楚地知道自己在做什么。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 697,
+    "text": "She's been doing NPC behavior and we need to intervene.",
+    "translation": "她一直在做机械重复的例行操作，我们得帮她干预一下了。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 698,
+    "text": "He has the same energy as someone who brings a charcuterie board to every party.",
+    "translation": "他的气质就像那种每次派对都会带上一盘精致肉食拼盘的人。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 699,
+    "text": "That's the kind of content that makes the algorithm go brrr.",
+    "translation": "那正是让算法疯狂推送的那类内容。",
+    "category": "文化俚语"
+  },
+  {
+    "id": 700,
+    "text": "She's been living intentionally and it really shows in everything she does.",
+    "translation": "她一直在有意识地生活，这在她做的每一件事上都体现得淋漓尽致。",
+    "category": "文化俚语"
+  }
+]

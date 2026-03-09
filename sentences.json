@@ -1,0 +1,6447 @@
+[
+  {
+    "id": 1,
+    "text": "What's up?",
+    "translation": "怎么了？/近来怎样？",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Hey, what's up?",
+          true
+        ],
+        [
+          "B",
+          "Not much, just hanging out. You?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You look worried. What's up?",
+          true
+        ],
+        [
+          "B",
+          "Just stressed about the deadline.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "text": "I'm beat.",
+    "translation": "我累坏了。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Wanna go grab a drink tonight?",
+          false
+        ],
+        [
+          "B",
+          "I'm beat. Maybe next time.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "You okay? You look tired.",
+          false
+        ],
+        [
+          "B",
+          "I'm beat. Pulled a double shift today.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "text": "Hit me up later.",
+    "translation": "待会儿联系我。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you free right now?",
+          false
+        ],
+        [
+          "B",
+          "I'm in a meeting. Hit me up later.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "When can we talk about the plan?",
+          false
+        ],
+        [
+          "B",
+          "I'm busy till six. Hit me up later and we'll figure it out.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "text": "That works for me.",
+    "translation": "我没问题，可以。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How about we meet at noon?",
+          false
+        ],
+        [
+          "B",
+          "That works for me.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I was thinking we could do Friday instead.",
+          false
+        ],
+        [
+          "B",
+          "Yeah, that works for me. Friday it is.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "text": "I'm all ears.",
+    "translation": "我在认真听，说吧。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I have something important to tell you.",
+          false
+        ],
+        [
+          "B",
+          "Go ahead, I'm all ears.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I've got an idea that might solve this.",
+          false
+        ],
+        [
+          "B",
+          "I'm all ears.",
+          true
+        ],
+        [
+          "A",
+          "Okay, so here's what I'm thinking...",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "text": "No worries.",
+    "translation": "没关系，别担心。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Sorry I'm late!",
+          false
+        ],
+        [
+          "B",
+          "No worries, we just got here too.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I forgot to bring the charger. My bad.",
+          false
+        ],
+        [
+          "B",
+          "No worries, I've got one in my bag.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "text": "You got it.",
+    "translation": "没问题，明白了。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you send me the report by five?",
+          false
+        ],
+        [
+          "B",
+          "You got it.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Please don't tell anyone about this yet.",
+          false
+        ],
+        [
+          "B",
+          "You got it. My lips are sealed.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "text": "Hang on a sec.",
+    "translation": "稍等一下。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you ready to go?",
+          false
+        ],
+        [
+          "B",
+          "Hang on a sec, I can't find my keys.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Hang on a sec.",
+          true
+        ],
+        [
+          "B",
+          "What's wrong?",
+          false
+        ],
+        [
+          "A",
+          "I think I left the stove on.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "text": "I'll catch you later.",
+    "translation": "我们之后再聊。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I gotta run to class. I'll catch you later.",
+          true
+        ],
+        [
+          "B",
+          "Sure, see you around!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My boss is calling. I'll catch you later.",
+          true
+        ],
+        [
+          "B",
+          "No problem, we can finish this conversation tonight.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "text": "How's it going?",
+    "translation": "最近怎么样？",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Hey! How's it going?",
+          true
+        ],
+        [
+          "B",
+          "Pretty good, just staying busy. How about you?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How's it going with the new job?",
+          true
+        ],
+        [
+          "B",
+          "Honestly, it's been a lot to take in, but I'm enjoying it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "text": "Not too shabby.",
+    "translation": "还不错嘛。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How was your first week at the gym?",
+          false
+        ],
+        [
+          "B",
+          "Not too shabby. Lost two pounds already.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Check out my new apartment.",
+          false
+        ],
+        [
+          "B",
+          "Not too shabby! I love what you did with the place.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "text": "I could use a hand.",
+    "translation": "我需要帮忙。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I could use a hand moving this couch.",
+          true
+        ],
+        [
+          "B",
+          "Sure, let me grab the other end.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You look swamped. Need anything?",
+          false
+        ],
+        [
+          "B",
+          "Actually, I could use a hand with these boxes.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "text": "Mind if I join you?",
+    "translation": "我可以加入吗？",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Mind if I join you?",
+          true
+        ],
+        [
+          "B",
+          "Of course! Pull up a chair.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You guys heading to lunch?",
+          false
+        ],
+        [
+          "B",
+          "Yeah, mind if I join you?",
+          true
+        ],
+        [
+          "A",
+          "Not at all, the more the merrier.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "text": "Take it easy.",
+    "translation": "放轻松。/慢走。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I've been working sixteen-hour days.",
+          false
+        ],
+        [
+          "B",
+          "You need to take it easy before you burn out.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Alright, I'm heading out. See you tomorrow.",
+          false
+        ],
+        [
+          "B",
+          "Take it easy! Drive safe.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "text": "My bad.",
+    "translation": "是我的错，对不起。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You sent that email to the wrong person!",
+          false
+        ],
+        [
+          "B",
+          "Oh no. My bad, I'll fix it right now.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "My bad, I thought you said three o'clock.",
+          true
+        ],
+        [
+          "B",
+          "No worries, the meeting is actually at four.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 16,
+    "text": "Fair enough.",
+    "translation": "说得有道理。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I don't want to go out. I've had a long week.",
+          false
+        ],
+        [
+          "B",
+          "Fair enough. We can do it another time.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I think you should hear both sides before deciding.",
+          false
+        ],
+        [
+          "B",
+          "Fair enough. Tell me what the other person said.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 17,
+    "text": "Long time no see!",
+    "translation": "好久不见！",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Long time no see! How have you been?",
+          true
+        ],
+        [
+          "B",
+          "I've been great! It's been what, two years?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Oh wow, long time no see!",
+          true
+        ],
+        [
+          "B",
+          "I know! You look amazing. What have you been up to?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 18,
+    "text": "What are you up to?",
+    "translation": "你在忙什么？/你最近在干嘛？",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Hey, what are you up to this weekend?",
+          true
+        ],
+        [
+          "B",
+          "Nothing much. Maybe catch a movie. You?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What are you up to?",
+          true
+        ],
+        [
+          "B",
+          "Just cooking dinner. Want to come over?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 19,
+    "text": "I'm down for that.",
+    "translation": "我愿意/同意。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Wanna grab tacos after the game?",
+          false
+        ],
+        [
+          "B",
+          "I'm down for that.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "We're thinking road trip next month. You in?",
+          false
+        ],
+        [
+          "B",
+          "I'm down for that. Where are we going?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 20,
+    "text": "That makes two of us.",
+    "translation": "我也一样。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I have no idea what's going on in that class.",
+          false
+        ],
+        [
+          "B",
+          "That makes two of us.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm really nervous about the interview.",
+          false
+        ],
+        [
+          "B",
+          "That makes two of us. I barely slept last night.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 21,
+    "text": "I hear you.",
+    "translation": "我理解你的意思。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm just tired of being overlooked at work.",
+          false
+        ],
+        [
+          "B",
+          "I hear you. That's really frustrating.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "The commute is killing me. Two hours each way.",
+          false
+        ],
+        [
+          "B",
+          "I hear you. Have you thought about working remote?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 22,
+    "text": "It's on me.",
+    "translation": "我来请客。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Should we split the check?",
+          false
+        ],
+        [
+          "B",
+          "Don't worry about it. It's on me.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "It's on me tonight.",
+          true
+        ],
+        [
+          "B",
+          "Are you sure? That's really generous.",
+          false
+        ],
+        [
+          "A",
+          "Absolutely, you helped me out big time.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 23,
+    "text": "No strings attached.",
+    "translation": "没有任何附加条件。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Why are you being so generous all of a sudden?",
+          false
+        ],
+        [
+          "B",
+          "No strings attached. I just want to help.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll lend you the money. No strings attached.",
+          true
+        ],
+        [
+          "B",
+          "I really appreciate that. I'll pay you back soon anyway.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 24,
+    "text": "Keep me posted.",
+    "translation": "随时告诉我进展。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'll let you know how the interview goes.",
+          false
+        ],
+        [
+          "B",
+          "Please do. Keep me posted.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Keep me posted on how things go with the doctor.",
+          true
+        ],
+        [
+          "B",
+          "I will, thanks for caring.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 25,
+    "text": "You're a lifesaver!",
+    "translation": "你真是帮了我大忙！",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Here, I brought you an extra umbrella.",
+          false
+        ],
+        [
+          "B",
+          "You're a lifesaver! I was soaked.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I filled in your shift for you.",
+          false
+        ],
+        [
+          "B",
+          "You're a lifesaver! I owe you one.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 26,
+    "text": "Same here.",
+    "translation": "我也是。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I've been craving pizza all day.",
+          false
+        ],
+        [
+          "B",
+          "Same here. Let's just order one.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I can't believe how fast this semester went.",
+          false
+        ],
+        [
+          "B",
+          "Same here. Finals are already next week.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 27,
+    "text": "I'm just killing time.",
+    "translation": "我只是在打发时间。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What are you doing on your phone?",
+          false
+        ],
+        [
+          "B",
+          "Nothing, I'm just killing time before my flight.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "You look bored.",
+          false
+        ],
+        [
+          "B",
+          "I'm just killing time. My appointment isn't for another hour.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 28,
+    "text": "It slipped my mind.",
+    "translation": "我忘了。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you call the landlord like I asked?",
+          false
+        ],
+        [
+          "B",
+          "I'm so sorry, it slipped my mind. I'll do it now.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "It slipped my mind that we had plans today.",
+          true
+        ],
+        [
+          "B",
+          "It's okay, but maybe set an alarm next time?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 29,
+    "text": "I'm on the fence about it.",
+    "translation": "我还没决定/拿不定主意。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you going to take the job offer?",
+          false
+        ],
+        [
+          "B",
+          "I'm on the fence about it. The pay is great but I'd have to relocate.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "So what do you think about the new policy?",
+          false
+        ],
+        [
+          "B",
+          "Honestly, I'm on the fence about it.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 30,
+    "text": "Let's call it a day.",
+    "translation": "我们今天就到这吧。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "It's almost eight. We're not going to finish tonight.",
+          false
+        ],
+        [
+          "B",
+          "Yeah, let's call it a day and pick it up tomorrow.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I think we've made good progress. Let's call it a day.",
+          true
+        ],
+        [
+          "B",
+          "Agreed. Same time tomorrow?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 31,
+    "text": "I'm running a bit late.",
+    "translation": "我稍微迟到了一点。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Hey, where are you?",
+          false
+        ],
+        [
+          "B",
+          "I'm running a bit late. Traffic is terrible. Five more minutes.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "The meeting starts in two minutes.",
+          false
+        ],
+        [
+          "B",
+          "I know, I'm running a bit late. Start without me.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 32,
+    "text": "Can I get a raincheck?",
+    "translation": "我们能改期吗？",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get a raincheck on dinner? Something came up.",
+          true
+        ],
+        [
+          "B",
+          "Of course, no problem. We'll reschedule.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You're still coming tonight, right?",
+          false
+        ],
+        [
+          "B",
+          "I'm so sorry, can I get a raincheck? I'm not feeling well.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 33,
+    "text": "I'll take your word for it.",
+    "translation": "我相信你说的。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "That restaurant is amazing, trust me.",
+          false
+        ],
+        [
+          "B",
+          "Alright, I'll take your word for it.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll take your word for it. I've never been there myself.",
+          true
+        ],
+        [
+          "B",
+          "You won't regret it, I promise.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 34,
+    "text": "Let me sleep on it.",
+    "translation": "让我再考虑考虑。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "So do you want to invest in the project or not?",
+          false
+        ],
+        [
+          "B",
+          "Let me sleep on it. I'll give you an answer tomorrow.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "What do you think about the proposal?",
+          false
+        ],
+        [
+          "B",
+          "It's interesting. Let me sleep on it and get back to you.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 35,
+    "text": "I'm not a morning person.",
+    "translation": "我不是那种早起的人。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The hike starts at six a.m. You in?",
+          false
+        ],
+        [
+          "B",
+          "Ugh, I'm not a morning person, but I'll try.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "How do you feel about a seven o'clock breakfast meeting?",
+          false
+        ],
+        [
+          "B",
+          "Honestly, I'm not a morning person. Can we push it to nine?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 36,
+    "text": "What's the catch?",
+    "translation": "有什么附加条件吗？",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'll let you borrow my car all week.",
+          false
+        ],
+        [
+          "B",
+          "That's really generous. What's the catch?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "They're offering the apartment for half price.",
+          false
+        ],
+        [
+          "B",
+          "Wow, what's the catch?",
+          true
+        ],
+        [
+          "A",
+          "You'd have to sign a two-year lease.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 37,
+    "text": "That's a tough one.",
+    "translation": "这个问题还挺难的。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Should I take the promotion or stay close to family?",
+          false
+        ],
+        [
+          "B",
+          "That's a tough one. Only you can make that call.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "What would you do if you found out your friend was lying?",
+          false
+        ],
+        [
+          "B",
+          "That's a tough one. I'd probably confront them directly.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 38,
+    "text": "I wouldn't hold my breath.",
+    "translation": "我不会抱太大希望的。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you think they'll approve the budget?",
+          false
+        ],
+        [
+          "B",
+          "I wouldn't hold my breath. They've turned it down twice already.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "He said he'd pay me back by Friday.",
+          false
+        ],
+        [
+          "B",
+          "I wouldn't hold my breath on that one.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 39,
+    "text": "You read my mind.",
+    "translation": "你说出了我的心声。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Should we just order pizza and watch Netflix?",
+          false
+        ],
+        [
+          "B",
+          "You read my mind. I was just thinking the same thing.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I was about to say we should take a break.",
+          false
+        ],
+        [
+          "B",
+          "You read my mind!",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 40,
+    "text": "I'm on my way.",
+    "translation": "我在路上了。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Where are you? Everyone's already here.",
+          false
+        ],
+        [
+          "B",
+          "I'm on my way. Be there in ten.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm on my way, just grabbed coffee.",
+          true
+        ],
+        [
+          "B",
+          "Okay, we saved you a seat.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 41,
+    "text": "It's a no-brainer.",
+    "translation": "这再简单不过了。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Should we go with the cheaper option that does the same thing?",
+          false
+        ],
+        [
+          "B",
+          "It's a no-brainer. Go with the cheaper one.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I can't decide between the two.",
+          false
+        ],
+        [
+          "B",
+          "One has free shipping and costs less. It's a no-brainer.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 42,
+    "text": "Beats me.",
+    "translation": "我也不知道。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Why is the office closed today?",
+          false
+        ],
+        [
+          "B",
+          "Beats me. Nobody told me anything.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "How does he always manage to finish so fast?",
+          false
+        ],
+        [
+          "B",
+          "Beats me. I can barely keep up.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 43,
+    "text": "That's the last straw.",
+    "translation": "这是我的忍耐极限了。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "He showed up an hour late again without calling.",
+          false
+        ],
+        [
+          "B",
+          "That's the last straw. I'm done waiting around for him.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "That's the last straw. I'm talking to the manager.",
+          true
+        ],
+        [
+          "B",
+          "What happened now?",
+          false
+        ],
+        [
+          "A",
+          "They messed up my order for the third time.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 44,
+    "text": "I'll get right on it.",
+    "translation": "我马上去办。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We need that report done before the end of the day.",
+          false
+        ],
+        [
+          "B",
+          "I'll get right on it.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "The printer is broken again.",
+          false
+        ],
+        [
+          "B",
+          "I'll get right on it and call the repair guy.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 45,
+    "text": "Don't quote me on that.",
+    "translation": "别把我说的话当准。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I heard the company might be merging.",
+          false
+        ],
+        [
+          "B",
+          "Really? Where'd you hear that?",
+          false
+        ],
+        [
+          "A",
+          "Just office talk. Don't quote me on that.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I think the deadline got pushed to next week, but don't quote me on that.",
+          true
+        ],
+        [
+          "B",
+          "I'll check with the manager just to be safe.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 46,
+    "text": "I'm just browsing, thanks.",
+    "translation": "我只是随便看看，谢谢。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Hi there! Can I help you find anything?",
+          false
+        ],
+        [
+          "B",
+          "I'm just browsing, thanks.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you looking for something specific today?",
+          false
+        ],
+        [
+          "B",
+          "No, I'm just browsing, thanks. I'll let you know if I need anything.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 47,
+    "text": "Could you do me a favor?",
+    "translation": "你能帮我一个忙吗？",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could you do me a favor?",
+          true
+        ],
+        [
+          "B",
+          "Sure, what do you need?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Hey, could you do me a favor and watch my stuff for a minute?",
+          true
+        ],
+        [
+          "B",
+          "Yeah, no problem. Take your time.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 48,
+    "text": "That's what I'm talking about!",
+    "translation": "这才是我想要的！说得对！",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I just got us front-row tickets!",
+          false
+        ],
+        [
+          "B",
+          "That's what I'm talking about!",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "The new version runs twice as fast.",
+          false
+        ],
+        [
+          "B",
+          "That's what I'm talking about! Finally.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 49,
+    "text": "I'll pass on that.",
+    "translation": "那个我就不了吧，谢谢。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We're all doing karaoke after dinner. You coming?",
+          false
+        ],
+        [
+          "B",
+          "I'll pass on that. Karaoke's not really my thing.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Want to try the spicy challenge?",
+          false
+        ],
+        [
+          "B",
+          "I'll pass on that, thanks. I can't handle spicy food.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 50,
+    "text": "We're good.",
+    "translation": "我们没问题。/没事了。",
+    "category": "日常对话",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm so sorry about what I said earlier.",
+          false
+        ],
+        [
+          "B",
+          "Hey, we're good. Don't even worry about it.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you need anything else from me?",
+          false
+        ],
+        [
+          "B",
+          "No, we're good. Thanks for your help.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 51,
+    "text": "I'm swamped right now. Can we circle back later?",
+    "translation": "我现在忙得不可开交，我们晚点再聊好吗？",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have a minute to talk about the proposal?",
+          false
+        ],
+        [
+          "B",
+          "I'm swamped right now. Can we circle back later?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm swamped right now. Can we circle back later this afternoon?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, just ping me when you're free.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 52,
+    "text": "Let's touch base on this tomorrow.",
+    "translation": "我们明天就这件事再对一下。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you have time to review the document?",
+          false
+        ],
+        [
+          "B",
+          "Not yet. Let's touch base on this tomorrow.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let's touch base on this tomorrow after the client call.",
+          true
+        ],
+        [
+          "B",
+          "Works for me. I'll have more information by then.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 53,
+    "text": "Can you run that by me again?",
+    "translation": "你能再跟我说一遍吗？",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The new process requires three sign-offs before submission.",
+          false
+        ],
+        [
+          "B",
+          "Sorry, can you run that by me again? I missed the first part.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you run that by me again?",
+          true
+        ],
+        [
+          "B",
+          "Sure. We're moving the launch to Q3 instead of Q2.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 54,
+    "text": "I'll loop you in on the email.",
+    "translation": "我会把你加入邮件抄送。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you keep me updated on the vendor negotiations?",
+          false
+        ],
+        [
+          "B",
+          "Of course, I'll loop you in on the email.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll loop you in on the email thread so you have the full context.",
+          true
+        ],
+        [
+          "B",
+          "Thanks, I've been a bit out of the loop.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 55,
+    "text": "We need to get everyone on the same page.",
+    "translation": "我们需要让每个人都了解情况。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "There's a lot of confusion about the new process.",
+          false
+        ],
+        [
+          "B",
+          "We need to get everyone on the same page. Let's schedule a team meeting.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Before we move forward, we need to get everyone on the same page.",
+          true
+        ],
+        [
+          "B",
+          "Agreed. Let's send out a summary email first.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 56,
+    "text": "Let's take this offline.",
+    "translation": "我们私下再讨论这个。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I have some concerns about the budget allocation.",
+          false
+        ],
+        [
+          "B",
+          "Let's take this offline. We don't need the whole team for this.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "This is getting pretty detailed. Let's take this offline.",
+          true
+        ],
+        [
+          "B",
+          "Good idea. We can grab a room after the meeting.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 57,
+    "text": "I'll put together a deck for the meeting.",
+    "translation": "我来做一份会议PPT。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How are we presenting the quarterly results?",
+          false
+        ],
+        [
+          "B",
+          "I'll put together a deck for the meeting. Give me till Thursday.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll put together a deck for the meeting so we have visuals.",
+          true
+        ],
+        [
+          "B",
+          "Great, can you share it with me before Friday?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 58,
+    "text": "This is a game changer.",
+    "translation": "这是个颠覆性的改变。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The new automation tool cut processing time by 80 percent.",
+          false
+        ],
+        [
+          "B",
+          "This is a game changer for our team.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "This is a game changer.",
+          true
+        ],
+        [
+          "B",
+          "I know, right? It's going to completely transform how we work.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 59,
+    "text": "We're aligned on that.",
+    "translation": "我们在这点上达成了共识。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "So we all agree the launch should be pushed to Q4?",
+          false
+        ],
+        [
+          "B",
+          "Yes, we're aligned on that.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there any disagreement on the budget framework?",
+          false
+        ],
+        [
+          "B",
+          "No, I think we're aligned on that. It's the timeline that's tricky.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 60,
+    "text": "Let's table that for now.",
+    "translation": "我们暂时把这个搁置一下。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What about expanding to the European market?",
+          false
+        ],
+        [
+          "B",
+          "Let's table that for now and focus on our core market.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let's table that for now. We're running out of time.",
+          true
+        ],
+        [
+          "B",
+          "Agreed. We can revisit it next week.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 61,
+    "text": "I'll give you a heads-up when it's ready.",
+    "translation": "准备好了我会提前通知你。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "When will the report be done?",
+          false
+        ],
+        [
+          "B",
+          "I'm finishing it today. I'll give you a heads-up when it's ready.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll give you a heads-up when it's ready so you can review before the call.",
+          true
+        ],
+        [
+          "B",
+          "Perfect, I appreciate that.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 62,
+    "text": "What's your bandwidth like this week?",
+    "translation": "你这周的工作量怎么样？",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's your bandwidth like this week?",
+          true
+        ],
+        [
+          "B",
+          "Honestly, I'm pretty slammed. I've got three deadlines.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have a new project that needs someone to lead it.",
+          false
+        ],
+        [
+          "B",
+          "What's your bandwidth like this week? I could use help.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 63,
+    "text": "I need to escalate this issue.",
+    "translation": "我需要把这个问题上报。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The client has been waiting three days and nobody's responded.",
+          false
+        ],
+        [
+          "B",
+          "I need to escalate this issue to the director.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you handle this on your own?",
+          false
+        ],
+        [
+          "B",
+          "No, I need to escalate this issue. It's above my authority.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 64,
+    "text": "We're on track to meet the deadline.",
+    "translation": "我们有望按时完成。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How are things looking for the product launch?",
+          false
+        ],
+        [
+          "B",
+          "We're on track to meet the deadline. Everything's going smoothly.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any concerns about finishing by Friday?",
+          false
+        ],
+        [
+          "B",
+          "No, we're on track to meet the deadline.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 65,
+    "text": "Can you take ownership of this?",
+    "translation": "你能负责这件事吗？",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Nobody seems to be managing the vendor relationship.",
+          false
+        ],
+        [
+          "B",
+          "Can you take ownership of this going forward?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you take ownership of this project?",
+          true
+        ],
+        [
+          "B",
+          "Sure, I'll make sure it gets done right.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 66,
+    "text": "This needs to be a priority.",
+    "translation": "这件事需要优先处理。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The security vulnerability hasn't been patched yet.",
+          false
+        ],
+        [
+          "B",
+          "This needs to be a priority. Get the team on it today.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have a lot on my plate right now.",
+          false
+        ],
+        [
+          "B",
+          "I understand, but this needs to be a priority.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 67,
+    "text": "Let me connect you with the right person.",
+    "translation": "让我帮你联系负责的人。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm not sure who handles the billing issues.",
+          false
+        ],
+        [
+          "B",
+          "Let me connect you with the right person.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I need help with the onboarding process.",
+          false
+        ],
+        [
+          "B",
+          "Let me connect you with the right person on the HR team.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 68,
+    "text": "We need to pivot on our strategy.",
+    "translation": "我们需要调整策略。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The campaign isn't generating the results we expected.",
+          false
+        ],
+        [
+          "B",
+          "We need to pivot on our strategy before next quarter.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "We need to pivot on our strategy. The market has shifted.",
+          true
+        ],
+        [
+          "B",
+          "Agreed. Let's bring the team together and brainstorm.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 69,
+    "text": "This is a low-hanging fruit.",
+    "translation": "这是个容易实现的目标。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Where should we start to improve customer satisfaction?",
+          false
+        ],
+        [
+          "B",
+          "Faster response times. This is a low-hanging fruit.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "This is a low-hanging fruit. We can do it in a day.",
+          true
+        ],
+        [
+          "B",
+          "You're right. Let's knock it out first.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 70,
+    "text": "I'll reach out to the client.",
+    "translation": "我来联系客户。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We haven't heard back about the contract.",
+          false
+        ],
+        [
+          "B",
+          "I'll reach out to the client today and follow up.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Who's going to handle the feedback from the client?",
+          false
+        ],
+        [
+          "B",
+          "I'll reach out to the client directly.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 71,
+    "text": "Can we move up the deadline?",
+    "translation": "我们能提前截止日期吗？",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The client wants the deliverable sooner. Can we move up the deadline?",
+          true
+        ],
+        [
+          "B",
+          "We'd have to add another person to the project to make that work.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can we move up the deadline to the fifteenth?",
+          true
+        ],
+        [
+          "B",
+          "That's tight, but let me check with the team.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 72,
+    "text": "Let's not reinvent the wheel.",
+    "translation": "我们别重复造轮子了。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I was thinking we could build a whole new system from scratch.",
+          false
+        ],
+        [
+          "B",
+          "Let's not reinvent the wheel. There are existing tools we can use.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let's not reinvent the wheel here.",
+          true
+        ],
+        [
+          "B",
+          "You're right. Let me check if there's a template we can adapt.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 73,
+    "text": "I need your buy-in on this.",
+    "translation": "我需要你对此表示支持。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I need your buy-in on this before I can move forward.",
+          true
+        ],
+        [
+          "B",
+          "Walk me through the plan and I'll let you know.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What do you need from me?",
+          false
+        ],
+        [
+          "B",
+          "Honestly, I need your buy-in on this. Without your support, it won't fly.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 74,
+    "text": "We're at capacity right now.",
+    "translation": "我们目前已经满负荷了。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can your team take on the Henderson account?",
+          false
+        ],
+        [
+          "B",
+          "We're at capacity right now. We can't take on anything new.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "We're at capacity right now, so we'll need to push back on new requests.",
+          true
+        ],
+        [
+          "B",
+          "Understood. I'll hold off the incoming projects.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 75,
+    "text": "Let's do a quick sync.",
+    "translation": "我们快速同步一下。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Before the presentation, let's do a quick sync.",
+          true
+        ],
+        [
+          "B",
+          "Good idea. Meet in five minutes?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are we all on the same page about the rollout?",
+          false
+        ],
+        [
+          "B",
+          "Let's do a quick sync to make sure.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 76,
+    "text": "I'll push back on that.",
+    "translation": "我对那个有异议。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Management wants the feature done by next week.",
+          false
+        ],
+        [
+          "B",
+          "That's unrealistic. I'll push back on that in the next meeting.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "They want us to cut the testing phase.",
+          false
+        ],
+        [
+          "B",
+          "I'll push back on that. Skipping testing is a risk we can't afford.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 77,
+    "text": "We need to do a deep dive.",
+    "translation": "我们需要深入研究一下。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The numbers don't look right, but I'm not sure why.",
+          false
+        ],
+        [
+          "B",
+          "We need to do a deep dive into the data.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "We need to do a deep dive on customer churn before next quarter.",
+          true
+        ],
+        [
+          "B",
+          "Agreed. I'll set up a working session.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 78,
+    "text": "This is a pain point for our users.",
+    "translation": "这是我们用户的一大痛点。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Why do so many users drop off at checkout?",
+          false
+        ],
+        [
+          "B",
+          "The number of steps is this is a pain point for our users.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "This is a pain point for our users. We've seen it in every survey.",
+          true
+        ],
+        [
+          "B",
+          "Then it should be at the top of our backlog.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 79,
+    "text": "Let's keep the momentum going.",
+    "translation": "我们继续保持这个势头。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We hit our targets three months in a row.",
+          false
+        ],
+        [
+          "B",
+          "Great work, everyone. Let's keep the momentum going.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let's keep the momentum going. We're almost at the finish line.",
+          true
+        ],
+        [
+          "B",
+          "Totally agree. We'll get there this week.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 80,
+    "text": "I'll follow up with you on that.",
+    "translation": "我会跟进这件事。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you get an answer from the legal team?",
+          false
+        ],
+        [
+          "B",
+          "Not yet. I'll follow up with you on that by end of day.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll follow up with you on that once I hear back from the vendor.",
+          true
+        ],
+        [
+          "B",
+          "Sounds good. I'll wait to hear from you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 81,
+    "text": "We need more visibility into this.",
+    "translation": "我们需要对此有更多了解。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How do we know if the new process is working?",
+          false
+        ],
+        [
+          "B",
+          "We need more visibility into this. Let's set up some tracking.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "We need more visibility into this before we can make a decision.",
+          true
+        ],
+        [
+          "B",
+          "Agreed. Can we get a dashboard set up?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 82,
+    "text": "Let's not drop the ball on this.",
+    "translation": "我们不能在这件事上出纰漏。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "This client is really important to us.",
+          false
+        ],
+        [
+          "B",
+          "Agreed. Let's not drop the ball on this.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let's not drop the ball on this. The deadline is firm.",
+          true
+        ],
+        [
+          "B",
+          "Don't worry. I've got everything covered.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 83,
+    "text": "Can you ballpark the cost?",
+    "translation": "你能大概估算一下费用吗？",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We don't have final numbers yet, but can you ballpark the cost?",
+          true
+        ],
+        [
+          "B",
+          "Roughly around fifty thousand, give or take.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you ballpark the cost of the renovation?",
+          true
+        ],
+        [
+          "B",
+          "I'd estimate somewhere between twenty and thirty thousand.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 84,
+    "text": "We need to think outside the box.",
+    "translation": "我们需要打破常规思考。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The traditional approach isn't working.",
+          false
+        ],
+        [
+          "B",
+          "Exactly. We need to think outside the box.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "We need to think outside the box to compete with these new startups.",
+          true
+        ],
+        [
+          "B",
+          "I agree. Let's do a brainstorming session.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 85,
+    "text": "I'll flag that for the team.",
+    "translation": "我来提醒团队注意这个问题。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "There's a potential compliance issue with the new policy.",
+          false
+        ],
+        [
+          "B",
+          "Good catch. I'll flag that for the team.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll flag that for the team in tomorrow's standup.",
+          true
+        ],
+        [
+          "B",
+          "Please do. It's important they know.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 86,
+    "text": "I can make that happen.",
+    "translation": "我能让这件事实现。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We need this ready by Thursday. Is that possible?",
+          false
+        ],
+        [
+          "B",
+          "I can make that happen. I'll stay late if I have to.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you get fifteen people for the event on short notice?",
+          false
+        ],
+        [
+          "B",
+          "I can make that happen.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 87,
+    "text": "Let's revisit this next quarter.",
+    "translation": "我们下个季度再重新审视这个。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What about the expansion plan for the East Coast?",
+          false
+        ],
+        [
+          "B",
+          "Let's revisit this next quarter when we have more budget.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let's revisit this next quarter. We'll have more data by then.",
+          true
+        ],
+        [
+          "B",
+          "Agreed. I'll put it on the Q2 agenda.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 88,
+    "text": "I want to pick your brain on something.",
+    "translation": "我想听听你对某件事的看法。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Hey, do you have a few minutes? I want to pick your brain on something.",
+          true
+        ],
+        [
+          "B",
+          "Sure, what's on your mind?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I want to pick your brain on something. You've dealt with this before.",
+          true
+        ],
+        [
+          "B",
+          "Of course. Pull up a chair.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 89,
+    "text": "This is on my radar.",
+    "translation": "这件事在我的关注范围内。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Have you heard about the issue with the new API?",
+          false
+        ],
+        [
+          "B",
+          "Yes, this is on my radar. We're working on a fix.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Don't let the licensing renewal slip through.",
+          false
+        ],
+        [
+          "B",
+          "This is on my radar. It's in my calendar for next month.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 90,
+    "text": "We're going to put a pin in this.",
+    "translation": "我们先把这个放一放。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We're going to put a pin in this and come back after the break.",
+          true
+        ],
+        [
+          "B",
+          "Works for me. We need more data anyway.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "This debate could go on forever.",
+          false
+        ],
+        [
+          "B",
+          "Let's put a pin in this for now and move on.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 91,
+    "text": "What's the ROI on this?",
+    "translation": "这件事的投资回报率是多少？",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We want to invest in a new CRM platform.",
+          false
+        ],
+        [
+          "B",
+          "What's the ROI on this? Have you run the numbers?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "What's the ROI on this initiative?",
+          true
+        ],
+        [
+          "B",
+          "Based on our projections, we should see a 3x return within a year.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 92,
+    "text": "I need to manage expectations here.",
+    "translation": "我需要在这里合理设定预期。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The client thinks we'll have the whole thing done in two weeks.",
+          false
+        ],
+        [
+          "B",
+          "I need to manage expectations here. That's not realistic.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I need to manage expectations here before this gets out of hand.",
+          true
+        ],
+        [
+          "B",
+          "Good call. What are you going to tell them?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 93,
+    "text": "Let's do a post-mortem on this.",
+    "translation": "我们来对这件事做个复盘。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The launch did not go as planned.",
+          false
+        ],
+        [
+          "B",
+          "Let's do a post-mortem on this so we can learn from it.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let's do a post-mortem on this project before we start the next one.",
+          true
+        ],
+        [
+          "B",
+          "Agreed. I'll block time next week.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 94,
+    "text": "I'll CC you on the email thread.",
+    "translation": "我会把你加入邮件链。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Make sure I'm in the loop with the client.",
+          false
+        ],
+        [
+          "B",
+          "I'll CC you on the email thread so you see everything.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll CC you on the email thread. There's a lot of important context there.",
+          true
+        ],
+        [
+          "B",
+          "Thanks, I appreciate that.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 95,
+    "text": "This is above my pay grade.",
+    "translation": "这超出了我的职责范围。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you approve the budget override?",
+          false
+        ],
+        [
+          "B",
+          "This is above my pay grade. You'll need to talk to the VP.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "This is above my pay grade. I can't make that call.",
+          true
+        ],
+        [
+          "B",
+          "Understood. Let me escalate it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 96,
+    "text": "I'm going to have to push back.",
+    "translation": "我不得不对此提出异议。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We think you can handle this with your current staff.",
+          false
+        ],
+        [
+          "B",
+          "I'm going to have to push back on that. We're already stretched thin.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm going to have to push back. The timeline is simply not feasible.",
+          true
+        ],
+        [
+          "B",
+          "Okay, what would work for your team?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 97,
+    "text": "Can we move the needle on this?",
+    "translation": "我们能在这件事上有所推进吗？",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We've been talking about this for months with no progress.",
+          false
+        ],
+        [
+          "B",
+          "Can we move the needle on this by end of month?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can we move the needle on this before the board meeting?",
+          true
+        ],
+        [
+          "B",
+          "I think we can if we focus our resources.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 98,
+    "text": "Let's make sure we're not siloed.",
+    "translation": "我们要确保信息互通，不各自为政。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Each team seems to be working on this independently.",
+          false
+        ],
+        [
+          "B",
+          "Let's make sure we're not siloed. We need to coordinate.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let's make sure we're not siloed going into this project.",
+          true
+        ],
+        [
+          "B",
+          "Good point. Weekly cross-team syncs might help.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 99,
+    "text": "We need to cut through the noise.",
+    "translation": "我们需要过滤掉无关信息。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "There's so much conflicting feedback from stakeholders.",
+          false
+        ],
+        [
+          "B",
+          "We need to cut through the noise and focus on what matters.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "We need to cut through the noise here. What are the two or three things that actually matter?",
+          true
+        ],
+        [
+          "B",
+          "The timeline, the budget, and user adoption.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 100,
+    "text": "Let me connect the dots here.",
+    "translation": "让我来把这些信息串联起来。",
+    "category": "职场表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm not sure how all of this fits together.",
+          false
+        ],
+        [
+          "B",
+          "Let me connect the dots here. These three issues all stem from the same root cause.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let me connect the dots here before we jump to conclusions.",
+          true
+        ],
+        [
+          "B",
+          "Please, go ahead.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 101,
+    "text": "I'm over the moon!",
+    "translation": "我高兴极了！",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I got into my first-choice school!",
+          false
+        ],
+        [
+          "B",
+          "Oh my gosh, I'm over the moon for you!",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "How do you feel about the promotion?",
+          false
+        ],
+        [
+          "B",
+          "I'm over the moon! I've been working toward this for years.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 102,
+    "text": "That really gets on my nerves.",
+    "translation": "那真的让我很烦。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Does your neighbor always play music that loud?",
+          false
+        ],
+        [
+          "B",
+          "Yes, and it really gets on my nerves.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "When people chew with their mouth open — that really gets on my nerves.",
+          true
+        ],
+        [
+          "B",
+          "I totally get that. Same for me.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 103,
+    "text": "I'm walking on air.",
+    "translation": "我感觉飘飘然，心情极好。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You seem really happy today.",
+          false
+        ],
+        [
+          "B",
+          "I am. He asked me out last night. I'm walking on air.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "How'd the recital go?",
+          false
+        ],
+        [
+          "B",
+          "Amazing. The crowd loved it. I'm walking on air.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 104,
+    "text": "It broke my heart.",
+    "translation": "那让我心碎。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How did you feel when the dog passed away?",
+          false
+        ],
+        [
+          "B",
+          "It broke my heart. He was with us for twelve years.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "It broke my heart seeing her cry like that.",
+          true
+        ],
+        [
+          "B",
+          "I know. She was devastated.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 105,
+    "text": "I'm ticked off.",
+    "translation": "我很生气。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You okay? You look upset.",
+          false
+        ],
+        [
+          "B",
+          "I'm ticked off. They canceled the event at the last minute.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm ticked off. Nobody told me the meeting got moved.",
+          true
+        ],
+        [
+          "B",
+          "Yeah, I heard about that. Super disorganized.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 106,
+    "text": "I'm on cloud nine.",
+    "translation": "我欣喜若狂。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You've been smiling all day. What happened?",
+          false
+        ],
+        [
+          "B",
+          "I'm on cloud nine. We just closed our biggest deal ever.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "She said yes! I'm on cloud nine right now.",
+          true
+        ],
+        [
+          "B",
+          "Congratulations! I'm so happy for you both.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 107,
+    "text": "It gives me the creeps.",
+    "translation": "那让我毛骨悚然。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Have you seen that old house at the end of the street?",
+          false
+        ],
+        [
+          "B",
+          "Yeah, it gives me the creeps every time I walk by.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "That movie was something else.",
+          false
+        ],
+        [
+          "B",
+          "It gives me the creeps just thinking about it.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 108,
+    "text": "I'm feeling under the weather.",
+    "translation": "我感觉不太舒服。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you coming to practice tonight?",
+          false
+        ],
+        [
+          "B",
+          "I'm feeling under the weather. I might skip it.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "You don't look great. You okay?",
+          false
+        ],
+        [
+          "B",
+          "I'm feeling under the weather. Probably just a cold.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 109,
+    "text": "I'm freaking out.",
+    "translation": "我快崩溃了/我很抓狂。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Why do you look so pale?",
+          false
+        ],
+        [
+          "B",
+          "I'm freaking out. I left my passport at home.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "The exam is in an hour and I haven't slept. I'm freaking out.",
+          true
+        ],
+        [
+          "B",
+          "Breathe. You've studied for this. You've got it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 110,
+    "text": "I couldn't be happier.",
+    "translation": "我再高兴不过了。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How do you feel about moving to the new city?",
+          false
+        ],
+        [
+          "B",
+          "I couldn't be happier. It's been a dream of mine.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you satisfied with how everything turned out?",
+          false
+        ],
+        [
+          "B",
+          "Honestly, I couldn't be happier.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 111,
+    "text": "That drives me crazy.",
+    "translation": "那让我抓狂。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "My roommate leaves dishes in the sink for days.",
+          false
+        ],
+        [
+          "B",
+          "That drives me crazy too. Have you talked to him?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "That drives me crazy when people are on their phone during conversations.",
+          true
+        ],
+        [
+          "B",
+          "I know, it's so rude.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 112,
+    "text": "I'm pumped!",
+    "translation": "我很兴奋！",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The concert is tomorrow night!",
+          false
+        ],
+        [
+          "B",
+          "I know, I'm pumped! I've been waiting for this for months.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "How do you feel about the game tonight?",
+          false
+        ],
+        [
+          "B",
+          "I'm pumped! We've been training hard for this.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 113,
+    "text": "I'm devastated.",
+    "translation": "我崩溃了/我非常难过。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you hear the news? They cancelled the show.",
+          false
+        ],
+        [
+          "B",
+          "I'm devastated. That was my favorite series.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm devastated. I didn't get the part.",
+          true
+        ],
+        [
+          "B",
+          "I'm so sorry. You were incredible in the audition.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 114,
+    "text": "I'm not in the mood.",
+    "translation": "我没心情。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Want to go out tonight?",
+          false
+        ],
+        [
+          "B",
+          "I'm not in the mood. Can we just stay in?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Come on, it'll be fun!",
+          false
+        ],
+        [
+          "B",
+          "I'm not in the mood. I've had a really rough day.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 115,
+    "text": "I'm on edge.",
+    "translation": "我很紧张/焦虑。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You seem really tense lately.",
+          false
+        ],
+        [
+          "B",
+          "I am. I've been waiting for the test results. I'm on edge.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm on edge. The meeting with the board is tomorrow.",
+          true
+        ],
+        [
+          "B",
+          "You'll do great. Just breathe.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 116,
+    "text": "My heart sank.",
+    "translation": "我心里一沉。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How did you react when you saw the email?",
+          false
+        ],
+        [
+          "B",
+          "My heart sank. I knew right away it was bad news.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "My heart sank when they announced the layoffs.",
+          true
+        ],
+        [
+          "B",
+          "Mine too. It came out of nowhere.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 117,
+    "text": "I'm blown away!",
+    "translation": "我惊呆了！",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What did you think of her performance?",
+          false
+        ],
+        [
+          "B",
+          "I'm blown away! I had no idea she could sing like that.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm blown away by how beautiful this place is.",
+          true
+        ],
+        [
+          "B",
+          "Right? Pictures don't do it justice.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 118,
+    "text": "I'm fed up with this.",
+    "translation": "我受够了。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is everything okay?",
+          false
+        ],
+        [
+          "B",
+          "Not really. I'm fed up with this situation at work.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm fed up with this. Nothing ever changes around here.",
+          true
+        ],
+        [
+          "B",
+          "I hear you. Maybe it's time to look for something new.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 119,
+    "text": "I feel butterflies in my stomach.",
+    "translation": "我感到很紧张（心里像有蝴蝶在飞）。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you nervous about the first date?",
+          false
+        ],
+        [
+          "B",
+          "Absolutely. I feel butterflies in my stomach.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "How do you feel before you go on stage?",
+          false
+        ],
+        [
+          "B",
+          "I always feel butterflies in my stomach, but it goes away once I start.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 120,
+    "text": "That hit close to home.",
+    "translation": "那触动了我的内心。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did the documentary affect you?",
+          false
+        ],
+        [
+          "B",
+          "Yeah, that hit close to home. My dad went through something similar.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "That hit close to home for me. I've been in that exact situation.",
+          true
+        ],
+        [
+          "B",
+          "I could tell. You got really quiet.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 121,
+    "text": "I'm on pins and needles.",
+    "translation": "我坐立不安，非常紧张。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Have they announced the winner yet?",
+          false
+        ],
+        [
+          "B",
+          "Not yet. I'm on pins and needles.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm on pins and needles waiting for the callback.",
+          true
+        ],
+        [
+          "B",
+          "It'll be good news. I just know it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 122,
+    "text": "I feel like a million bucks.",
+    "translation": "我感觉棒极了。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How do you feel after the spa day?",
+          false
+        ],
+        [
+          "B",
+          "I feel like a million bucks. Best decision I've made in weeks.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "You look great! New haircut?",
+          false
+        ],
+        [
+          "B",
+          "Yeah! And I feel like a million bucks.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 123,
+    "text": "I'm so done with this.",
+    "translation": "我彻底受够了。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Another late night at the office?",
+          false
+        ],
+        [
+          "B",
+          "I'm so done with this. I need to find a new job.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm so done with this argument. Let's just drop it.",
+          true
+        ],
+        [
+          "B",
+          "Fine by me. I don't want to fight either.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 124,
+    "text": "My jaw dropped.",
+    "translation": "我惊讶得目瞪口呆。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What was your reaction when you saw the price tag?",
+          false
+        ],
+        [
+          "B",
+          "My jaw dropped. I didn't expect it to be that expensive.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "My jaw dropped when she walked in. She looked incredible.",
+          true
+        ],
+        [
+          "B",
+          "I know, she always makes an entrance.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 125,
+    "text": "I'm in my element.",
+    "translation": "我如鱼得水。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How are you handling the new role?",
+          false
+        ],
+        [
+          "B",
+          "Honestly, I'm in my element. It's everything I've wanted to do.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Put her in front of a crowd and she's in her element.",
+          true
+        ],
+        [
+          "B",
+          "She was born for this.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 126,
+    "text": "I'm beside myself with joy.",
+    "translation": "我高兴得不知所措。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You look like you're about to cry. Happy tears?",
+          false
+        ],
+        [
+          "B",
+          "Yes! I'm beside myself with joy. The baby is finally here.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm beside myself with joy. I got the scholarship.",
+          true
+        ],
+        [
+          "B",
+          "You absolutely deserve it. Congratulations!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 127,
+    "text": "This is making me sick.",
+    "translation": "这让我感到恶心/厌恶。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you read about the scandal?",
+          false
+        ],
+        [
+          "B",
+          "Yeah, this is making me sick. How could they do that?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "This is making me sick with worry. She should've called by now.",
+          true
+        ],
+        [
+          "B",
+          "I'm sure she's fine. Try calling again.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 128,
+    "text": "I'm losing it.",
+    "translation": "我快崩溃了。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You okay? You seem frazzled.",
+          false
+        ],
+        [
+          "B",
+          "I'm losing it. I've been up since four and nothing is going right.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm losing it. I can't find my keys, I'm late, and my phone died.",
+          true
+        ],
+        [
+          "B",
+          "Breathe. Keys first. Check your jacket pocket.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 129,
+    "text": "I feel on top of the world.",
+    "translation": "我感觉棒极了，无比开心。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You seem really happy today.",
+          false
+        ],
+        [
+          "B",
+          "I feel on top of the world! Everything is finally coming together.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I feel on top of the world after that run.",
+          true
+        ],
+        [
+          "B",
+          "Nothing beats that post-workout high.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 130,
+    "text": "That's such a downer.",
+    "translation": "那真扫兴。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The festival got canceled because of the rain.",
+          false
+        ],
+        [
+          "B",
+          "That's such a downer. We'd been looking forward to it all month.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "He's always complaining about everything.",
+          false
+        ],
+        [
+          "B",
+          "I know, that's such a downer. It kills the mood.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 131,
+    "text": "I'm out of my mind with worry.",
+    "translation": "我担心得快发疯了。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Any news from your son?",
+          false
+        ],
+        [
+          "B",
+          "Nothing. I'm out of my mind with worry.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm out of my mind with worry. She never came home last night.",
+          true
+        ],
+        [
+          "B",
+          "Have you tried calling all her friends?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 132,
+    "text": "I'm thrilled about it.",
+    "translation": "我对此感到非常兴奋。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How do you feel about the new project?",
+          false
+        ],
+        [
+          "B",
+          "I'm thrilled about it. It's exactly the kind of work I love.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you excited about moving to New York?",
+          false
+        ],
+        [
+          "B",
+          "I'm thrilled about it. It's a dream come true.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 133,
+    "text": "That really struck a chord with me.",
+    "translation": "那真的打动了我。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What did you think of the speech?",
+          false
+        ],
+        [
+          "B",
+          "That really struck a chord with me. It felt very personal.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "That song really struck a chord with me.",
+          true
+        ],
+        [
+          "B",
+          "I know, the lyrics are so relatable.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 134,
+    "text": "I'm gutted.",
+    "translation": "我非常失望/难过。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you get the news about the team?",
+          false
+        ],
+        [
+          "B",
+          "Yes. I'm gutted. We were so close.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm gutted that we lost in the final minute.",
+          true
+        ],
+        [
+          "B",
+          "I know. But we played an incredible game.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 135,
+    "text": "I'm psyched!",
+    "translation": "我超级兴奋！",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We got the backstage passes!",
+          false
+        ],
+        [
+          "B",
+          "No way! I'm psyched!",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "How are you feeling about the trip?",
+          false
+        ],
+        [
+          "B",
+          "I'm psyched! I've never been to Japan before.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 136,
+    "text": "It's eating me alive.",
+    "translation": "这件事一直困扰着我。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You seem really distracted lately.",
+          false
+        ],
+        [
+          "B",
+          "I am. The guilt over what I said — it's eating me alive.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "It's eating me alive not knowing if I made the right choice.",
+          true
+        ],
+        [
+          "B",
+          "You made the best decision you could with what you knew.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 137,
+    "text": "I'm at peace with it.",
+    "translation": "我已经接受了/想开了。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Does it still bother you that you didn't get the job?",
+          false
+        ],
+        [
+          "B",
+          "Not anymore. I'm at peace with it. Something better came along.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm at peace with it now. It took time, but I've moved on.",
+          true
+        ],
+        [
+          "B",
+          "That's a really healthy place to be.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 138,
+    "text": "That's a weight off my shoulders.",
+    "translation": "那让我卸下了一块心头大石。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I finally finished paying off my student loans.",
+          false
+        ],
+        [
+          "B",
+          "That's a weight off my shoulders, I bet!",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "We got the contract signed.",
+          false
+        ],
+        [
+          "B",
+          "That's a weight off my shoulders. I've been stressed about it all week.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 139,
+    "text": "I can't wrap my head around it.",
+    "translation": "我无法理解/接受这件事。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you understand the quantum physics lecture?",
+          false
+        ],
+        [
+          "B",
+          "Not at all. I can't wrap my head around it.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I can't wrap my head around why he'd do something like that.",
+          true
+        ],
+        [
+          "B",
+          "Nobody can. It came out of nowhere.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 140,
+    "text": "I'm torn about it.",
+    "translation": "我对此很纠结。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "So did you decide whether to take the job?",
+          false
+        ],
+        [
+          "B",
+          "I'm torn about it. Better pay, but I'd lose the work-life balance.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm torn about it. Part of me wants to stay, part of me wants to leave.",
+          true
+        ],
+        [
+          "B",
+          "What does your gut tell you?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 141,
+    "text": "I had a sinking feeling.",
+    "translation": "我有一种不祥的预感。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you suspect something was wrong?",
+          false
+        ],
+        [
+          "B",
+          "I had a sinking feeling when he didn't answer his phone all day.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I had a sinking feeling walking into that meeting.",
+          true
+        ],
+        [
+          "B",
+          "I know the feeling. Those last-minute calls are never good.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 142,
+    "text": "I'm not holding up well.",
+    "translation": "我状态不太好。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How are you doing since the breakup?",
+          false
+        ],
+        [
+          "B",
+          "Honestly, I'm not holding up well. It's been rough.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm not holding up well. The stress is really getting to me.",
+          true
+        ],
+        [
+          "B",
+          "You need to take a break. Seriously.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 143,
+    "text": "That was a gut punch.",
+    "translation": "那真的让我很受打击。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How did you feel when they rejected your proposal?",
+          false
+        ],
+        [
+          "B",
+          "That was a gut punch. I put months into it.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Losing in the final round like that — that was a gut punch.",
+          true
+        ],
+        [
+          "B",
+          "I know. But you'll come back stronger.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 144,
+    "text": "I'm so stoked!",
+    "translation": "我超级激动！",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Your band is playing the main stage!",
+          false
+        ],
+        [
+          "B",
+          "I know! I'm so stoked. This is huge for us.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you ready for the road trip?",
+          false
+        ],
+        [
+          "B",
+          "I'm so stoked! I've been counting down the days.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 145,
+    "text": "I'm crestfallen.",
+    "translation": "我非常失望沮丧。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you make the team?",
+          false
+        ],
+        [
+          "B",
+          "No. I'm crestfallen. I trained so hard.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm crestfallen. I really thought we had a chance.",
+          true
+        ],
+        [
+          "B",
+          "I know. It's disappointing. But there's always next time.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 146,
+    "text": "I feel vindicated.",
+    "translation": "我感到被证明是对的/清白的。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The investigation cleared you completely.",
+          false
+        ],
+        [
+          "B",
+          "I feel vindicated. I knew the truth would come out.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I feel vindicated. Everyone said it wouldn't work, and here we are.",
+          true
+        ],
+        [
+          "B",
+          "You had faith when nobody else did.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 147,
+    "text": "I'm going through a rough patch.",
+    "translation": "我正在经历一段艰难时期。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You seem a little off lately. Everything okay?",
+          false
+        ],
+        [
+          "B",
+          "I'm going through a rough patch, but I'll be alright.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm going through a rough patch right now. Work and personal stuff all at once.",
+          true
+        ],
+        [
+          "B",
+          "I'm here if you need to talk.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 148,
+    "text": "That made my day!",
+    "translation": "那让我今天心情特别好！",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "A little kid stopped me on the street and told me I was pretty.",
+          false
+        ],
+        [
+          "B",
+          "Aww, that made my day just hearing that!",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Your thank-you note really made my day!",
+          true
+        ],
+        [
+          "B",
+          "I meant every word. You really helped me out.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 149,
+    "text": "I'm emotionally drained.",
+    "translation": "我精疲力竭，情绪耗尽。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How are you after all that?",
+          false
+        ],
+        [
+          "B",
+          "I'm emotionally drained. That conversation was exhausting.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm emotionally drained. I can't deal with any more drama today.",
+          true
+        ],
+        [
+          "B",
+          "Then don't. Just take the evening for yourself.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 150,
+    "text": "I'm at my wit's end.",
+    "translation": "我完全不知道该怎么办了。",
+    "category": "情绪表达",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm at my wit's end with this project. Nothing is working.",
+          true
+        ],
+        [
+          "B",
+          "Let's step back and look at it fresh tomorrow.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How are things going with your teenager?",
+          false
+        ],
+        [
+          "B",
+          "I'm at my wit's end. I don't know what to do anymore.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 151,
+    "text": "That's dope!",
+    "translation": "那太酷了！",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I just got a custom paint job on my car.",
+          false
+        ],
+        [
+          "B",
+          "Let me see! That's dope!",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "They're projecting the film on the side of the building.",
+          false
+        ],
+        [
+          "B",
+          "That's dope! How'd they get permission for that?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 152,
+    "text": "She's killing it at work.",
+    "translation": "她工作表现出色极了。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How's your sister doing at the new company?",
+          false
+        ],
+        [
+          "B",
+          "She's killing it at work. Just got promoted after three months.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "She's killing it at work. Three new clients this quarter alone.",
+          true
+        ],
+        [
+          "B",
+          "She's always been driven. No surprise there.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 153,
+    "text": "I'm dead serious.",
+    "translation": "我说的是认真的。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you actually quitting your job to travel?",
+          false
+        ],
+        [
+          "B",
+          "I'm dead serious. I booked the flights already.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "You're kidding, right?",
+          false
+        ],
+        [
+          "B",
+          "I'm dead serious. Every word of it is true.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 154,
+    "text": "Spill the tea.",
+    "translation": "说说八卦/把实情说出来。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You look like you know something. Spill the tea.",
+          true
+        ],
+        [
+          "B",
+          "Okay, but you didn't hear it from me...",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Something happened at the party, didn't it?",
+          false
+        ],
+        [
+          "B",
+          "Oh yeah. Spill the tea — tell me everything.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 155,
+    "text": "That's lowkey cool.",
+    "translation": "那其实挺酷的。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I collect vintage lunch boxes.",
+          false
+        ],
+        [
+          "B",
+          "That's lowkey cool, actually. Do you have rare ones?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "They set up a little rooftop garden at their place.",
+          false
+        ],
+        [
+          "B",
+          "That's lowkey cool. I'd love to see it.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 156,
+    "text": "No cap.",
+    "translation": "不骗你，我说真的。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you really finish the whole pizza by yourself?",
+          false
+        ],
+        [
+          "B",
+          "No cap, I was starving.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "That was the best concert I've ever been to, no cap.",
+          true
+        ],
+        [
+          "B",
+          "Same. I can't stop talking about it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 157,
+    "text": "That's fire!",
+    "translation": "那太棒了！",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Listen to this track I made.",
+          false
+        ],
+        [
+          "B",
+          "That's fire! You should release that.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I tried that new ramen spot downtown.",
+          false
+        ],
+        [
+          "B",
+          "And? That's fire, right?",
+          true
+        ],
+        [
+          "A",
+          "Honestly, best bowl I've ever had.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 158,
+    "text": "I'm vibing with it.",
+    "translation": "我很喜欢这个氛围/感觉。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What do you think of the new playlist?",
+          false
+        ],
+        [
+          "B",
+          "I'm vibing with it. Keep it on.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "How's the new neighborhood treating you?",
+          false
+        ],
+        [
+          "B",
+          "I'm vibing with it. Really chill energy around here.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 159,
+    "text": "She's got receipts.",
+    "translation": "她有证据。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "He's denying everything she said.",
+          false
+        ],
+        [
+          "B",
+          "Doesn't matter. She's got receipts.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "She's got receipts — screenshots, voicemails, all of it.",
+          true
+        ],
+        [
+          "B",
+          "That changes everything.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 160,
+    "text": "It slaps.",
+    "translation": "（音乐/食物等）超级好。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What do you think of their new album?",
+          false
+        ],
+        [
+          "B",
+          "It slaps from start to finish.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Try this sauce. I made it myself.",
+          false
+        ],
+        [
+          "B",
+          "Oh wow. It slaps. What's in it?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 161,
+    "text": "I stan that artist.",
+    "translation": "我超级支持那个艺人。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You have every one of her albums?",
+          false
+        ],
+        [
+          "B",
+          "Yeah, I stan that artist. She can do no wrong.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I stan that artist. I've been to six of his concerts.",
+          true
+        ],
+        [
+          "B",
+          "Six?! Okay, that is dedication.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 162,
+    "text": "That's sus.",
+    "translation": "那很可疑。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "He said he was home all night but his car wasn't there.",
+          false
+        ],
+        [
+          "B",
+          "That's sus. Did you ask him about it?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "That's sus. Why would they offer that for free with no explanation?",
+          true
+        ],
+        [
+          "B",
+          "Right? There's definitely a catch.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 163,
+    "text": "He ghosted me.",
+    "translation": "他突然消失，对我不理不睬了。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Whatever happened with that guy you were dating?",
+          false
+        ],
+        [
+          "B",
+          "He ghosted me. Just stopped responding out of nowhere.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "He ghosted me after we hung out three times.",
+          true
+        ],
+        [
+          "B",
+          "That's so rude. His loss, honestly.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 164,
+    "text": "I'm gonna bounce.",
+    "translation": "我要走了。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You leaving already?",
+          false
+        ],
+        [
+          "B",
+          "Yeah, I'm gonna bounce. Early morning tomorrow.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm gonna bounce. This party's getting a little wild for me.",
+          true
+        ],
+        [
+          "B",
+          "Ha! Text me when you're home safe.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 165,
+    "text": "Let's hang out.",
+    "translation": "我们一起玩吧。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I feel like I haven't seen you in forever.",
+          false
+        ],
+        [
+          "B",
+          "I know! Let's hang out this weekend.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let's hang out sometime. No pressure, just chill.",
+          true
+        ],
+        [
+          "B",
+          "I'd love that. How's Saturday?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 166,
+    "text": "That's a vibe.",
+    "translation": "那很有氛围。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "They've got string lights and jazz playing outside.",
+          false
+        ],
+        [
+          "B",
+          "That's a vibe. I want to go.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "The whole place is decorated like a cabin in the woods.",
+          false
+        ],
+        [
+          "B",
+          "That's a vibe. Super cozy.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 167,
+    "text": "She's throwing shade.",
+    "translation": "她在暗讽别人。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you catch what she said about his presentation?",
+          false
+        ],
+        [
+          "B",
+          "Yeah, she's throwing shade big time.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "She's throwing shade and acting like nobody notices.",
+          true
+        ],
+        [
+          "B",
+          "Oh, everyone notices.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 168,
+    "text": "I'm shook.",
+    "translation": "我被震惊到了。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you see who won the award?",
+          false
+        ],
+        [
+          "B",
+          "I'm shook. I did not see that coming.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm shook. She just quit on the spot in front of everyone.",
+          true
+        ],
+        [
+          "B",
+          "No way! What happened?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 169,
+    "text": "That's salty of him.",
+    "translation": "他这样很不爽/小气。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "He didn't even congratulate her when she won.",
+          false
+        ],
+        [
+          "B",
+          "That's salty of him. He needs to get over it.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "He's been ignoring everyone since he lost the vote.",
+          false
+        ],
+        [
+          "B",
+          "That's salty of him. They were all friends.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 170,
+    "text": "She's extra.",
+    "translation": "她太夸张/装腔作势了。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "She wore a ballgown to a casual birthday dinner.",
+          false
+        ],
+        [
+          "B",
+          "Wow, she's extra.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "She's extra, but honestly it makes things more entertaining.",
+          true
+        ],
+        [
+          "B",
+          "True. You're never bored around her.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 171,
+    "text": "That's a mood.",
+    "translation": "那完全说到我心坎里了/我懂那种感觉。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I just want to cancel everything and nap all day.",
+          false
+        ],
+        [
+          "B",
+          "That's a mood. Every single weekend.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "That's a mood. I relate to that so deeply.",
+          true
+        ],
+        [
+          "B",
+          "Right? It's extremely relatable.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 172,
+    "text": "He's clout chasing.",
+    "translation": "他在刷存在感/追求关注。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Why does he keep posting himself at every celebrity event?",
+          false
+        ],
+        [
+          "B",
+          "He's clout chasing. That's all it is.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "He's clout chasing by associating himself with that drama.",
+          true
+        ],
+        [
+          "B",
+          "It's transparent. I don't think it's working.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 173,
+    "text": "She's on fleek today.",
+    "translation": "她今天的状态/穿搭完美极了。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you see what she walked in wearing?",
+          false
+        ],
+        [
+          "B",
+          "She's on fleek today. That outfit is everything.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Hair, makeup, outfit — she's on fleek today.",
+          true
+        ],
+        [
+          "B",
+          "Every single day. How does she do it?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 174,
+    "text": "I've been grinding.",
+    "translation": "我一直在努力工作/拼命刷题。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You've gotten so much better at coding.",
+          false
+        ],
+        [
+          "B",
+          "Thanks. I've been grinding on LeetCode every night.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I've been grinding all semester. Finals don't stand a chance.",
+          true
+        ],
+        [
+          "B",
+          "That's the spirit. All that work is gonna pay off.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 175,
+    "text": "This hits different.",
+    "translation": "这种感觉不一样，更深刻。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I've heard this song a hundred times but tonight...",
+          false
+        ],
+        [
+          "B",
+          "This hits different when you're going through something, right?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Coffee at sunrise on the porch — this hits different.",
+          true
+        ],
+        [
+          "B",
+          "Nothing beats it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 176,
+    "text": "She's the GOAT.",
+    "translation": "她是史上最强的。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you watch her match last night?",
+          false
+        ],
+        [
+          "B",
+          "She's the GOAT. Nobody plays like her.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Three world championships before thirty.",
+          false
+        ],
+        [
+          "B",
+          "She's the GOAT, no question.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 177,
+    "text": "I'm lowkey tired.",
+    "translation": "说实话我还挺累的。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Want to hit another bar?",
+          false
+        ],
+        [
+          "B",
+          "I'm lowkey tired. Can we just call it a night?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm lowkey tired of all the drama. Can we just have a normal week?",
+          true
+        ],
+        [
+          "B",
+          "Seriously. I second that.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 178,
+    "text": "That's a flex.",
+    "translation": "那是在炫耀。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "He casually mentioned owning three properties in his introduction.",
+          false
+        ],
+        [
+          "B",
+          "That's a flex if I've ever heard one.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "She wore the designer shoes to a grocery run.",
+          false
+        ],
+        [
+          "B",
+          "That's a flex. She's not subtle about it.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 179,
+    "text": "We're gonna link up.",
+    "translation": "我们一起聚一下。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I haven't seen you in months!",
+          false
+        ],
+        [
+          "B",
+          "I know. We're gonna link up soon. For real this time.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "We're gonna link up after the game. You should come.",
+          true
+        ],
+        [
+          "B",
+          "I'm there. Where are you guys meeting?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 180,
+    "text": "Don't catch feelings.",
+    "translation": "别陷进去（感情上）。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I think I'm starting to really like him.",
+          false
+        ],
+        [
+          "B",
+          "Don't catch feelings if he said he's not looking for anything serious.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Don't catch feelings. You said it was just casual.",
+          true
+        ],
+        [
+          "B",
+          "I know, I know. But it's not that simple.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 181,
+    "text": "He's a snack.",
+    "translation": "他很帅/有魅力。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Have you met the new guy in accounting?",
+          false
+        ],
+        [
+          "B",
+          "Oh yeah. He's a snack.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "He's a snack and he's funny. Where did she find him?",
+          true
+        ],
+        [
+          "B",
+          "I have no idea, but she's lucky.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 182,
+    "text": "I'm dead!",
+    "translation": "我笑死了！（表示非常好笑）",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you see the video of the dog trying to fit through the cat door?",
+          false
+        ],
+        [
+          "B",
+          "I'm dead! That was so funny.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm dead! His face when he realized he was on camera...",
+          true
+        ],
+        [
+          "B",
+          "I couldn't stop replaying it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 183,
+    "text": "That's bussin!",
+    "translation": "那超级好吃！",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Try a bite of this burger.",
+          false
+        ],
+        [
+          "B",
+          "Oh wow, that's bussin! What's in the sauce?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "That's bussin! You need to open a restaurant.",
+          true
+        ],
+        [
+          "B",
+          "Ha! Maybe one day.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 184,
+    "text": "I'm not gonna front.",
+    "translation": "我不会装的，说实话。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you actually enjoy the movie?",
+          false
+        ],
+        [
+          "B",
+          "I'm not gonna front, I fell asleep halfway through.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm not gonna front, I was intimidated at first.",
+          true
+        ],
+        [
+          "B",
+          "Everyone is. But you held your own.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 185,
+    "text": "She's a keeper.",
+    "translation": "她是值得珍惜的那种人。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "She drove two hours just to help you move?",
+          false
+        ],
+        [
+          "B",
+          "She did. She's a keeper.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "How's the new girlfriend?",
+          false
+        ],
+        [
+          "B",
+          "She's a keeper. She's kind, funny, and she gets me.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 186,
+    "text": "I'm in my bag.",
+    "translation": "我处于巅峰状态，做得很好。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You've been on fire lately. Three wins in a row.",
+          false
+        ],
+        [
+          "B",
+          "I'm in my bag right now. Everything's clicking.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm in my bag this week. The work is just flowing.",
+          true
+        ],
+        [
+          "B",
+          "Don't stop. Ride that wave.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 187,
+    "text": "That's sending me.",
+    "translation": "那让我笑到不行。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Look at this meme I just found.",
+          false
+        ],
+        [
+          "B",
+          "That's sending me. I can't breathe.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "That's sending me every time I see it.",
+          true
+        ],
+        [
+          "B",
+          "The way his expression doesn't change once gets me every time.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 188,
+    "text": "He's got the rizz.",
+    "translation": "他很有魅力，特别会撩人。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How does he always get people's numbers so easily?",
+          false
+        ],
+        [
+          "B",
+          "He's got the rizz. It's natural for him.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "He's got the rizz, I'll give him that.",
+          true
+        ],
+        [
+          "B",
+          "Understatement. Everyone loves him.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 189,
+    "text": "We're on the same wavelength.",
+    "translation": "我们很默契，想法一致。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I was literally about to say the exact same thing.",
+          false
+        ],
+        [
+          "B",
+          "I know! We're on the same wavelength.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Working with you is so easy. We're on the same wavelength.",
+          true
+        ],
+        [
+          "B",
+          "Totally. No need to over-explain anything.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 190,
+    "text": "I'm not here for the drama.",
+    "translation": "我不想参与这些纷争。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you hear about the big fight at the party?",
+          false
+        ],
+        [
+          "B",
+          "I'm not here for the drama. I left early.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm not here for the drama. Keep me out of it.",
+          true
+        ],
+        [
+          "B",
+          "Fair enough. I don't blame you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 191,
+    "text": "That's valid.",
+    "translation": "那说得有道理/那种感受是合理的。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I just need a day to myself sometimes. Is that weird?",
+          false
+        ],
+        [
+          "B",
+          "Not at all. That's valid.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm kind of upset that nobody told me about the change.",
+          false
+        ],
+        [
+          "B",
+          "That's valid. You deserved to be informed.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 192,
+    "text": "She said period!",
+    "translation": "她把话说得斩钉截铁！",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did she really tell them off like that?",
+          false
+        ],
+        [
+          "B",
+          "She said period! No apologies, no backing down.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "'I don't owe anyone an explanation.' She said period!",
+          true
+        ],
+        [
+          "B",
+          "I respect it. She's done playing games.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 193,
+    "text": "That's a whole vibe.",
+    "translation": "那整个氛围都很到位。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The café has vintage records on the walls and jazz playing all day.",
+          false
+        ],
+        [
+          "B",
+          "That's a whole vibe. I need to go.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Firepit, blankets, hot cocoa, and no phones. That's a whole vibe.",
+          true
+        ],
+        [
+          "B",
+          "That sounds perfect honestly.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 194,
+    "text": "I'm not gonna lie.",
+    "translation": "说实话/不骗你。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you enjoy the class?",
+          false
+        ],
+        [
+          "B",
+          "I'm not gonna lie, it was harder than I expected.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm not gonna lie, I was rooting for the other team.",
+          true
+        ],
+        [
+          "B",
+          "Ha! At least you're honest.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 195,
+    "text": "He's lowkey obsessed.",
+    "translation": "他暗地里（其实非常）着迷。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "He acts like he doesn't care about that show but he's watched every episode twice.",
+          false
+        ],
+        [
+          "B",
+          "He's lowkey obsessed.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "He's lowkey obsessed with her. He just won't admit it.",
+          true
+        ],
+        [
+          "B",
+          "Everyone sees it except him.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 196,
+    "text": "That's kind of cringe.",
+    "translation": "那有点让人尴尬/难为情。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "He wrote her a poem and read it out loud at the office.",
+          false
+        ],
+        [
+          "B",
+          "That's kind of cringe. How did she react?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I watched my old videos from high school.",
+          false
+        ],
+        [
+          "B",
+          "Ha! That's kind of cringe, right?",
+          true
+        ],
+        [
+          "A",
+          "Beyond cringe. I can never watch those again.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 197,
+    "text": "I'm absolutely gagged.",
+    "translation": "我惊呆了/彻底震惊了。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The finale twist — did you see it coming?",
+          false
+        ],
+        [
+          "B",
+          "Not even a little. I'm absolutely gagged.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "She turned down a million-dollar deal.",
+          false
+        ],
+        [
+          "B",
+          "I'm absolutely gagged. Why would she do that?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 198,
+    "text": "Main character energy.",
+    "translation": "主角气场，非常自信突出。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "She walked in like she owned the place.",
+          false
+        ],
+        [
+          "B",
+          "Total main character energy. Everyone turned to look.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "He's giving major main character energy today.",
+          true
+        ],
+        [
+          "B",
+          "He's in a great mood. Whatever he's got, I want some.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 199,
+    "text": "That's giving me life!",
+    "translation": "那让我充满活力/太喜欢了！",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Look at this ridiculous cat video.",
+          false
+        ],
+        [
+          "B",
+          "That's giving me life! I needed that today.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Her energy at seventy years old is incredible.",
+          false
+        ],
+        [
+          "B",
+          "That's giving me life! Goals.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 200,
+    "text": "It's not giving.",
+    "translation": "这没什么感觉/效果不好。",
+    "category": "美式俚语",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What do you think of the new logo?",
+          false
+        ],
+        [
+          "B",
+          "Honestly? It's not giving. It feels flat.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I tried doing the same dance move but...",
+          false
+        ],
+        [
+          "B",
+          "It's not giving. You need to loosen up your hips.",
+          true
+        ]
+      ]
+    ]
+  }
+]

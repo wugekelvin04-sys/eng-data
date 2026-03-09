@@ -1,0 +1,6632 @@
+[
+  {
+    "id": 1101,
+    "text": "Are you going to Jake's party on Saturday?",
+    "translation": "你周六去杰克的派对吗？",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you going to Jake's party on Saturday?",
+          true
+        ],
+        [
+          "B",
+          "Yeah, I wouldn't miss it. You?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What are you up to this weekend?",
+          false
+        ],
+        [
+          "B",
+          "Not sure yet. Are you going to Jake's party on Saturday?",
+          true
+        ],
+        [
+          "A",
+          "Definitely — I hear it's going to be huge.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1102,
+    "text": "I heard it's going to be a great turnout.",
+    "translation": "我听说会有很多人参加。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you excited for the fundraiser?",
+          false
+        ],
+        [
+          "B",
+          "Yeah, I heard it's going to be a great turnout.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I heard it's going to be a great turnout.",
+          true
+        ],
+        [
+          "B",
+          "Really? How many people are we talking?",
+          false
+        ],
+        [
+          "A",
+          "Like over a hundred, apparently.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1103,
+    "text": "Can I bring anything?",
+    "translation": "我能带点什么去吗？",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We're having a cookout Sunday — you should come!",
+          false
+        ],
+        [
+          "B",
+          "I'd love to! Can I bring anything?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I bring anything?",
+          true
+        ],
+        [
+          "B",
+          "Just yourself! But if you insist, maybe some chips.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1104,
+    "text": "The party doesn't start until 9.",
+    "translation": "派对要到9点才开始。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Should we head over now?",
+          false
+        ],
+        [
+          "B",
+          "The party doesn't start until 9.",
+          true
+        ],
+        [
+          "A",
+          "Oh, we've got time then.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The party doesn't start until 9.",
+          true
+        ],
+        [
+          "B",
+          "Perfect — I can grab dinner first.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1105,
+    "text": "This place is packed tonight.",
+    "translation": "今晚这里人满为患。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Wow, this place is packed tonight.",
+          true
+        ],
+        [
+          "B",
+          "I know! I didn't expect this many people.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you even move in there?",
+          false
+        ],
+        [
+          "B",
+          "Barely — this place is packed tonight.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1106,
+    "text": "Who else is coming tonight?",
+    "translation": "今晚还有谁会来？",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Who else is coming tonight?",
+          true
+        ],
+        [
+          "B",
+          "Marcus, Jen, and I think Tyler too.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm kind of nervous — I don't know many people.",
+          false
+        ],
+        [
+          "B",
+          "Don't worry. Who else is coming tonight?",
+          true
+        ],
+        [
+          "A",
+          "A few friends from work, I think.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1107,
+    "text": "The playlist is incredible — who made it?",
+    "translation": "这个歌单太棒了——谁做的？",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The playlist is incredible — who made it?",
+          true
+        ],
+        [
+          "B",
+          "Danny spent like two hours on it!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "This music is so good.",
+          false
+        ],
+        [
+          "B",
+          "Right? The playlist is incredible — who made it?",
+          true
+        ],
+        [
+          "A",
+          "No idea, but I need it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1108,
+    "text": "I love this song! Let's dance.",
+    "translation": "我喜欢这首歌！我们去跳舞吧。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I love this song! Let's dance.",
+          true
+        ],
+        [
+          "B",
+          "Yes! I've been waiting for this one to come on.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you just going to stand here all night?",
+          false
+        ],
+        [
+          "B",
+          "I love this song! Let's dance.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1109,
+    "text": "Happy birthday! I got you something small.",
+    "translation": "生日快乐！我给你带了个小礼物。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Happy birthday! I got you something small.",
+          true
+        ],
+        [
+          "B",
+          "Oh my gosh, you didn't have to! Thank you!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Hey, thanks so much for coming!",
+          false
+        ],
+        [
+          "B",
+          "Of course! Happy birthday! I got you something small.",
+          true
+        ],
+        [
+          "A",
+          "You're so sweet.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1110,
+    "text": "Can I get you a drink?",
+    "translation": "我能给你拿杯饮料吗？",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get you a drink?",
+          true
+        ],
+        [
+          "B",
+          "Sure, I'd love a water actually.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You look a little lost over here.",
+          false
+        ],
+        [
+          "B",
+          "Ha, yeah — I don't know many people.",
+          false
+        ],
+        [
+          "A",
+          "Can I get you a drink? I'll introduce you to some folks.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1111,
+    "text": "Let me introduce you to some people.",
+    "translation": "让我给你介绍几个人。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I don't really know anyone here.",
+          false
+        ],
+        [
+          "B",
+          "Don't worry — let me introduce you to some people.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let me introduce you to some people.",
+          true
+        ],
+        [
+          "B",
+          "That'd be great, thanks! I'm terrible with names though.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1112,
+    "text": "How do you know the host?",
+    "translation": "你认识主人吗？",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "So how do you know the host?",
+          true
+        ],
+        [
+          "B",
+          "We used to work together a few years back.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How do you know the host?",
+          true
+        ],
+        [
+          "B",
+          "She's my neighbor, actually. You?",
+          false
+        ],
+        [
+          "A",
+          "College roommates.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1113,
+    "text": "We went to college together.",
+    "translation": "我们是大学同学。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How do you two know each other?",
+          false
+        ],
+        [
+          "B",
+          "We went to college together.",
+          true
+        ],
+        [
+          "A",
+          "Oh cool, where did you go?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You and Mike seem really close.",
+          false
+        ],
+        [
+          "B",
+          "Yeah, we went to college together.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1114,
+    "text": "This party is so much fun.",
+    "translation": "这个派对真的太有趣了。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "This party is so much fun.",
+          true
+        ],
+        [
+          "B",
+          "Right?! I'm so glad we came.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You having a good time?",
+          false
+        ],
+        [
+          "B",
+          "This party is so much fun — best one I've been to in ages.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1115,
+    "text": "I haven't seen you in ages!",
+    "translation": "我好久没见到你了！",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Oh my gosh — I haven't seen you in ages!",
+          true
+        ],
+        [
+          "B",
+          "I know! It's been what, two years?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I haven't seen you in ages!",
+          true
+        ],
+        [
+          "B",
+          "Too long! How have you been?",
+          false
+        ],
+        [
+          "A",
+          "Honestly, really good. You look great!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1116,
+    "text": "You look amazing tonight.",
+    "translation": "你今晚看起来棒极了。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You look amazing tonight.",
+          true
+        ],
+        [
+          "B",
+          "Thank you! I just got this dress last week.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You look amazing tonight.",
+          true
+        ],
+        [
+          "B",
+          "Oh stop it! But thank you, seriously.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1117,
+    "text": "Should we do a toast?",
+    "translation": "我们要干杯吗？",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Everyone's here — should we do a toast?",
+          true
+        ],
+        [
+          "B",
+          "Yes! Who wants to go first?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Should we do a toast?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely. Grab a glass, everyone!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1118,
+    "text": "Here's to good friends and great memories.",
+    "translation": "为好朋友和美好回忆干杯。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Alright, I'll go — here's to good friends and great memories.",
+          true
+        ],
+        [
+          "B",
+          "Cheers!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What should we toast to?",
+          false
+        ],
+        [
+          "B",
+          "Here's to good friends and great memories.",
+          true
+        ],
+        [
+          "A",
+          "I'll drink to that!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1119,
+    "text": "I'm thinking about heading out soon.",
+    "translation": "我在想要不要快点离开了。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Hey, I'm thinking about heading out soon.",
+          true
+        ],
+        [
+          "B",
+          "Already? It's only midnight!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You tired?",
+          false
+        ],
+        [
+          "B",
+          "A little — I'm thinking about heading out soon.",
+          true
+        ],
+        [
+          "A",
+          "I'll walk out with you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1120,
+    "text": "This party went way later than I expected.",
+    "translation": "这个派对比我预期的结束得晚多了。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "This party went way later than I expected.",
+          true
+        ],
+        [
+          "B",
+          "Same! I thought we'd be out by midnight.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How are you feeling this morning?",
+          false
+        ],
+        [
+          "B",
+          "Exhausted. This party went way later than I expected.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1121,
+    "text": "Do you want to grab a bite after this?",
+    "translation": "这之后你想去吃点东西吗？",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you want to grab a bite after this?",
+          true
+        ],
+        [
+          "B",
+          "Yes, I'm starving — I barely ate anything here.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm getting hungry.",
+          false
+        ],
+        [
+          "B",
+          "Me too. Do you want to grab a bite after this?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1122,
+    "text": "I'm the designated driver tonight.",
+    "translation": "今晚我是代驾司机。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you drinking tonight?",
+          false
+        ],
+        [
+          "B",
+          "Nah, I'm the designated driver tonight.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm the designated driver tonight.",
+          true
+        ],
+        [
+          "B",
+          "Oh thank god. Can I get a ride home later?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1123,
+    "text": "Let's take a group photo!",
+    "translation": "我们来拍张合照吧！",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We're all finally together — let's take a group photo!",
+          true
+        ],
+        [
+          "B",
+          "Yes! Everyone squeeze in!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let's take a group photo!",
+          true
+        ],
+        [
+          "B",
+          "Good idea. Who has the longest arms for the selfie?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1124,
+    "text": "Can you send me those pictures later?",
+    "translation": "你之后能把那些照片发给我吗？",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you send me those pictures later?",
+          true
+        ],
+        [
+          "B",
+          "Of course! They came out really well.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I took so many photos tonight.",
+          false
+        ],
+        [
+          "B",
+          "Can you send me those pictures later?",
+          true
+        ],
+        [
+          "A",
+          "Yeah, I'll airdrop them to you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1125,
+    "text": "I didn't know you could dance like that!",
+    "translation": "我不知道你能跳得这么好！",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I didn't know you could dance like that!",
+          true
+        ],
+        [
+          "B",
+          "Ha! I took salsa classes for a while.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Where did you learn those moves?",
+          false
+        ],
+        [
+          "B",
+          "What do you mean?",
+          false
+        ],
+        [
+          "A",
+          "I didn't know you could dance like that!",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1126,
+    "text": "The food at this party is incredible.",
+    "translation": "这次派对的食物太棒了。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The food at this party is incredible.",
+          true
+        ],
+        [
+          "B",
+          "I know — I've gone back for seconds twice already.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Did you try the appetizers?",
+          false
+        ],
+        [
+          "B",
+          "Yes! The food at this party is incredible.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1127,
+    "text": "I'm not really a party person, but this is actually fun.",
+    "translation": "我不太喜欢派对，但这次真的很有趣。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Glad you came out tonight!",
+          false
+        ],
+        [
+          "B",
+          "Me too — I'm not really a party person, but this is actually fun.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm not really a party person, but this is actually fun.",
+          true
+        ],
+        [
+          "B",
+          "Right?! It's got a really good vibe.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1128,
+    "text": "Who's hosting the after-party?",
+    "translation": "谁在举办派对后的小聚？",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Who's hosting the after-party?",
+          true
+        ],
+        [
+          "B",
+          "I think Chris said we could all go to his place.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The night can't end yet!",
+          false
+        ],
+        [
+          "B",
+          "Totally. Who's hosting the after-party?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1129,
+    "text": "I'll catch up with you guys later.",
+    "translation": "我待会再和你们碰面。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We're heading to the rooftop — coming?",
+          false
+        ],
+        [
+          "B",
+          "I'll catch up with you guys later.",
+          true
+        ],
+        [
+          "A",
+          "We'll save you a spot!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll catch up with you guys later.",
+          true
+        ],
+        [
+          "B",
+          "Okay, text me when you're on your way.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1130,
+    "text": "Thanks for inviting me — this has been a blast.",
+    "translation": "谢谢你邀请我——这真的太开心了。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Thanks for inviting me — this has been a blast.",
+          true
+        ],
+        [
+          "B",
+          "I'm so glad you could make it!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Leaving so soon?",
+          false
+        ],
+        [
+          "B",
+          "Yeah, but — thanks for inviting me, this has been a blast.",
+          true
+        ],
+        [
+          "A",
+          "Anytime! Get home safe.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1131,
+    "text": "Let's play a drinking game.",
+    "translation": "我们来玩一个喝酒游戏吧。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Things are slowing down — let's play a drinking game.",
+          true
+        ],
+        [
+          "B",
+          "I'm in! What are we playing?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let's play a drinking game.",
+          true
+        ],
+        [
+          "B",
+          "Sure, but I'm terrible at beer pong just so you know.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1132,
+    "text": "I could use some fresh air.",
+    "translation": "我需要出去透透气。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You okay? You look a little pale.",
+          false
+        ],
+        [
+          "B",
+          "Yeah, I could use some fresh air.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "It is way too hot in here.",
+          false
+        ],
+        [
+          "B",
+          "I know — I could use some fresh air.",
+          true
+        ],
+        [
+          "A",
+          "There's a patio out back.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1133,
+    "text": "Do you know if there's a theme for this party?",
+    "translation": "你知道这次派对有主题吗？",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you know if there's a theme for this party?",
+          true
+        ],
+        [
+          "B",
+          "I think it's just casual — why, were you going to dress up?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you know if there's a theme for this party?",
+          true
+        ],
+        [
+          "B",
+          "Someone mentioned something about the 80s, but I'm not sure.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1134,
+    "text": "I wore the wrong outfit — nobody told me it was a costume party!",
+    "translation": "我穿错衣服了——没人告诉我这是化装派对！",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I wore the wrong outfit — nobody told me it was a costume party!",
+          true
+        ],
+        [
+          "B",
+          "Oh no! You can borrow something from me.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Why does everyone have a costume on?",
+          false
+        ],
+        [
+          "B",
+          "Right?! I wore the wrong outfit — nobody told me it was a costume party!",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1135,
+    "text": "Is there anywhere to sit around here?",
+    "translation": "这附近有地方可以坐吗？",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "My feet are killing me.",
+          false
+        ],
+        [
+          "B",
+          "Same. Is there anywhere to sit around here?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there anywhere to sit around here?",
+          true
+        ],
+        [
+          "B",
+          "I saw some chairs out on the back porch.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1136,
+    "text": "Can you turn the music up a little?",
+    "translation": "能把音乐调大一点吗？",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you turn the music up a little?",
+          true
+        ],
+        [
+          "B",
+          "Sure! This song deserves to be louder anyway.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can barely hear the music in here.",
+          false
+        ],
+        [
+          "B",
+          "Can you turn the music up a little?",
+          true
+        ],
+        [
+          "A",
+          "On it!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1137,
+    "text": "I'm so glad you could make it.",
+    "translation": "我很高兴你能来。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm so glad you could make it!",
+          true
+        ],
+        [
+          "B",
+          "Are you kidding? I wouldn't miss this for anything.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Hey! I'm so glad you could make it.",
+          true
+        ],
+        [
+          "B",
+          "Thanks for the invite — this place looks amazing.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1138,
+    "text": "You should come to my place next weekend.",
+    "translation": "你下周末应该来我家。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "This has been so fun.",
+          false
+        ],
+        [
+          "B",
+          "You should come to my place next weekend.",
+          true
+        ],
+        [
+          "A",
+          "I'm there — what's the occasion?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You should come to my place next weekend.",
+          true
+        ],
+        [
+          "B",
+          "I'd love to — are you having people over?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1139,
+    "text": "It was great catching up with everyone.",
+    "translation": "和大家叙旧真的太好了。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "It was great catching up with everyone.",
+          true
+        ],
+        [
+          "B",
+          "I know — we really need to do this more often.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How was the reunion?",
+          false
+        ],
+        [
+          "B",
+          "It was great catching up with everyone.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1140,
+    "text": "We need to do this more often.",
+    "translation": "我们需要更经常这么做。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Tonight was perfect.",
+          false
+        ],
+        [
+          "B",
+          "Seriously — we need to do this more often.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "We need to do this more often.",
+          true
+        ],
+        [
+          "B",
+          "Agreed. Same time next month?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1141,
+    "text": "Happy New Year! Wishing you all the best.",
+    "translation": "新年快乐！祝你一切顺心。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Happy New Year! Wishing you all the best.",
+          true
+        ],
+        [
+          "B",
+          "Same to you! Here's to an amazing year.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "It's midnight!",
+          false
+        ],
+        [
+          "B",
+          "Happy New Year! Wishing you all the best.",
+          true
+        ],
+        [
+          "A",
+          "Cheers! This year is going to be great.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1142,
+    "text": "The countdown was so much fun.",
+    "translation": "倒计时太有趣了。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The countdown was so much fun.",
+          true
+        ],
+        [
+          "B",
+          "I know — everyone going crazy at midnight was the best.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How was New Year's Eve?",
+          false
+        ],
+        [
+          "B",
+          "Amazing! The countdown was so much fun.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1143,
+    "text": "I'm throwing a housewarming party next month.",
+    "translation": "我下个月要举办乔迁派对。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm throwing a housewarming party next month — you have to come.",
+          true
+        ],
+        [
+          "B",
+          "Congrats on the new place! I'll be there.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Have you settled into the new apartment?",
+          false
+        ],
+        [
+          "B",
+          "Getting there! I'm throwing a housewarming party next month.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1144,
+    "text": "It's a potluck — everyone brings a dish.",
+    "translation": "这是百乐餐——每个人都带一道菜。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Should I bring anything?",
+          false
+        ],
+        [
+          "B",
+          "Yes, actually — it's a potluck. Everyone brings a dish.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "It's a potluck — everyone brings a dish.",
+          true
+        ],
+        [
+          "B",
+          "Okay, I'll make my famous pasta salad.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1145,
+    "text": "You're seriously the best host ever.",
+    "translation": "你真的是有史以来最棒的主人。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You're seriously the best host ever.",
+          true
+        ],
+        [
+          "B",
+          "Oh come on — I just wanted everyone to have a good time.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "This food, this music — everything!",
+          false
+        ],
+        [
+          "B",
+          "You're really okay with everything?",
+          false
+        ],
+        [
+          "A",
+          "More than okay — you're seriously the best host ever.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1146,
+    "text": "I didn't know so many people would show up.",
+    "translation": "我没想到会有这么多人来。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I didn't know so many people would show up.",
+          true
+        ],
+        [
+          "B",
+          "Word must have gotten around — this is huge!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The turnout is incredible.",
+          false
+        ],
+        [
+          "B",
+          "I know! I didn't know so many people would show up.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1147,
+    "text": "We ran out of ice — can someone make a run?",
+    "translation": "我们的冰用完了——有人能去买吗？",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We ran out of ice — can someone make a run?",
+          true
+        ],
+        [
+          "B",
+          "I'll go! There's a convenience store two blocks away.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My drink is warm.",
+          false
+        ],
+        [
+          "B",
+          "We ran out of ice — can someone make a run?",
+          true
+        ],
+        [
+          "A",
+          "I'll grab some — anybody need anything else?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1148,
+    "text": "This DJ is absolutely killing it.",
+    "translation": "这个DJ真的太厉害了。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "This DJ is absolutely killing it.",
+          true
+        ],
+        [
+          "B",
+          "Right?! Every song has been a banger.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Where'd they find this DJ?",
+          false
+        ],
+        [
+          "B",
+          "No idea, but this DJ is absolutely killing it.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1149,
+    "text": "I'm so glad the weather held up for the outdoor party.",
+    "translation": "我很高兴天气配合，户外派对顺利进行了。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm so glad the weather held up for the outdoor party.",
+          true
+        ],
+        [
+          "B",
+          "Me too — I was checking the forecast every hour yesterday.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What a perfect night.",
+          false
+        ],
+        [
+          "B",
+          "I'm so glad the weather held up for the outdoor party.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1150,
+    "text": "Tonight was one for the books.",
+    "translation": "今晚真是难忘的一夜。",
+    "category": "派对活动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Tonight was one for the books.",
+          true
+        ],
+        [
+          "B",
+          "Seriously — I'll be talking about this for years.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How do you even top a night like this?",
+          false
+        ],
+        [
+          "B",
+          "You don't. Tonight was one for the books.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1151,
+    "text": "I've been looking forward to this all week.",
+    "translation": "我整周都在期待这次约会。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I've been looking forward to this all week.",
+          true
+        ],
+        [
+          "B",
+          "Me too — I'm really glad we finally made it happen.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Sorry I'm a little early!",
+          false
+        ],
+        [
+          "B",
+          "Don't be — I've been looking forward to this all week.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1152,
+    "text": "You look absolutely beautiful tonight.",
+    "translation": "你今晚看起来真的太漂亮了。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You look absolutely beautiful tonight.",
+          true
+        ],
+        [
+          "B",
+          "Thank you — you clean up pretty well yourself!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You look absolutely beautiful tonight.",
+          true
+        ],
+        [
+          "B",
+          "That's so sweet, thank you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1153,
+    "text": "Is this your first time at this restaurant?",
+    "translation": "这是你第一次来这家餐厅吗？",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is this your first time at this restaurant?",
+          true
+        ],
+        [
+          "B",
+          "It is! How about you?",
+          false
+        ],
+        [
+          "A",
+          "I've been twice — the pasta is amazing.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is this your first time at this restaurant?",
+          true
+        ],
+        [
+          "B",
+          "Yeah, I've been wanting to try it for months.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1154,
+    "text": "I made reservations at that new Italian place.",
+    "translation": "我在那家新开的意大利餐厅订了位子。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I made reservations at that new Italian place.",
+          true
+        ],
+        [
+          "B",
+          "Oh, I've heard such great things about it!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Where are we going tonight?",
+          false
+        ],
+        [
+          "B",
+          "I made reservations at that new Italian place downtown.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1155,
+    "text": "I'm a little nervous, to be honest.",
+    "translation": "老实说，我有点紧张。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm a little nervous, to be honest.",
+          true
+        ],
+        [
+          "B",
+          "Don't be — I was nervous too, but you're so easy to talk to.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You seem a little quiet.",
+          false
+        ],
+        [
+          "B",
+          "Sorry — I'm a little nervous, to be honest.",
+          true
+        ],
+        [
+          "A",
+          "That's really sweet. Me too, actually.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1156,
+    "text": "I can't believe how easy you are to talk to.",
+    "translation": "我没想到和你聊天这么轻松。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I can't believe how easy you are to talk to.",
+          true
+        ],
+        [
+          "B",
+          "I feel the same way — time just flies.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Has the night felt awkward at all?",
+          false
+        ],
+        [
+          "B",
+          "Not even a little — I can't believe how easy you are to talk to.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1157,
+    "text": "What do you like to do for fun?",
+    "translation": "你喜欢做什么好玩的事情？",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "So, what do you like to do for fun?",
+          true
+        ],
+        [
+          "B",
+          "Mostly hiking and trying new restaurants. You?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What do you like to do for fun?",
+          true
+        ],
+        [
+          "B",
+          "I'm really into photography lately — and bouldering.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1158,
+    "text": "I love hiking — do you spend much time outdoors?",
+    "translation": "我喜欢徒步——你经常在户外活动吗？",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I love hiking — do you spend much time outdoors?",
+          true
+        ],
+        [
+          "B",
+          "As much as I can! I try to hit the trails on weekends.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What do you do on weekends?",
+          false
+        ],
+        [
+          "B",
+          "I love hiking — do you spend much time outdoors?",
+          true
+        ],
+        [
+          "A",
+          "I do! We should go sometime.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1159,
+    "text": "Tell me more about yourself.",
+    "translation": "多告诉我一些关于你自己的事情。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Tell me more about yourself.",
+          true
+        ],
+        [
+          "B",
+          "Well, I grew up in Seattle, studied architecture, moved here three years ago...",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I feel like I've been talking the whole time.",
+          false
+        ],
+        [
+          "B",
+          "No, I love it! But tell me more about yourself.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1160,
+    "text": "What's something you're really passionate about?",
+    "translation": "你有什么特别热爱的事情吗？",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's something you're really passionate about?",
+          true
+        ],
+        [
+          "B",
+          "Honestly? Sustainable architecture. I know that sounds nerdy.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What's something you're really passionate about?",
+          true
+        ],
+        [
+          "B",
+          "Music. I play guitar in a band on weekends.",
+          false
+        ],
+        [
+          "A",
+          "No way — that's so cool!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1161,
+    "text": "You have a really great sense of humor.",
+    "translation": "你真的很有幽默感。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You have a really great sense of humor.",
+          true
+        ],
+        [
+          "B",
+          "Thank you! I try. You're pretty funny yourself.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You have a really great sense of humor.",
+          true
+        ],
+        [
+          "B",
+          "Ha, my friends would probably agree with you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1162,
+    "text": "I've been single for about a year now.",
+    "translation": "我单身大约一年了。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Have you been dating much lately?",
+          false
+        ],
+        [
+          "B",
+          "Not really. I've been single for about a year now.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I've been single for about a year now.",
+          true
+        ],
+        [
+          "B",
+          "Same, actually. It's been a good reset.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1163,
+    "text": "What are you looking for in a relationship?",
+    "translation": "你在感情中寻找什么？",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I ask — what are you looking for in a relationship?",
+          true
+        ],
+        [
+          "B",
+          "Someone who's kind, funny, and up for adventure.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What are you looking for in a relationship?",
+          true
+        ],
+        [
+          "B",
+          "Honestly, just someone I genuinely like spending time with.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1164,
+    "text": "I'm looking for something serious.",
+    "translation": "我在寻找认真的感情。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you just dating casually or...?",
+          false
+        ],
+        [
+          "B",
+          "No, I'm looking for something serious.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm looking for something serious.",
+          true
+        ],
+        [
+          "B",
+          "Good — me too. I'm glad we're on the same page.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1165,
+    "text": "I really enjoy spending time with you.",
+    "translation": "我真的很享受和你在一起的时光。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I really enjoy spending time with you.",
+          true
+        ],
+        [
+          "B",
+          "Likewise — I always look forward to seeing you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Tonight was really nice.",
+          false
+        ],
+        [
+          "B",
+          "It was. I really enjoy spending time with you.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1166,
+    "text": "Can I walk you home?",
+    "translation": "我可以送你回家吗？",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I walk you home?",
+          true
+        ],
+        [
+          "B",
+          "I'd like that, yeah.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I only live a few blocks away.",
+          false
+        ],
+        [
+          "B",
+          "Can I walk you home?",
+          true
+        ],
+        [
+          "A",
+          "Sure — the night air sounds nice.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1167,
+    "text": "I'd love to do this again sometime.",
+    "translation": "我很想找个时候再来一次。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd love to do this again sometime.",
+          true
+        ],
+        [
+          "B",
+          "Same — I had a really great time tonight.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Well, this is my stop.",
+          false
+        ],
+        [
+          "B",
+          "Already? I'd love to do this again sometime.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1168,
+    "text": "Are you free next weekend?",
+    "translation": "你下周末有空吗？",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you free next weekend?",
+          true
+        ],
+        [
+          "B",
+          "I think so — what did you have in mind?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I know a great rooftop spot.",
+          false
+        ],
+        [
+          "B",
+          "Oh yeah? Are you free next weekend?",
+          true
+        ],
+        [
+          "A",
+          "I can make myself free!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1169,
+    "text": "This was one of the best dates I've been on.",
+    "translation": "这是我经历过的最好的约会之一。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "This was one of the best dates I've been on.",
+          true
+        ],
+        [
+          "B",
+          "That means a lot — I had an amazing time too.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How do you feel about tonight?",
+          false
+        ],
+        [
+          "B",
+          "Honestly? This was one of the best dates I've been on.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1170,
+    "text": "Can I get your number?",
+    "translation": "我能要你的电话号码吗？",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get your number?",
+          true
+        ],
+        [
+          "B",
+          "Of course — hand me your phone.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd really like to see you again.",
+          false
+        ],
+        [
+          "B",
+          "Me too. Can I get your number?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1171,
+    "text": "I'll text you when I get home.",
+    "translation": "我到家会给你发短信。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Text me so I know you got home safe.",
+          false
+        ],
+        [
+          "B",
+          "I'll text you when I get home.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll text you when I get home.",
+          true
+        ],
+        [
+          "B",
+          "Please do — I want to know you made it okay.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1172,
+    "text": "I had such a great time tonight.",
+    "translation": "今晚我玩得真的很开心。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I had such a great time tonight.",
+          true
+        ],
+        [
+          "B",
+          "Me too — we'll have to do it again soon.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I had such a great time tonight.",
+          true
+        ],
+        [
+          "B",
+          "Same! You're really fun to be around.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1173,
+    "text": "You're even funnier in person than over text.",
+    "translation": "你本人比发短信更有趣。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You're even funnier in person than over text.",
+          true
+        ],
+        [
+          "B",
+          "Oh good — I always worry that doesn't translate.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I had no idea what to expect.",
+          false
+        ],
+        [
+          "B",
+          "And?",
+          false
+        ],
+        [
+          "A",
+          "You're even funnier in person than over text.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1174,
+    "text": "I matched with someone really interesting on the app.",
+    "translation": "我在应用上配对到了一个真的很有趣的人。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Any luck with the dating apps lately?",
+          false
+        ],
+        [
+          "B",
+          "Actually — I matched with someone really interesting on the app.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I matched with someone really interesting on the app.",
+          true
+        ],
+        [
+          "B",
+          "Ooh! Tell me everything.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1175,
+    "text": "I'm a little old-fashioned — I prefer to meet people organically.",
+    "translation": "我有点传统——我更喜欢自然地认识人。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you on any dating apps?",
+          false
+        ],
+        [
+          "B",
+          "Not really — I'm a little old-fashioned, I prefer to meet people organically.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm a little old-fashioned — I prefer to meet people organically.",
+          true
+        ],
+        [
+          "B",
+          "That's actually really refreshing to hear.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1176,
+    "text": "Should we split the bill or would you like me to cover it?",
+    "translation": "我们要AA制还是你想让我来付？",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Should we split the bill or would you like me to cover it?",
+          true
+        ],
+        [
+          "B",
+          "Let's split it — I insist.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The check is here.",
+          false
+        ],
+        [
+          "B",
+          "Should we split the bill or would you like me to cover it?",
+          true
+        ],
+        [
+          "A",
+          "I've got it this time.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1177,
+    "text": "No, please — let me get this one.",
+    "translation": "不用了——这次让我来付。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'll grab the check.",
+          false
+        ],
+        [
+          "B",
+          "No, please — let me get this one.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "No, please — let me get this one.",
+          true
+        ],
+        [
+          "B",
+          "Are you sure? You got dinner last time.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1178,
+    "text": "I'm a little picky about who I go on dates with.",
+    "translation": "我对约会对象比较挑剔。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you date a lot?",
+          false
+        ],
+        [
+          "B",
+          "Not really — I'm a little picky about who I go on dates with.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm a little picky about who I go on dates with.",
+          true
+        ],
+        [
+          "B",
+          "I can respect that. Quality over quantity.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1179,
+    "text": "You're not at all what I expected — in a good way.",
+    "translation": "你和我预想的完全不同——是好的那种。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You're not at all what I expected — in a good way.",
+          true
+        ],
+        [
+          "B",
+          "I'll take that as a compliment!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What were you expecting?",
+          false
+        ],
+        [
+          "B",
+          "I don't know, but you're not at all what I expected — in a good way.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1180,
+    "text": "I think we really clicked.",
+    "translation": "我觉得我们真的很合拍。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I think we really clicked.",
+          true
+        ],
+        [
+          "B",
+          "Totally — conversation just flowed so naturally.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How'd the date go?",
+          false
+        ],
+        [
+          "B",
+          "Really well — I think we really clicked.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1181,
+    "text": "Do you want to check out that rooftop bar I mentioned?",
+    "translation": "你想去我提到的那家屋顶酒吧吗？",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you want to check out that rooftop bar I mentioned?",
+          true
+        ],
+        [
+          "B",
+          "Yes! I've been curious about that place.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "It's still early — what do you want to do?",
+          false
+        ],
+        [
+          "B",
+          "Do you want to check out that rooftop bar I mentioned?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1182,
+    "text": "I'm really glad we decided to meet up.",
+    "translation": "我真的很高兴我们决定见面了。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm really glad we decided to meet up.",
+          true
+        ],
+        [
+          "B",
+          "Same — this is way better than texting back and forth.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I almost canceled, to be honest.",
+          false
+        ],
+        [
+          "B",
+          "Really? I'm really glad we decided to meet up.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1183,
+    "text": "Long distance is really tough.",
+    "translation": "异地恋真的很艰难。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "He lives in Chicago though...",
+          false
+        ],
+        [
+          "B",
+          "Yeah, long distance is really tough.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Long distance is really tough.",
+          true
+        ],
+        [
+          "B",
+          "It is, but some people make it work.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1184,
+    "text": "I've been burned before, so I take things slowly.",
+    "translation": "我以前受过伤，所以我喜欢慢慢来。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I've been burned before, so I take things slowly.",
+          true
+        ],
+        [
+          "B",
+          "That makes complete sense — no rush at all.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Why are you so guarded?",
+          false
+        ],
+        [
+          "B",
+          "I guess I've been burned before, so I take things slowly.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1185,
+    "text": "I want to be upfront with you about something.",
+    "translation": "我想坦诚地跟你说一件事。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I want to be upfront with you about something.",
+          true
+        ],
+        [
+          "B",
+          "Of course — what's on your mind?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is everything okay?",
+          false
+        ],
+        [
+          "B",
+          "Yeah, I just — I want to be upfront with you about something.",
+          true
+        ],
+        [
+          "A",
+          "Go ahead, I'm listening.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1186,
+    "text": "What does your ideal weekend look like?",
+    "translation": "你理想的周末是什么样的？",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What does your ideal weekend look like?",
+          true
+        ],
+        [
+          "B",
+          "Sleeping in, a long hike, good food, and no plans by evening.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What does your ideal weekend look like?",
+          true
+        ],
+        [
+          "B",
+          "Honestly? Something low-key with people I like.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1187,
+    "text": "I love that we have so much in common.",
+    "translation": "我喜欢我们有这么多共同点。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I love that we have so much in common.",
+          true
+        ],
+        [
+          "B",
+          "I know — it feels almost too good to be true.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We like the same music, same movies...",
+          false
+        ],
+        [
+          "B",
+          "I love that we have so much in common.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1188,
+    "text": "You have the most infectious laugh.",
+    "translation": "你的笑声最有感染力了。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You have the most infectious laugh.",
+          true
+        ],
+        [
+          "B",
+          "Oh gosh, people always say that — I get it from my mom.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You have the most infectious laugh.",
+          true
+        ],
+        [
+          "B",
+          "Thank you! You're the one who keeps making me laugh.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1189,
+    "text": "I've been talking about you to my friends.",
+    "translation": "我一直和我的朋友们提到你。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I've been talking about you to my friends.",
+          true
+        ],
+        [
+          "B",
+          "Really? Good things, I hope!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Your friends keep looking over here.",
+          false
+        ],
+        [
+          "B",
+          "Ha, sorry — I've been talking about you to my friends.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1190,
+    "text": "I think I really like you.",
+    "translation": "我觉得我真的很喜欢你。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I think I really like you.",
+          true
+        ],
+        [
+          "B",
+          "I really like you too.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I tell you something?",
+          false
+        ],
+        [
+          "B",
+          "Yeah?",
+          false
+        ],
+        [
+          "A",
+          "I think I really like you.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1191,
+    "text": "I'm not ready to define things just yet.",
+    "translation": "我还没准备好给关系下定义。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "So what are we?",
+          false
+        ],
+        [
+          "B",
+          "Honestly, I'm not ready to define things just yet.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm not ready to define things just yet.",
+          true
+        ],
+        [
+          "B",
+          "That's okay — I'm happy just seeing how it goes.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1192,
+    "text": "Let's just see where things go.",
+    "translation": "我们就随缘看看吧。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you see this going anywhere serious?",
+          false
+        ],
+        [
+          "B",
+          "Let's just see where things go.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let's just see where things go.",
+          true
+        ],
+        [
+          "B",
+          "I'm good with that — no pressure.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1193,
+    "text": "I'd love for you to meet my friends.",
+    "translation": "我很想让你认识我的朋友们。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd love for you to meet my friends.",
+          true
+        ],
+        [
+          "B",
+          "I'd really like that.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd love for you to meet my friends.",
+          true
+        ],
+        [
+          "B",
+          "Are you sure? That feels like a big step.",
+          false
+        ],
+        [
+          "A",
+          "In a good way.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1194,
+    "text": "I'm pretty selective about who I introduce to my family.",
+    "translation": "我对介绍给家人的人非常挑剔。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Have you told your parents about me?",
+          false
+        ],
+        [
+          "B",
+          "Not yet — I'm pretty selective about who I introduce to my family.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm pretty selective about who I introduce to my family.",
+          true
+        ],
+        [
+          "B",
+          "I totally get that — families can be a lot.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1195,
+    "text": "Would you want to be exclusive?",
+    "translation": "你想只交往彼此吗？",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Would you want to be exclusive?",
+          true
+        ],
+        [
+          "B",
+          "Yes — I've only been seeing you anyway.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I really enjoy what we have.",
+          false
+        ],
+        [
+          "B",
+          "Same. Would you want to be exclusive?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1196,
+    "text": "I think we should talk about where this is going.",
+    "translation": "我觉得我们应该谈谈这段关系的走向。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I think we should talk about where this is going.",
+          true
+        ],
+        [
+          "B",
+          "I've been thinking the same thing.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Hey, can I bring something up?",
+          false
+        ],
+        [
+          "B",
+          "Sure.",
+          false
+        ],
+        [
+          "A",
+          "I think we should talk about where this is going.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1197,
+    "text": "I feel really comfortable around you.",
+    "translation": "在你身边我感觉很自在。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I feel really comfortable around you.",
+          true
+        ],
+        [
+          "B",
+          "That's the nicest thing you could say.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You seem very at ease tonight.",
+          false
+        ],
+        [
+          "B",
+          "I do — I feel really comfortable around you.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1198,
+    "text": "I haven't felt this way in a long time.",
+    "translation": "我很久没有这种感觉了。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I haven't felt this way in a long time.",
+          true
+        ],
+        [
+          "B",
+          "Me either. I think that says something.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you happy?",
+          false
+        ],
+        [
+          "B",
+          "Yeah — I haven't felt this way in a long time.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1199,
+    "text": "I'm so happy we found each other.",
+    "translation": "我很高兴我们找到了彼此。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm so happy we found each other.",
+          true
+        ],
+        [
+          "B",
+          "Me too. The timing just feels right.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm so happy we found each other.",
+          true
+        ],
+        [
+          "B",
+          "Same. I can't imagine not knowing you now.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1200,
+    "text": "Being with you just feels right.",
+    "translation": "和你在一起感觉就是对的。",
+    "category": "约会社交",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Being with you just feels right.",
+          true
+        ],
+        [
+          "B",
+          "I feel exactly the same way.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How would you describe us?",
+          false
+        ],
+        [
+          "B",
+          "I don't know — being with you just feels right.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1201,
+    "text": "Hi, I don't think we've met. I'm Alex.",
+    "translation": "你好，我觉得我们还没见过。我叫亚历克斯。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Hi, I don't think we've met. I'm Alex.",
+          true
+        ],
+        [
+          "B",
+          "Hey Alex, I'm Jordan! Nice to meet you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Hi, I don't think we've met. I'm Alex.",
+          true
+        ],
+        [
+          "B",
+          "Oh right — you're Sarah's friend! I'm Mike.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1202,
+    "text": "How long have you lived in the city?",
+    "translation": "你在这座城市住多久了？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How long have you lived in the city?",
+          true
+        ],
+        [
+          "B",
+          "About three years now. You?",
+          false
+        ],
+        [
+          "A",
+          "Just moved here last fall.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you a local or did you move here?",
+          false
+        ],
+        [
+          "B",
+          "I moved here — how long have you lived in the city?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1203,
+    "text": "I just moved here from Portland.",
+    "translation": "我刚从波特兰搬来这里。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Where are you from originally?",
+          false
+        ],
+        [
+          "B",
+          "I just moved here from Portland.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I just moved here from Portland.",
+          true
+        ],
+        [
+          "B",
+          "Oh cool! What brought you here?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1204,
+    "text": "Are you from around here originally?",
+    "translation": "你是本地人吗？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you from around here originally?",
+          true
+        ],
+        [
+          "B",
+          "Born and raised! What about you?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you from around here originally?",
+          true
+        ],
+        [
+          "B",
+          "No, I moved here a few years ago from the South.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1205,
+    "text": "What do you do for work?",
+    "translation": "你是做什么工作的？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What do you do for work?",
+          true
+        ],
+        [
+          "B",
+          "I'm a nurse. It keeps me busy!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What do you do for work?",
+          true
+        ],
+        [
+          "B",
+          "I'm in marketing — pretty boring, honestly. You?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1206,
+    "text": "I'm a software engineer at a startup.",
+    "translation": "我在一家初创公司当软件工程师。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "So what do you do?",
+          false
+        ],
+        [
+          "B",
+          "I'm a software engineer at a startup.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm a software engineer at a startup.",
+          true
+        ],
+        [
+          "B",
+          "That sounds intense — do you enjoy it?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1207,
+    "text": "That's really cool — what kind of projects do you work on?",
+    "translation": "那真的很酷——你做什么类型的项目？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I design apps for nonprofits.",
+          false
+        ],
+        [
+          "B",
+          "That's really cool — what kind of projects do you work on?",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm a documentary filmmaker.",
+          false
+        ],
+        [
+          "B",
+          "That's really cool — what kind of projects do you work on?",
+          true
+        ],
+        [
+          "A",
+          "Mostly environmental stuff right now.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1208,
+    "text": "We should grab coffee sometime.",
+    "translation": "我们找个时候一起喝咖啡吧。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We should grab coffee sometime.",
+          true
+        ],
+        [
+          "B",
+          "I'd love that — I'm free most mornings.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "It was so great talking to you!",
+          false
+        ],
+        [
+          "B",
+          "Same! We should grab coffee sometime.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1209,
+    "text": "Do you play any sports?",
+    "translation": "你打什么运动吗？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you play any sports?",
+          true
+        ],
+        [
+          "B",
+          "I play pickup basketball on Saturdays. You?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you play any sports?",
+          true
+        ],
+        [
+          "B",
+          "I used to play tennis a lot — not so much lately though.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1210,
+    "text": "I'm in a recreational soccer league.",
+    "translation": "我参加了一个娱乐性足球联赛。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you play any sports?",
+          false
+        ],
+        [
+          "B",
+          "Yeah! I'm in a recreational soccer league.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm in a recreational soccer league.",
+          true
+        ],
+        [
+          "B",
+          "No way — I used to play! What position?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1211,
+    "text": "We should hang out more — you're really fun to be around.",
+    "translation": "我们应该多聚聚——和你在一起真的很开心。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We should hang out more — you're really fun to be around.",
+          true
+        ],
+        [
+          "B",
+          "Same to you! I always have a great time with you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Tonight was so much fun.",
+          false
+        ],
+        [
+          "B",
+          "We should hang out more — you're really fun to be around.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1212,
+    "text": "I'm trying to expand my social circle.",
+    "translation": "我正在努力扩大我的社交圈。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Why did you join this meetup group?",
+          false
+        ],
+        [
+          "B",
+          "Honestly, I'm trying to expand my social circle.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm trying to expand my social circle.",
+          true
+        ],
+        [
+          "B",
+          "That's smart — how's it going so far?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1213,
+    "text": "Making friends as an adult is harder than I expected.",
+    "translation": "成年后交朋友比我预期的要难。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Making friends as an adult is harder than I expected.",
+          true
+        ],
+        [
+          "B",
+          "Oh my god, completely. Nobody tells you that.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I just don't have that many close friends here.",
+          false
+        ],
+        [
+          "B",
+          "I get it — making friends as an adult is harder than I expected.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1214,
+    "text": "We have so much in common!",
+    "translation": "我们有这么多共同点！",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Wait, you're also obsessed with The Office?",
+          false
+        ],
+        [
+          "B",
+          "We have so much in common!",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "We have so much in common!",
+          true
+        ],
+        [
+          "B",
+          "I know! Same taste in music, same hobbies...",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1215,
+    "text": "You should join us next time we go out.",
+    "translation": "下次我们出去你应该一起来。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You should join us next time we go out.",
+          true
+        ],
+        [
+          "B",
+          "I'd love that — just let me know!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "A few of us are doing trivia night next week.",
+          false
+        ],
+        [
+          "B",
+          "Sounds fun!",
+          false
+        ],
+        [
+          "A",
+          "You should join us next time we go out.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1216,
+    "text": "I feel like we've known each other forever.",
+    "translation": "我感觉我们好像认识很久了。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I feel like we've known each other forever.",
+          true
+        ],
+        [
+          "B",
+          "Right? And we just met two hours ago.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I feel like we've known each other forever.",
+          true
+        ],
+        [
+          "B",
+          "Some friendships are just like that.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1217,
+    "text": "Can I add you on Instagram?",
+    "translation": "我可以在Instagram上加你吗？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I add you on Instagram?",
+          true
+        ],
+        [
+          "B",
+          "Yeah! My handle is @dani.does.things.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I add you on Instagram?",
+          true
+        ],
+        [
+          "B",
+          "Please do — I'll follow you back.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1218,
+    "text": "Let me give you my number.",
+    "translation": "我把我的号码给你。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We should stay in touch.",
+          false
+        ],
+        [
+          "B",
+          "Definitely — let me give you my number.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let me give you my number.",
+          true
+        ],
+        [
+          "B",
+          "Great — I'll text you so you have mine too.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1219,
+    "text": "Are you into hiking at all?",
+    "translation": "你喜欢徒步旅行吗？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you into hiking at all?",
+          true
+        ],
+        [
+          "B",
+          "Love it — I try to go every weekend.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you into hiking at all?",
+          true
+        ],
+        [
+          "B",
+          "A little! I'm not super experienced but I'd be up for it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1220,
+    "text": "There's a great trail I've been wanting to try.",
+    "translation": "有一条我一直想去走的好步道。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "There's a great trail I've been wanting to try.",
+          true
+        ],
+        [
+          "B",
+          "Oh yeah? Where is it?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Want to go hiking this weekend?",
+          false
+        ],
+        [
+          "B",
+          "Sure! There's a great trail I've been wanting to try.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1221,
+    "text": "Do you read much?",
+    "translation": "你经常读书吗？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you read much?",
+          true
+        ],
+        [
+          "B",
+          "Constantly — I go through like two books a month.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you read much?",
+          true
+        ],
+        [
+          "B",
+          "I try to, but I get distracted easily. You?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1222,
+    "text": "I just started a book club.",
+    "translation": "我刚开始了一个读书俱乐部。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I just started a book club.",
+          true
+        ],
+        [
+          "B",
+          "That's so fun! What are you reading first?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you read much?",
+          false
+        ],
+        [
+          "B",
+          "Yeah! Actually I just started a book club.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1223,
+    "text": "Want to check out that new brewery this weekend?",
+    "translation": "这周末想去看看那家新开的啤酒厂吗？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Want to check out that new brewery this weekend?",
+          true
+        ],
+        [
+          "B",
+          "I've been wanting to go — yes!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any plans this weekend?",
+          false
+        ],
+        [
+          "B",
+          "Not yet — want to check out that new brewery this weekend?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1224,
+    "text": "My friend group does a game night every month.",
+    "translation": "我的朋友圈每个月都会举办游戏之夜。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "My friend group does a game night every month.",
+          true
+        ],
+        [
+          "B",
+          "That sounds so fun! What do you play?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How do you stay close with your friends?",
+          false
+        ],
+        [
+          "B",
+          "My friend group does a game night every month.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1225,
+    "text": "You should totally come next time.",
+    "translation": "你下次一定要来。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Game nights sound amazing.",
+          false
+        ],
+        [
+          "B",
+          "You should totally come next time.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "You should totally come next time.",
+          true
+        ],
+        [
+          "B",
+          "I'd love that — just send me the details!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1226,
+    "text": "I appreciate how genuine you are.",
+    "translation": "我很欣赏你的真诚。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I appreciate how genuine you are.",
+          true
+        ],
+        [
+          "B",
+          "That's really kind of you to say.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You're always straight with me.",
+          false
+        ],
+        [
+          "B",
+          "I try to be.",
+          false
+        ],
+        [
+          "A",
+          "I appreciate how genuine you are.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1227,
+    "text": "It's really refreshing to meet someone so easy to talk to.",
+    "translation": "认识一个这么好聊的人真的很清新。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "It's really refreshing to meet someone so easy to talk to.",
+          true
+        ],
+        [
+          "B",
+          "Same! I feel like I could talk to you for hours.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You're so easy to be around.",
+          false
+        ],
+        [
+          "B",
+          "You too — it's really refreshing to meet someone so easy to talk to.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1228,
+    "text": "I'm pretty introverted, but you bring out my social side.",
+    "translation": "我很内向，但你激发出了我的社交一面。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You seem really comfortable here.",
+          false
+        ],
+        [
+          "B",
+          "Honestly, I'm pretty introverted, but you bring out my social side.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm pretty introverted, but you bring out my social side.",
+          true
+        ],
+        [
+          "B",
+          "That's the best compliment — thank you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1229,
+    "text": "Do you have any pets?",
+    "translation": "你有宠物吗？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have any pets?",
+          true
+        ],
+        [
+          "B",
+          "Yes! I have two cats and they run the apartment.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you have any pets?",
+          true
+        ],
+        [
+          "B",
+          "No, but I really want a dog eventually.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1230,
+    "text": "I have a golden retriever named Biscuit.",
+    "translation": "我有一只名叫饼干的金毛寻回犬。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have any pets?",
+          false
+        ],
+        [
+          "B",
+          "I have a golden retriever named Biscuit.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have a golden retriever named Biscuit.",
+          true
+        ],
+        [
+          "B",
+          "That is the most perfect name ever.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1231,
+    "text": "What kind of music are you into?",
+    "translation": "你喜欢什么类型的音乐？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What kind of music are you into?",
+          true
+        ],
+        [
+          "B",
+          "Mostly indie and jazz. You?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What kind of music are you into?",
+          true
+        ],
+        [
+          "B",
+          "Everything honestly — it depends on my mood.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1232,
+    "text": "I'm really into indie folk lately.",
+    "translation": "我最近很喜欢独立民谣。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What are you listening to these days?",
+          false
+        ],
+        [
+          "B",
+          "I'm really into indie folk lately.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm really into indie folk lately.",
+          true
+        ],
+        [
+          "B",
+          "Oh nice — any artists you'd recommend?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1233,
+    "text": "We should go to a concert together sometime.",
+    "translation": "我们找个时候一起去听演唱会吧。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We should go to a concert together sometime.",
+          true
+        ],
+        [
+          "B",
+          "Yes! I love live music.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Phoebe Bridgers is touring this fall.",
+          false
+        ],
+        [
+          "B",
+          "We should go to a concert together sometime!",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1234,
+    "text": "Do you prefer bars or house gatherings?",
+    "translation": "你更喜欢去酒吧还是家庭聚会？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you prefer bars or house gatherings?",
+          true
+        ],
+        [
+          "B",
+          "House gatherings for sure — way more personal.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you prefer bars or house gatherings?",
+          true
+        ],
+        [
+          "B",
+          "Depends on my mood, honestly.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1235,
+    "text": "I'm more of a small-group kind of person.",
+    "translation": "我更是一个喜欢小团体的人。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Big parties stress me out a little.",
+          false
+        ],
+        [
+          "B",
+          "Me too — I'm more of a small-group kind of person.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm more of a small-group kind of person.",
+          true
+        ],
+        [
+          "B",
+          "Same. Those are always the best conversations anyway.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1236,
+    "text": "What's your favorite thing about living here?",
+    "translation": "你最喜欢住在这里的什么？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's your favorite thing about living here?",
+          true
+        ],
+        [
+          "B",
+          "Honestly, the food scene. It's incredible.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What's your favorite thing about living here?",
+          true
+        ],
+        [
+          "B",
+          "The access to the outdoors — I can be hiking in 20 minutes.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1237,
+    "text": "You remind me so much of my college roommate.",
+    "translation": "你让我非常想起我大学时的室友。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You remind me so much of my college roommate.",
+          true
+        ],
+        [
+          "B",
+          "I'll take that as a good thing!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You remind me so much of my college roommate.",
+          true
+        ],
+        [
+          "B",
+          "Oh yeah? Are you still close?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1238,
+    "text": "Good friends are hard to find.",
+    "translation": "好朋友很难找。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I feel really lucky to have the people in my life.",
+          false
+        ],
+        [
+          "B",
+          "Same — good friends are hard to find.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Good friends are hard to find.",
+          true
+        ],
+        [
+          "B",
+          "That's so true. Treasure the ones you have.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1239,
+    "text": "I'm really glad we met.",
+    "translation": "我真的很高兴我们认识了。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm really glad we met.",
+          true
+        ],
+        [
+          "B",
+          "Me too! Tonight has been so fun.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You've made this city feel a lot less lonely.",
+          false
+        ],
+        [
+          "B",
+          "Aw — I'm really glad we met.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1240,
+    "text": "I can tell you're a really good person.",
+    "translation": "我能感觉到你是一个很好的人。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I can tell you're a really good person.",
+          true
+        ],
+        [
+          "B",
+          "That's such a nice thing to say.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The way you talked about helping your neighbor — I can tell you're a really good person.",
+          true
+        ],
+        [
+          "B",
+          "I try to be.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1241,
+    "text": "Do you have siblings?",
+    "translation": "你有兄弟姐妹吗？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have siblings?",
+          true
+        ],
+        [
+          "B",
+          "Yeah, an older sister and a younger brother.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you have siblings?",
+          true
+        ],
+        [
+          "B",
+          "No, I'm an only child. It has its perks!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1242,
+    "text": "I'm the youngest of three.",
+    "translation": "我是三个孩子中最小的。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have any siblings?",
+          false
+        ],
+        [
+          "B",
+          "Yeah — I'm the youngest of three.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm the youngest of three.",
+          true
+        ],
+        [
+          "B",
+          "Oh, so you're the baby of the family!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1243,
+    "text": "Where did you grow up?",
+    "translation": "你在哪里长大？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Where did you grow up?",
+          true
+        ],
+        [
+          "B",
+          "Small town in Vermont — very different from here.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Where did you grow up?",
+          true
+        ],
+        [
+          "B",
+          "Chicago! Born and bred.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1244,
+    "text": "I grew up in a small town in Ohio.",
+    "translation": "我在俄亥俄州的一个小镇长大。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Where are you from originally?",
+          false
+        ],
+        [
+          "B",
+          "I grew up in a small town in Ohio.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I grew up in a small town in Ohio.",
+          true
+        ],
+        [
+          "B",
+          "What was that like? Quiet?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1245,
+    "text": "Have you traveled much?",
+    "translation": "你旅行了很多地方吗？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Have you traveled much?",
+          true
+        ],
+        [
+          "B",
+          "Quite a bit! I've been to about 15 countries.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Have you traveled much?",
+          true
+        ],
+        [
+          "B",
+          "Not as much as I'd like — mostly just within the US.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1246,
+    "text": "I try to visit somewhere new every year.",
+    "translation": "我每年都努力去一个新地方。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you travel a lot?",
+          false
+        ],
+        [
+          "B",
+          "I try to visit somewhere new every year.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I try to visit somewhere new every year.",
+          true
+        ],
+        [
+          "B",
+          "That's such a great goal. Where was last year?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1247,
+    "text": "Let's plan a trip together someday.",
+    "translation": "我们有朝一日一起计划一次旅行吧。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd love to go to Japan.",
+          false
+        ],
+        [
+          "B",
+          "Me too! Let's plan a trip together someday.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let's plan a trip together someday.",
+          true
+        ],
+        [
+          "B",
+          "I'm serious — let's actually do it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1248,
+    "text": "I feel like we could be really good friends.",
+    "translation": "我觉得我们可以成为真正的好朋友。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I feel like we could be really good friends.",
+          true
+        ],
+        [
+          "B",
+          "I was just thinking the same thing!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Tonight has been so fun.",
+          false
+        ],
+        [
+          "B",
+          "I feel like we could be really good friends.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1249,
+    "text": "It's been so great getting to know you.",
+    "translation": "认识你真的太棒了。",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "It's been so great getting to know you.",
+          true
+        ],
+        [
+          "B",
+          "Likewise! I hope we cross paths again soon.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I should head out, but — it's been so great getting to know you.",
+          true
+        ],
+        [
+          "B",
+          "Same! Let's hang out again soon.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1250,
+    "text": "Let's not be strangers, okay?",
+    "translation": "我们不要成为陌生人，好吗？",
+    "category": "交友互动",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Let's not be strangers, okay?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely — I'll text you this week.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "It was so nice meeting you.",
+          false
+        ],
+        [
+          "B",
+          "You too! Let's not be strangers, okay?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1251,
+    "text": "Crazy weather we've been having, right?",
+    "translation": "最近天气真是太奇怪了，对吧？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Crazy weather we've been having, right?",
+          true
+        ],
+        [
+          "B",
+          "Tell me about it — snow in April?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Crazy weather we've been having, right?",
+          true
+        ],
+        [
+          "B",
+          "Seriously — I don't know what to wear anymore.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1252,
+    "text": "Can you believe how hot it's been?",
+    "translation": "你能相信最近这么热吗？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you believe how hot it's been?",
+          true
+        ],
+        [
+          "B",
+          "It's brutal — I've barely left my apartment.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you believe how hot it's been?",
+          true
+        ],
+        [
+          "B",
+          "I know! My car thermometer said 104 yesterday.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1253,
+    "text": "I hear the weekend is supposed to be beautiful.",
+    "translation": "我听说周末天气应该会很好。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The weather has been so gloomy.",
+          false
+        ],
+        [
+          "B",
+          "I hear the weekend is supposed to be beautiful though.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I hear the weekend is supposed to be beautiful.",
+          true
+        ],
+        [
+          "B",
+          "Finally! I've been wanting to go to the park.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1254,
+    "text": "How was your weekend?",
+    "translation": "你周末过得怎么样？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How was your weekend?",
+          true
+        ],
+        [
+          "B",
+          "Really good — went to a farmers market and saw some friends.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How was your weekend?",
+          true
+        ],
+        [
+          "B",
+          "Honestly, pretty low-key. Needed the rest.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1255,
+    "text": "Pretty quiet — I mostly just stayed home.",
+    "translation": "挺安静的——我大多数时候就待在家里。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How was your weekend?",
+          false
+        ],
+        [
+          "B",
+          "Pretty quiet — I mostly just stayed home.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Did you do anything fun?",
+          false
+        ],
+        [
+          "B",
+          "Not really — pretty quiet. I mostly just stayed home.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1256,
+    "text": "Did you catch the game last night?",
+    "translation": "你昨晚看比赛了吗？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you catch the game last night?",
+          true
+        ],
+        [
+          "B",
+          "I did! What a finish — I couldn't sleep after.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Did you catch the game last night?",
+          true
+        ],
+        [
+          "B",
+          "No, I missed it — what happened?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1257,
+    "text": "I can't believe they lost in overtime.",
+    "translation": "我不敢相信他们在加时赛输了。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you see the game?",
+          false
+        ],
+        [
+          "B",
+          "Yeah — I can't believe they lost in overtime.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I can't believe they lost in overtime.",
+          true
+        ],
+        [
+          "B",
+          "I know, I turned it off after the third quarter and then heard the news.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1258,
+    "text": "Are you a big sports fan?",
+    "translation": "你是体育的大粉丝吗？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you a big sports fan?",
+          true
+        ],
+        [
+          "B",
+          "Pretty big — mostly NBA and college football.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you a big sports fan?",
+          true
+        ],
+        [
+          "B",
+          "Casual at best — I watch the big games but that's about it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1259,
+    "text": "I follow football mainly in the playoffs.",
+    "translation": "我主要在季后赛时关注橄榄球。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you watching the season this year?",
+          false
+        ],
+        [
+          "B",
+          "I follow football mainly in the playoffs.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I follow football mainly in the playoffs.",
+          true
+        ],
+        [
+          "B",
+          "That's probably the smart move honestly.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1260,
+    "text": "Have you seen any good movies lately?",
+    "translation": "你最近看了什么好电影吗？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Have you seen any good movies lately?",
+          true
+        ],
+        [
+          "B",
+          "Yes! I finally watched Past Lives and it destroyed me.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Have you seen any good movies lately?",
+          true
+        ],
+        [
+          "B",
+          "Not really — any recommendations?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1261,
+    "text": "I'm totally hooked on that new Netflix series.",
+    "translation": "我完全迷上了那部新的Netflix系列剧。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm totally hooked on that new Netflix series.",
+          true
+        ],
+        [
+          "B",
+          "Which one? I need something to watch.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any good shows lately?",
+          false
+        ],
+        [
+          "B",
+          "I'm totally hooked on that new Netflix series.",
+          true
+        ],
+        [
+          "A",
+          "Tell me everything.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1262,
+    "text": "You have to check out that documentary — it's wild.",
+    "translation": "你一定要看看那部纪录片——太精彩了。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You have to check out that documentary — it's wild.",
+          true
+        ],
+        [
+          "B",
+          "What's it about?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I've been watching a lot of documentaries.",
+          false
+        ],
+        [
+          "B",
+          "You have to check out that documentary about the cult — it's wild.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1263,
+    "text": "I've been meaning to watch that forever.",
+    "translation": "我一直想看那个，但一直没看。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Have you seen Oppenheimer?",
+          false
+        ],
+        [
+          "B",
+          "I've been meaning to watch that forever.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I've been meaning to watch that forever.",
+          true
+        ],
+        [
+          "B",
+          "Just do it — clear your whole evening though.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1264,
+    "text": "No spoilers, please — I'm only on episode three!",
+    "translation": "请不要剧透——我才看到第三集！",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Oh my gosh, the ending of White Lotus—",
+          false
+        ],
+        [
+          "B",
+          "No spoilers, please — I'm only on episode three!",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "No spoilers, please — I'm only on episode three!",
+          true
+        ],
+        [
+          "B",
+          "My lips are sealed! Just keep watching.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1265,
+    "text": "What are you reading right now?",
+    "translation": "你现在在读什么书？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What are you reading right now?",
+          true
+        ],
+        [
+          "B",
+          "A biography of Ruth Bader Ginsburg — it's so good.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What are you reading right now?",
+          true
+        ],
+        [
+          "B",
+          "I just started a thriller and I can't put it down.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1266,
+    "text": "I've been on a real thriller kick lately.",
+    "translation": "我最近特别迷惊悚小说。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Any book recommendations?",
+          false
+        ],
+        [
+          "B",
+          "I've been on a real thriller kick lately — try Tana French.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I've been on a real thriller kick lately.",
+          true
+        ],
+        [
+          "B",
+          "Same! Have you read anything by Gillian Flynn?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1267,
+    "text": "Any good podcast recommendations?",
+    "translation": "有什么好播客推荐吗？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Any good podcast recommendations?",
+          true
+        ],
+        [
+          "B",
+          "Yes — Radiolab and Hidden Brain are my top two.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any good podcast recommendations?",
+          true
+        ],
+        [
+          "B",
+          "Depends what you're into — true crime or more interview style?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1268,
+    "text": "I listen to podcasts on my commute every morning.",
+    "translation": "我每天早上上班路上都会听播客。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How do you pass the time on your commute?",
+          false
+        ],
+        [
+          "B",
+          "I listen to podcasts on my commute every morning.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I listen to podcasts on my commute every morning.",
+          true
+        ],
+        [
+          "B",
+          "Which ones? I need new ones.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1269,
+    "text": "What's your go-to comfort food?",
+    "translation": "你最喜欢的治愈食物是什么？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's your go-to comfort food?",
+          true
+        ],
+        [
+          "B",
+          "Honestly, a big bowl of ramen. Every time.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What's your go-to comfort food?",
+          true
+        ],
+        [
+          "B",
+          "Grilled cheese and tomato soup — classic combo.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1270,
+    "text": "For me, it's always mac and cheese.",
+    "translation": "对我来说，永远是通心粉加奶酪。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's your comfort food?",
+          false
+        ],
+        [
+          "B",
+          "For me, it's always mac and cheese.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "For me, it's always mac and cheese.",
+          true
+        ],
+        [
+          "B",
+          "Homemade or the box?",
+          false
+        ],
+        [
+          "A",
+          "The box. Don't judge me.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1271,
+    "text": "Do you cook much at home?",
+    "translation": "你在家经常做饭吗？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you cook much at home?",
+          true
+        ],
+        [
+          "B",
+          "Yeah, I actually love it — it's kind of my therapy.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you cook much at home?",
+          true
+        ],
+        [
+          "B",
+          "I try to, but honestly I order out more than I should.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1272,
+    "text": "I've been trying to learn new recipes lately.",
+    "translation": "我最近一直在尝试学习新食谱。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I've been trying to learn new recipes lately.",
+          true
+        ],
+        [
+          "B",
+          "That's so fun! Anything good so far?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you much of a cook?",
+          false
+        ],
+        [
+          "B",
+          "Getting there — I've been trying to learn new recipes lately.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1273,
+    "text": "I'm a terrible cook — I mostly order delivery.",
+    "translation": "我做饭很糟糕——我大多数时候都叫外卖。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you cook?",
+          false
+        ],
+        [
+          "B",
+          "Ha — I'm a terrible cook. I mostly order delivery.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm a terrible cook — I mostly order delivery.",
+          true
+        ],
+        [
+          "B",
+          "Same! The delivery apps know me by name.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1274,
+    "text": "Do you have any big plans for the holidays?",
+    "translation": "你假期有什么大计划吗？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have any big plans for the holidays?",
+          true
+        ],
+        [
+          "B",
+          "Flying home to see family — the usual.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you have any big plans for the holidays?",
+          true
+        ],
+        [
+          "B",
+          "Nothing set yet — maybe a trip if I can swing it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1275,
+    "text": "We usually spend it with family.",
+    "translation": "我们通常和家人一起度过。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What are you doing for Thanksgiving?",
+          false
+        ],
+        [
+          "B",
+          "We usually spend it with family.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "We usually spend it with family.",
+          true
+        ],
+        [
+          "B",
+          "That sounds really nice — big gathering?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1276,
+    "text": "Are you more of a morning person or a night owl?",
+    "translation": "你是早起鸟还是夜猫子？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you more of a morning person or a night owl?",
+          true
+        ],
+        [
+          "B",
+          "Night owl all the way — mornings are not my thing.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you more of a morning person or a night owl?",
+          true
+        ],
+        [
+          "B",
+          "Morning person, weirdly. I love a quiet early start.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1277,
+    "text": "Definitely a night owl — mornings are rough.",
+    "translation": "绝对是夜猫子——早上太难熬了。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you a morning person?",
+          false
+        ],
+        [
+          "B",
+          "Definitely a night owl — mornings are rough.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Definitely a night owl — mornings are rough.",
+          true
+        ],
+        [
+          "B",
+          "Same. How many alarms do you set?",
+          false
+        ],
+        [
+          "A",
+          "At least four.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1278,
+    "text": "I've been trying to get into a better sleep routine.",
+    "translation": "我一直在努力养成更好的睡眠习惯。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I've been trying to get into a better sleep routine.",
+          true
+        ],
+        [
+          "B",
+          "Me too — it makes such a difference.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You look well-rested.",
+          false
+        ],
+        [
+          "B",
+          "I've been trying to get into a better sleep routine.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1279,
+    "text": "Have you been working out lately?",
+    "translation": "你最近有在锻炼吗？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Have you been working out lately?",
+          true
+        ],
+        [
+          "B",
+          "Trying to — I've been doing yoga three times a week.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Have you been working out lately?",
+          true
+        ],
+        [
+          "B",
+          "On and off. You?",
+          false
+        ],
+        [
+          "A",
+          "Same, honestly.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1280,
+    "text": "I just got into running — it's been a game changer.",
+    "translation": "我刚开始跑步——这真的改变了一切。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I just got into running — it's been a game changer.",
+          true
+        ],
+        [
+          "B",
+          "Really? I've always wanted to get into it.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What's your workout routine?",
+          false
+        ],
+        [
+          "B",
+          "I just got into running — it's been a game changer.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1281,
+    "text": "My gym motivation comes and goes.",
+    "translation": "我去健身房的动力时有时无。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you go to the gym regularly?",
+          false
+        ],
+        [
+          "B",
+          "My gym motivation comes and goes.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "My gym motivation comes and goes.",
+          true
+        ],
+        [
+          "B",
+          "Same — January is my peak and then it falls off.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1282,
+    "text": "What's been keeping you busy lately?",
+    "translation": "你最近都在忙什么？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's been keeping you busy lately?",
+          true
+        ],
+        [
+          "B",
+          "Work mostly, but I've also been doing some volunteering.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Haven't heard from you in a while!",
+          false
+        ],
+        [
+          "B",
+          "I know — what's been keeping you busy lately?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1283,
+    "text": "Work has been absolutely crazy this month.",
+    "translation": "这个月工作完全疯掉了。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You seem stressed.",
+          false
+        ],
+        [
+          "B",
+          "Work has been absolutely crazy this month.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Work has been absolutely crazy this month.",
+          true
+        ],
+        [
+          "B",
+          "Is it slowing down at all?",
+          false
+        ],
+        [
+          "A",
+          "I sure hope so.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1284,
+    "text": "I feel like this year just flew by.",
+    "translation": "我感觉今年过得太快了。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I feel like this year just flew by.",
+          true
+        ],
+        [
+          "B",
+          "Right?! It's already November, it's insane.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you believe it's almost over?",
+          false
+        ],
+        [
+          "B",
+          "I feel like this year just flew by.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1285,
+    "text": "I can't believe it's already December.",
+    "translation": "我不敢相信已经是12月了。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I can't believe it's already December.",
+          true
+        ],
+        [
+          "B",
+          "I know — where did the year go?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The holidays snuck up on me.",
+          false
+        ],
+        [
+          "B",
+          "Same — I can't believe it's already December.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1286,
+    "text": "Do you have any fun hobbies outside of work?",
+    "translation": "你在工作之外有什么有趣的爱好吗？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have any fun hobbies outside of work?",
+          true
+        ],
+        [
+          "B",
+          "I've really gotten into woodworking lately.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you have any fun hobbies outside of work?",
+          true
+        ],
+        [
+          "B",
+          "I paint watercolors — nothing serious, just for fun.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1287,
+    "text": "I've recently gotten into pottery.",
+    "translation": "我最近开始对陶艺感兴趣了。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Any new hobbies lately?",
+          false
+        ],
+        [
+          "B",
+          "Actually, I've recently gotten into pottery.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I've recently gotten into pottery.",
+          true
+        ],
+        [
+          "B",
+          "Oh that's so cool — are you taking a class?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1288,
+    "text": "That sounds so therapeutic.",
+    "translation": "那听起来真的很有疗愈感。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I've been doing a lot of gardening lately.",
+          false
+        ],
+        [
+          "B",
+          "That sounds so therapeutic.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I started doing adult coloring books — it's silly but I love it.",
+          false
+        ],
+        [
+          "B",
+          "That sounds so therapeutic.",
+          true
+        ],
+        [
+          "A",
+          "It really is!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1289,
+    "text": "I've been trying to spend less time on my phone.",
+    "translation": "我一直在努力减少使用手机的时间。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I've been trying to spend less time on my phone.",
+          true
+        ],
+        [
+          "B",
+          "How's that going?",
+          false
+        ],
+        [
+          "A",
+          "Harder than I expected, honestly.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I've been trying to spend less time on my phone.",
+          true
+        ],
+        [
+          "B",
+          "Same — I deleted TikTok and it helped a lot.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1290,
+    "text": "Social media is such a time sink.",
+    "translation": "社交媒体真的很耗时间。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Social media is such a time sink.",
+          true
+        ],
+        [
+          "B",
+          "I know — I looked up and two hours had passed.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I feel like I waste so much time.",
+          false
+        ],
+        [
+          "B",
+          "Social media is such a time sink, right?",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1291,
+    "text": "Did you try that new coffee shop on Main Street?",
+    "translation": "你试过大街上那家新咖啡馆吗？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you try that new coffee shop on Main Street?",
+          true
+        ],
+        [
+          "B",
+          "Not yet — is it good?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Did you try that new coffee shop on Main Street?",
+          true
+        ],
+        [
+          "B",
+          "Yes! The oat milk lattes are amazing.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1292,
+    "text": "The cold brew there is seriously addictive.",
+    "translation": "那里的冷萃咖啡真的很上瘾。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Have you been to that new café?",
+          false
+        ],
+        [
+          "B",
+          "Yes — the cold brew there is seriously addictive.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "The cold brew there is seriously addictive.",
+          true
+        ],
+        [
+          "B",
+          "I know, I've been going three times a week now.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1293,
+    "text": "I could use a coffee right about now.",
+    "translation": "我现在真的很需要一杯咖啡。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You look exhausted.",
+          false
+        ],
+        [
+          "B",
+          "I could use a coffee right about now.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I could use a coffee right about now.",
+          true
+        ],
+        [
+          "B",
+          "There's a place right around the corner — come on.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1294,
+    "text": "I switched to tea and honestly don't miss coffee.",
+    "translation": "我改喝茶了，老实说并不怀念咖啡。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "You're not getting coffee?",
+          false
+        ],
+        [
+          "B",
+          "I switched to tea and honestly don't miss coffee.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I switched to tea and honestly don't miss coffee.",
+          true
+        ],
+        [
+          "B",
+          "That's impressive — I could never give it up.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1295,
+    "text": "I need at least two cups to function in the morning.",
+    "translation": "我早上至少需要两杯才能正常运转。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you a big coffee person?",
+          false
+        ],
+        [
+          "B",
+          "I need at least two cups to function in the morning.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I need at least two cups to function in the morning.",
+          true
+        ],
+        [
+          "B",
+          "Ha — same. One is just a warmup.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1296,
+    "text": "What's your take on working from home?",
+    "translation": "你对居家办公有什么看法？",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's your take on working from home?",
+          true
+        ],
+        [
+          "B",
+          "Love it — I'll never go back to five days in the office.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What's your take on working from home?",
+          true
+        ],
+        [
+          "B",
+          "Mixed feelings, honestly. I miss the energy of an office.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1297,
+    "text": "I love it, but I do miss the social aspect.",
+    "translation": "我很喜欢，但我确实怀念社交那一面。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you like working from home?",
+          false
+        ],
+        [
+          "B",
+          "I love it, but I do miss the social aspect.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I love it, but I do miss the social aspect.",
+          true
+        ],
+        [
+          "B",
+          "Yeah — you really do lose that water cooler conversation.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1298,
+    "text": "Time really does fly when you're having fun.",
+    "translation": "开心的时候时间真的过得飞快。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is it really already 11?!",
+          false
+        ],
+        [
+          "B",
+          "Time really does fly when you're having fun.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Time really does fly when you're having fun.",
+          true
+        ],
+        [
+          "B",
+          "I know — this evening went by so fast.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1299,
+    "text": "Anyway, I should probably let you get back to it.",
+    "translation": "不管怎样，我可能该让你继续做你的事了。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Anyway, I should probably let you get back to it.",
+          true
+        ],
+        [
+          "B",
+          "No worries — it was great catching up!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You look like you were in the middle of something.",
+          false
+        ],
+        [
+          "B",
+          "A little, yeah.",
+          false
+        ],
+        [
+          "A",
+          "Anyway, I should probably let you get back to it.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1300,
+    "text": "It was really great chatting with you.",
+    "translation": "和你聊天真的很愉快。",
+    "category": "轻松闲聊",
+    "dialogues": [
+      [
+        [
+          "A",
+          "It was really great chatting with you.",
+          true
+        ],
+        [
+          "B",
+          "Same! Let's do it again soon.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have to run, but — it was really great chatting with you.",
+          true
+        ],
+        [
+          "B",
+          "Likewise! Take care!",
+          false
+        ]
+      ]
+    ]
+  }
+]

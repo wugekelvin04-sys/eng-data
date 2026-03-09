@@ -1,0 +1,6537 @@
+[
+  {
+    "id": 701,
+    "text": "I'd like a window seat, please.",
+    "translation": "我想要一个靠窗的座位。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like a window seat, please.",
+          true
+        ],
+        [
+          "B",
+          "Let me check what's available. Yes, I can give you 14A.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you have any preferences for your seat?",
+          false
+        ],
+        [
+          "B",
+          "I'd like a window seat, please. I love watching the takeoff.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 702,
+    "text": "Where is the check-in counter for Delta Airlines?",
+    "translation": "达美航空的值机柜台在哪里？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Excuse me, where is the check-in counter for Delta Airlines?",
+          true
+        ],
+        [
+          "B",
+          "It's on the departures level, Zone C, just past the escalators.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Where is the check-in counter for Delta Airlines?",
+          true
+        ],
+        [
+          "B",
+          "Down that hallway and to the right. You can't miss it.",
+          false
+        ],
+        [
+          "A",
+          "Thank you so much!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 703,
+    "text": "My flight has been delayed by two hours.",
+    "translation": "我的航班延误了两个小时。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did you hear anything about our flight?",
+          false
+        ],
+        [
+          "B",
+          "Yeah, my flight has been delayed by two hours. The app just updated.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "My flight has been delayed by two hours. Is there somewhere I can wait?",
+          true
+        ],
+        [
+          "B",
+          "Of course. The gate lounge is right through those doors.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 704,
+    "text": "Can I upgrade to business class?",
+    "translation": "我可以升舱到商务舱吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I upgrade to business class?",
+          true
+        ],
+        [
+          "B",
+          "We do have seats available. The upgrade fee is $250 each way.",
+          false
+        ],
+        [
+          "A",
+          "I'll take it.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I upgrade to business class? It's a long flight.",
+          true
+        ],
+        [
+          "B",
+          "I'm sorry, business class is completely full today.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 705,
+    "text": "I need to check two bags.",
+    "translation": "我需要托运两件行李。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I need to check two bags. Is there a fee for the second one?",
+          true
+        ],
+        [
+          "B",
+          "Yes, the first is free and the second is $35.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Will you be checking any luggage today?",
+          false
+        ],
+        [
+          "B",
+          "I need to check two bags.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 706,
+    "text": "Is this flight on time?",
+    "translation": "这趟航班准时吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Excuse me, is this flight on time?",
+          true
+        ],
+        [
+          "B",
+          "Yes, we're still scheduled to depart at 4:15.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is this flight on time?",
+          true
+        ],
+        [
+          "B",
+          "There's a slight delay — we're looking at about 20 minutes.",
+          false
+        ],
+        [
+          "A",
+          "Okay, thanks for letting me know.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 707,
+    "text": "My connecting flight leaves in 45 minutes.",
+    "translation": "我的转机航班45分钟后起飞。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "My connecting flight leaves in 45 minutes. Is there a faster way through security?",
+          true
+        ],
+        [
+          "B",
+          "Head to the priority lane on the left. That should save you time.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you help me? My connecting flight leaves in 45 minutes and I just landed.",
+          true
+        ],
+        [
+          "B",
+          "Gate B22 — run straight down this corridor and turn right.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 708,
+    "text": "Which gate is the flight to New York departing from?",
+    "translation": "飞往纽约的航班从哪个登机口出发？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Which gate is the flight to New York departing from?",
+          true
+        ],
+        [
+          "B",
+          "That's gate A14. Boarding starts in about 30 minutes.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I can't find it on the board. Which gate is the flight to New York departing from?",
+          true
+        ],
+        [
+          "B",
+          "It just changed to gate C7. They made an announcement a few minutes ago.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 709,
+    "text": "Do I need to go through customs again?",
+    "translation": "我需要再次过海关吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do I need to go through customs again for my connecting flight?",
+          true
+        ],
+        [
+          "B",
+          "No, if you're staying in the international terminal, you're fine.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do I need to go through customs again?",
+          true
+        ],
+        [
+          "B",
+          "Yes, since you're changing airports, you'll need to clear customs and recheck your bags.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 710,
+    "text": "My luggage didn't arrive on the carousel.",
+    "translation": "我的行李没有出现在传送带上。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "My luggage didn't arrive on the carousel. What should I do?",
+          true
+        ],
+        [
+          "B",
+          "Please come with me to the baggage claim office and we'll file a report.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How was your trip?",
+          false
+        ],
+        [
+          "B",
+          "Exhausting. My luggage didn't arrive on the carousel, so I'm still waiting.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 711,
+    "text": "I'd like an aisle seat if one is available.",
+    "translation": "如果有空位的话，我想要一个靠过道的座位。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like an aisle seat if one is available.",
+          true
+        ],
+        [
+          "B",
+          "You're in luck — I have 22C open.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Any seat preference?",
+          false
+        ],
+        [
+          "B",
+          "I'd like an aisle seat if one is available. I have long legs.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 712,
+    "text": "Can you put me on the standby list?",
+    "translation": "能把我加入候补名单吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The earlier flight is full, but can you put me on the standby list?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely. I'll add your name right now.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you put me on the standby list for the 2 o'clock flight?",
+          true
+        ],
+        [
+          "B",
+          "Sure. There are three people ahead of you. We'll call your name if a seat opens up.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 713,
+    "text": "Where do I go to pick up my baggage?",
+    "translation": "我去哪里取行李？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Where do I go to pick up my baggage?",
+          true
+        ],
+        [
+          "B",
+          "Follow the signs for baggage claim. It's on the lower level.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "This is my first time at this airport. Where do I go to pick up my baggage?",
+          true
+        ],
+        [
+          "B",
+          "Take the escalator down and follow the signs. Your flight is on carousel 6.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 714,
+    "text": "I think my bag was lost.",
+    "translation": "我觉得我的包丢失了。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I think my bag was lost. It never came out.",
+          true
+        ],
+        [
+          "B",
+          "I'm sorry to hear that. Can I see your baggage claim ticket?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is everything okay?",
+          false
+        ],
+        [
+          "B",
+          "Not really. I think my bag was lost. I've been waiting for an hour.",
+          true
+        ],
+        [
+          "A",
+          "Let's go talk to the airline desk.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 715,
+    "text": "Can I bring this carry-on bag on board?",
+    "translation": "我可以把这个随身行李带上飞机吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I bring this carry-on bag on board?",
+          true
+        ],
+        [
+          "B",
+          "Let me measure it. Yes, it fits within our size limits.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I bring this carry-on bag on board?",
+          true
+        ],
+        [
+          "B",
+          "I'm afraid it's too large. You'll need to check it at the gate.",
+          false
+        ],
+        [
+          "A",
+          "Is there a fee for that?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 716,
+    "text": "Is there a direct flight to Chicago?",
+    "translation": "有直飞芝加哥的航班吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a direct flight to Chicago from here?",
+          true
+        ],
+        [
+          "B",
+          "Yes, we have one at 9 AM and another at 3 PM.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd rather not have a layover. Is there a direct flight to Chicago?",
+          true
+        ],
+        [
+          "B",
+          "There is, but it's more expensive. Would you like me to look it up?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 717,
+    "text": "How early should I arrive at the airport?",
+    "translation": "我应该提前多久到机场？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How early should I arrive at the airport for an international flight?",
+          true
+        ],
+        [
+          "B",
+          "I'd recommend at least three hours, especially on weekends.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How early should I arrive at the airport?",
+          true
+        ],
+        [
+          "B",
+          "Two hours is usually fine for domestic. Three for international.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 718,
+    "text": "The security line is really long today.",
+    "translation": "今天安检排队排得很长。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The security line is really long today. I hope I make my flight.",
+          true
+        ],
+        [
+          "B",
+          "Do you have TSA PreCheck? That line moves much faster.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What's going on up front?",
+          false
+        ],
+        [
+          "B",
+          "The security line is really long today. It's wrapping around the corner.",
+          true
+        ],
+        [
+          "A",
+          "Let's try the other entrance.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 719,
+    "text": "Please take off your shoes before going through security.",
+    "translation": "过安检前请脱鞋。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Please take off your shoes before going through security.",
+          true
+        ],
+        [
+          "B",
+          "Oh right, I always forget. Thanks for the reminder.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there anything I need to do before I walk through?",
+          false
+        ],
+        [
+          "B",
+          "Yes, please take off your shoes before going through security, and remove your laptop from your bag.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 720,
+    "text": "My passport expires next month.",
+    "translation": "我的护照下个月到期。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "My passport expires next month. Will that be a problem?",
+          true
+        ],
+        [
+          "B",
+          "Many countries require at least six months of validity. You should renew it before you travel.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I just realized my passport expires next month.",
+          true
+        ],
+        [
+          "B",
+          "You might want to check the entry requirements for your destination. Some countries won't let you in.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 721,
+    "text": "I'd like to change my seat assignment.",
+    "translation": "我想更换我的座位安排。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like to change my seat assignment if possible.",
+          true
+        ],
+        [
+          "B",
+          "Of course. What would you prefer — window or aisle?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd like to change my seat assignment. I'm currently in a middle seat.",
+          true
+        ],
+        [
+          "B",
+          "Let me see what's available... I can move you to an aisle seat in row 18.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 722,
+    "text": "Is there a lounge I can use with my ticket?",
+    "translation": "我的机票可以使用贵宾休息室吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a lounge I can use with my ticket?",
+          true
+        ],
+        [
+          "B",
+          "Your business class ticket gives you access to the Sky Lounge on level 3.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there a lounge I can use with my ticket?",
+          true
+        ],
+        [
+          "B",
+          "Unfortunately, economy tickets don't include lounge access, but you can pay a day pass fee.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 723,
+    "text": "What's the baggage allowance for this flight?",
+    "translation": "这趟航班的行李限额是多少？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's the baggage allowance for this flight?",
+          true
+        ],
+        [
+          "B",
+          "One checked bag up to 50 pounds, and one carry-on.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What's the baggage allowance for this flight? I'm worried my suitcase is too heavy.",
+          true
+        ],
+        [
+          "B",
+          "The limit is 50 pounds. If it's over, there's an overweight fee.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 724,
+    "text": "We're now boarding rows 20 through 30.",
+    "translation": "我们现在开始登机，20到30排的旅客请上机。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Did they just call our row?",
+          false
+        ],
+        [
+          "B",
+          "Yes! We're now boarding rows 20 through 30.",
+          true
+        ],
+        [
+          "A",
+          "Grab your bag, let's go.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We're now boarding rows 20 through 30. Please have your boarding pass ready.",
+          true
+        ],
+        [
+          "B",
+          "That's us. Come on.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 725,
+    "text": "Please fasten your seatbelt.",
+    "translation": "请系好安全带。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Please fasten your seatbelt. We're about to hit some turbulence.",
+          true
+        ],
+        [
+          "B",
+          "Got it, thanks for the heads up.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Excuse me, sir. Please fasten your seatbelt — we're preparing for takeoff.",
+          true
+        ],
+        [
+          "B",
+          "Oh, sorry about that.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 726,
+    "text": "The flight attendant will collect your boarding pass.",
+    "translation": "空乘人员会收走您的登机牌。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do I need to keep my boarding pass?",
+          false
+        ],
+        [
+          "B",
+          "The flight attendant will collect your boarding pass at the door.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "The flight attendant will collect your boarding pass as you board.",
+          true
+        ],
+        [
+          "B",
+          "Okay, I'll have it ready.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 727,
+    "text": "Can I get a blanket and pillow?",
+    "translation": "我能要一条毯子和枕头吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Excuse me, can I get a blanket and pillow?",
+          true
+        ],
+        [
+          "B",
+          "Of course, I'll bring them right over.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "It's really cold up here. Can I get a blanket and pillow?",
+          true
+        ],
+        [
+          "B",
+          "Sure! I have some in the overhead bin. Just give me a moment.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 728,
+    "text": "My tray table is broken.",
+    "translation": "我的小桌板坏了。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Excuse me, my tray table is broken. It won't stay up.",
+          true
+        ],
+        [
+          "B",
+          "I'm sorry about that. I'll see if there's another seat available.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My tray table is broken and I was hoping to eat my meal.",
+          true
+        ],
+        [
+          "B",
+          "Let me get you a tray so you can rest it on your lap. I'm so sorry for the inconvenience.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 729,
+    "text": "How long is the flight to LA?",
+    "translation": "飞往洛杉矶需要多长时间？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How long is the flight to LA?",
+          true
+        ],
+        [
+          "B",
+          "About five and a half hours, depending on the wind.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Should I bring a book? How long is the flight to LA?",
+          true
+        ],
+        [
+          "B",
+          "It's around five hours, so yes — bring something to do.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 730,
+    "text": "Are there any vegetarian meal options?",
+    "translation": "有素食餐饮选项吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are there any vegetarian meal options?",
+          true
+        ],
+        [
+          "B",
+          "Yes, we have a vegetable pasta dish. Would you like that?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I don't eat meat. Are there any vegetarian meal options?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely. I have a vegetarian curry and a garden salad box.",
+          false
+        ],
+        [
+          "A",
+          "The curry sounds great.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 731,
+    "text": "I'm feeling a little airsick.",
+    "translation": "我感觉有点晕机。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you okay? You look pale.",
+          false
+        ],
+        [
+          "B",
+          "I'm feeling a little airsick. The turbulence isn't helping.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Excuse me, I'm feeling a little airsick. Do you have any medication?",
+          true
+        ],
+        [
+          "B",
+          "I have some motion sickness tablets. Let me get you those and some water.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 732,
+    "text": "Could you turn the air vent down a bit?",
+    "translation": "能把空调出风口调小一点吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could you turn the air vent down a bit? It's blowing right on me.",
+          true
+        ],
+        [
+          "B",
+          "Oh sure, sorry about that.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm freezing over here.",
+          false
+        ],
+        [
+          "B",
+          "Yeah, could you turn the air vent down a bit?",
+          true
+        ],
+        [
+          "A",
+          "Of course, no problem.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 733,
+    "text": "When will we land?",
+    "translation": "我们什么时候降落？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Excuse me, when will we land?",
+          true
+        ],
+        [
+          "B",
+          "We're scheduled to arrive in about 45 minutes, around 6:30 local time.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "When will we land? I need to let my ride know.",
+          true
+        ],
+        [
+          "B",
+          "The captain just announced we're about an hour out.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 734,
+    "text": "My flight was cancelled due to the storm.",
+    "translation": "我的航班因暴风雪被取消了。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "My flight was cancelled due to the storm. What are my options?",
+          true
+        ],
+        [
+          "B",
+          "We can rebook you on tomorrow morning's flight or issue a full refund.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What happened? You look stressed.",
+          false
+        ],
+        [
+          "B",
+          "My flight was cancelled due to the storm. I'm stuck here tonight.",
+          true
+        ],
+        [
+          "A",
+          "That's awful. Want to share a hotel?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 735,
+    "text": "I need to rebook on the next available flight.",
+    "translation": "我需要改签到下一趟有空位的航班。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I need to rebook on the next available flight to Denver.",
+          true
+        ],
+        [
+          "B",
+          "Let me check. We have seats on the 7 PM departure.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My flight was cancelled. I need to rebook on the next available flight.",
+          true
+        ],
+        [
+          "B",
+          "Of course. Can I have your booking reference number?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 736,
+    "text": "Will the airline provide a hotel voucher?",
+    "translation": "航空公司会提供酒店凭单吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Since the flight is cancelled, will the airline provide a hotel voucher?",
+          true
+        ],
+        [
+          "B",
+          "Yes, for weather-related cancellations we offer hotel accommodation. Here's your voucher.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Will the airline provide a hotel voucher for the night?",
+          true
+        ],
+        [
+          "B",
+          "I'm afraid not — this cancellation is due to weather, which is outside our control.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 737,
+    "text": "Can I get a refund on my ticket?",
+    "translation": "我可以退票吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get a refund on my ticket since the flight was cancelled?",
+          true
+        ],
+        [
+          "B",
+          "Yes, you're entitled to a full refund. I can process that for you now.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I need to cancel my trip. Can I get a refund on my ticket?",
+          true
+        ],
+        [
+          "B",
+          "It depends on your fare type. Non-refundable tickets can only receive a travel credit.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 738,
+    "text": "I have a layover of three hours in Dallas.",
+    "translation": "我在达拉斯有三小时的中转候机时间。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is that enough time to grab food?",
+          false
+        ],
+        [
+          "B",
+          "I have a layover of three hours in Dallas, so yeah, plenty of time.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have a layover of three hours in Dallas. Any restaurant recommendations in that terminal?",
+          true
+        ],
+        [
+          "B",
+          "There's a great barbecue place near gate D30.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 739,
+    "text": "Please put your seat back in the upright position.",
+    "translation": "请将座椅恢复到竖直位置。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Please put your seat back in the upright position for landing.",
+          true
+        ],
+        [
+          "B",
+          "Of course, sorry about that.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Excuse me, sir. Please put your seat back in the upright position.",
+          true
+        ],
+        [
+          "B",
+          "Oh, we're already landing? I fell asleep.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 740,
+    "text": "We're beginning our descent into Seattle.",
+    "translation": "我们开始向西雅图下降。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Ladies and gentlemen, we're beginning our descent into Seattle.",
+          true
+        ],
+        [
+          "B",
+          "Finally! That was a long flight.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We're beginning our descent into Seattle. Local time is 4:15 PM.",
+          true
+        ],
+        [
+          "B",
+          "Can you wake me when we land? I'm going to try to sleep a bit more.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 741,
+    "text": "Do you have anything to declare?",
+    "translation": "您有什么需要申报的吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have anything to declare?",
+          true
+        ],
+        [
+          "B",
+          "No, just personal belongings.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you have anything to declare? Any food, plants, or items over the duty-free limit?",
+          true
+        ],
+        [
+          "B",
+          "I have a bottle of wine I bought abroad.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 742,
+    "text": "What is the purpose of your visit?",
+    "translation": "您此行的目的是什么？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What is the purpose of your visit?",
+          true
+        ],
+        [
+          "B",
+          "Tourism. I'm here for two weeks.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What is the purpose of your visit, and how long do you plan to stay?",
+          true
+        ],
+        [
+          "B",
+          "I'm attending a conference. I'll be here for four days.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 743,
+    "text": "I'm here on business for a week.",
+    "translation": "我来这里出差一周。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What brings you to the city?",
+          false
+        ],
+        [
+          "B",
+          "I'm here on business for a week. Meetings all day, every day.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "What is the purpose of your visit?",
+          false
+        ],
+        [
+          "B",
+          "I'm here on business for a week. I have a conference starting tomorrow.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 744,
+    "text": "I'm just passing through on a layover.",
+    "translation": "我只是路过中转。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you visiting Toronto?",
+          false
+        ],
+        [
+          "B",
+          "No, I'm just passing through on a layover. My final destination is London.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "What is the purpose of your visit?",
+          false
+        ],
+        [
+          "B",
+          "I'm just passing through on a layover. I'm heading to Bangkok.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 745,
+    "text": "Where can I exchange currency?",
+    "translation": "我在哪里可以兑换货币？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Where can I exchange currency in this terminal?",
+          true
+        ],
+        [
+          "B",
+          "There's a currency exchange booth right after baggage claim.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I need some local cash. Where can I exchange currency?",
+          true
+        ],
+        [
+          "B",
+          "The rates at the airport are usually not great. There's a better exchange office downtown.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 746,
+    "text": "Is there free Wi-Fi in the terminal?",
+    "translation": "候机楼里有免费Wi-Fi吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there free Wi-Fi in the terminal?",
+          true
+        ],
+        [
+          "B",
+          "Yes, connect to 'AirportFreeWifi' — no password needed.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there free Wi-Fi in the terminal? My data plan is international and I don't want to use it.",
+          true
+        ],
+        [
+          "B",
+          "Yes, it's called 'TerminalConnect.' You just need to accept the terms.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 747,
+    "text": "This is my first time flying internationally.",
+    "translation": "这是我第一次乘坐国际航班。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "This is my first time flying internationally. Is there anything I should know?",
+          true
+        ],
+        [
+          "B",
+          "Make sure your passport is valid, arrive early, and follow all customs rules.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You seem nervous.",
+          false
+        ],
+        [
+          "B",
+          "This is my first time flying internationally. I'm not sure what to expect.",
+          true
+        ],
+        [
+          "A",
+          "You'll be fine! It's just like a regular flight, only longer.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 748,
+    "text": "Can I bring liquids through security?",
+    "translation": "我可以带液体通过安检吗？",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I bring liquids through security?",
+          true
+        ],
+        [
+          "B",
+          "Yes, but they must be in containers of 3.4 ounces or less, in a clear zip-lock bag.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I bring liquids through security? I have a water bottle.",
+          true
+        ],
+        [
+          "B",
+          "You'll need to empty it first, then you can refill it after security.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 749,
+    "text": "I need a boarding pass for my connecting flight.",
+    "translation": "我需要转机航班的登机牌。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I need a boarding pass for my connecting flight. The app only shows the first leg.",
+          true
+        ],
+        [
+          "B",
+          "I can print one for you here. May I see your passport?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I need a boarding pass for my connecting flight to Miami.",
+          true
+        ],
+        [
+          "B",
+          "It should have been issued with your original ticket. Let me look up your reservation.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 750,
+    "text": "Thank you for flying with us today.",
+    "translation": "感谢您今天乘坐我们的航班。",
+    "category": "机场航班",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Thank you for flying with us today. We hope to see you again soon.",
+          true
+        ],
+        [
+          "B",
+          "It was a great flight. Thank you for the excellent service.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Thank you for flying with us today. Please watch your step as you exit.",
+          true
+        ],
+        [
+          "B",
+          "Thank you. Have a good evening.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 751,
+    "text": "I have a reservation under the name Johnson.",
+    "translation": "我以约翰逊的名字预定了房间。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Good evening! I have a reservation under the name Johnson.",
+          true
+        ],
+        [
+          "B",
+          "Welcome, Mr. Johnson. I see you're booked for three nights.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have a reservation under the name Johnson. It should be for two rooms.",
+          true
+        ],
+        [
+          "B",
+          "Let me pull that up. Yes, I see it — two queen rooms for four nights.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 752,
+    "text": "What time is check-in?",
+    "translation": "几点可以入住？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What time is check-in?",
+          true
+        ],
+        [
+          "B",
+          "Standard check-in is at 3 PM, but I can see if your room is ready earlier.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm arriving on the early train. What time is check-in?",
+          true
+        ],
+        [
+          "B",
+          "Check-in begins at 3 PM, but you're welcome to leave your bags with us.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 753,
+    "text": "Can I get an early check-in?",
+    "translation": "我可以提前入住吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get an early check-in? My flight lands at 8 AM.",
+          true
+        ],
+        [
+          "B",
+          "We'll do our best. If a room is ready, we'll get you in. Otherwise, we'll hold your bags.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I get an early check-in?",
+          true
+        ],
+        [
+          "B",
+          "There's a $30 early check-in fee if you'd like the room before noon.",
+          false
+        ],
+        [
+          "A",
+          "That works for me.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 754,
+    "text": "I'd like a room with a city view.",
+    "translation": "我想要一间能看到城市景色的房间。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like a room with a city view if possible.",
+          true
+        ],
+        [
+          "B",
+          "We have a few available on the upper floors. Would you like a king or two doubles?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you have any upgrades available?",
+          false
+        ],
+        [
+          "B",
+          "We could move you to a room with a city view for a small additional fee.",
+          false
+        ],
+        [
+          "A",
+          "That sounds perfect. I'd like a room with a city view.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 755,
+    "text": "Is breakfast included?",
+    "translation": "含早餐吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is breakfast included with the room?",
+          true
+        ],
+        [
+          "B",
+          "Yes, a continental breakfast is served from 7 to 10 AM in the lobby restaurant.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is breakfast included?",
+          true
+        ],
+        [
+          "B",
+          "It's not included in your current rate, but you can add it for $18 per person per day.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 756,
+    "text": "Can I have a wake-up call at 7 AM?",
+    "translation": "能安排早上7点的叫醒服务吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I have a wake-up call at 7 AM?",
+          true
+        ],
+        [
+          "B",
+          "Of course. I'll make a note right now. Is there anything else?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have an early meeting and I'm worried I'll sleep in. Can I have a wake-up call at 7 AM?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely. We'll call room 412 at 7 sharp.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 757,
+    "text": "The air conditioning in my room isn't working.",
+    "translation": "我房间里的空调不工作。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The air conditioning in my room isn't working. It's sweltering in there.",
+          true
+        ],
+        [
+          "B",
+          "I sincerely apologize. I'll send maintenance up right away.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The air conditioning in my room isn't working.",
+          true
+        ],
+        [
+          "B",
+          "I'm sorry about that. Would you prefer we send someone to fix it, or would you like a different room?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 758,
+    "text": "Could I get some extra towels?",
+    "translation": "能给我多拿几条毛巾吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could I get some extra towels? There are four of us in the room.",
+          true
+        ],
+        [
+          "B",
+          "Of course! I'll send some up within the next 15 minutes.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Could I get some extra towels sent to room 308?",
+          true
+        ],
+        [
+          "B",
+          "No problem. How many would you like?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 759,
+    "text": "What's the Wi-Fi password?",
+    "translation": "Wi-Fi密码是什么？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's the Wi-Fi password?",
+          true
+        ],
+        [
+          "B",
+          "It's on the card in your room, but I'll write it down for you — it's 'Hotel2025'.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I get the Wi-Fi? What's the Wi-Fi password?",
+          true
+        ],
+        [
+          "B",
+          "The network is 'GrandHotelGuest' and the password is your room number followed by 'guest'.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 760,
+    "text": "Is there a gym or pool at this hotel?",
+    "translation": "这家酒店有健身房或游泳池吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a gym or pool at this hotel?",
+          true
+        ],
+        [
+          "B",
+          "Yes! The fitness center is on the second floor and the pool is on the rooftop.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there a gym or pool at this hotel? I like to work out in the mornings.",
+          true
+        ],
+        [
+          "B",
+          "The gym opens at 6 AM. The pool is open from 8 AM to 10 PM.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 761,
+    "text": "I'd like to extend my stay for one more night.",
+    "translation": "我想再延住一晚。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like to extend my stay for one more night.",
+          true
+        ],
+        [
+          "B",
+          "Let me check availability. Yes, room 216 is free tomorrow night as well.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I love it here. I'd like to extend my stay for one more night.",
+          true
+        ],
+        [
+          "B",
+          "Wonderful! The rate will be the same as tonight.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 762,
+    "text": "What time is checkout?",
+    "translation": "几点退房？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What time is checkout?",
+          true
+        ],
+        [
+          "B",
+          "Checkout is at 11 AM. Would you like a late checkout?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What time is checkout? Our flight is in the afternoon.",
+          true
+        ],
+        [
+          "B",
+          "Standard checkout is at 11. We can offer a noon checkout at no extra charge.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 763,
+    "text": "Can I have a late checkout?",
+    "translation": "我可以延迟退房吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I have a late checkout? Our flight doesn't leave until 6 PM.",
+          true
+        ],
+        [
+          "B",
+          "I can offer you until 1 PM at no extra charge. After that, there's an hourly fee.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I have a late checkout?",
+          true
+        ],
+        [
+          "B",
+          "Let me see if your room is reserved for tonight... You can stay until 2 PM.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 764,
+    "text": "There's a problem with the shower.",
+    "translation": "淋浴有问题。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "There's a problem with the shower. The water won't get hot.",
+          true
+        ],
+        [
+          "B",
+          "I'm sorry to hear that. I'll send maintenance up right away.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "There's a problem with the shower — it's dripping nonstop.",
+          true
+        ],
+        [
+          "B",
+          "We'll get that fixed for you. Would you like to wait in the lobby while we take care of it?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 765,
+    "text": "My key card stopped working.",
+    "translation": "我的门卡不管用了。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "My key card stopped working. I can't get into my room.",
+          true
+        ],
+        [
+          "B",
+          "Happens all the time. Let me reprogram that for you — which room are you in?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My key card stopped working.",
+          true
+        ],
+        [
+          "B",
+          "I can issue you a new one right now. Do you have your ID?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 766,
+    "text": "Can you store my luggage until my room is ready?",
+    "translation": "在我的房间准备好之前，能帮我存放行李吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you store my luggage until my room is ready?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely. I'll tag it and keep it safe in our storage room.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My room isn't ready yet. Can you store my luggage until my room is ready?",
+          true
+        ],
+        [
+          "B",
+          "Of course. We'll hold everything right here behind the desk.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 767,
+    "text": "I'd like to order room service, please.",
+    "translation": "我想点客房服务。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Front desk, how can I help you?",
+          false
+        ],
+        [
+          "B",
+          "I'd like to order room service, please.",
+          true
+        ],
+        [
+          "A",
+          "I'll transfer you to our kitchen.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd like to order room service, please. Can I get a burger and some fries?",
+          true
+        ],
+        [
+          "B",
+          "Of course. It'll be about 30 minutes. Can I get your room number?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 768,
+    "text": "The room next door is very noisy.",
+    "translation": "隔壁房间非常吵。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The room next door is very noisy. I can hear everything through the wall.",
+          true
+        ],
+        [
+          "B",
+          "I'm so sorry. I'll call them and ask them to keep it down.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I can't sleep. The room next door is very noisy.",
+          true
+        ],
+        [
+          "B",
+          "Let me see if I can move you to a quieter room on a different floor.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 769,
+    "text": "Can I get a quieter room?",
+    "translation": "能给我换一间安静一点的房间吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get a quieter room? I'm right above the bar and it's loud.",
+          true
+        ],
+        [
+          "B",
+          "Of course. I have a room on the fifth floor that should be much better.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I get a quieter room?",
+          true
+        ],
+        [
+          "B",
+          "Rooms on the courtyard side tend to be quieter. Let me check availability.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 770,
+    "text": "Is there a parking garage at the hotel?",
+    "translation": "酒店有停车场吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a parking garage at the hotel?",
+          true
+        ],
+        [
+          "B",
+          "Yes, it's connected to the building. The entrance is on the side street.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We're driving in. Is there a parking garage at the hotel?",
+          true
+        ],
+        [
+          "B",
+          "There is, but it fills up fast. I'd recommend arriving before 6 PM.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 771,
+    "text": "How much does parking cost per night?",
+    "translation": "停车每晚多少钱？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How much does parking cost per night?",
+          true
+        ],
+        [
+          "B",
+          "Valet parking is $45 a night, and self-parking is $30.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We're thinking of renting a car. How much does parking cost per night?",
+          true
+        ],
+        [
+          "B",
+          "It's $35 per night for self-parking. That's actually pretty reasonable for downtown.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 772,
+    "text": "Do you have a non-smoking room available?",
+    "translation": "你们有无烟房间吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have a non-smoking room available?",
+          true
+        ],
+        [
+          "B",
+          "Yes, the entire hotel is non-smoking. All our rooms are smoke-free.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I have severe allergies. Do you have a non-smoking room available?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely. All our rooms are non-smoking. I'll also note your allergy preference.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 773,
+    "text": "Can I get an iron and ironing board?",
+    "translation": "能给我一个熨斗和烫衣板吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get an iron and ironing board? I have a big meeting tomorrow.",
+          true
+        ],
+        [
+          "B",
+          "Of course. I'll have them sent up to your room right away.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I get an iron and ironing board?",
+          true
+        ],
+        [
+          "B",
+          "There's already one in your closet. Let me know if you need anything else.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 774,
+    "text": "Where is the hotel restaurant?",
+    "translation": "酒店餐厅在哪里？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Where is the hotel restaurant?",
+          true
+        ],
+        [
+          "B",
+          "It's on the ground floor, just past the lobby. It's open for dinner until 10 PM.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Where is the hotel restaurant? We'd like to have dinner without going out.",
+          true
+        ],
+        [
+          "B",
+          "Head down the main corridor and you'll see it on your left.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 775,
+    "text": "Is there a shuttle to the airport?",
+    "translation": "有去机场的班车吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a shuttle to the airport?",
+          true
+        ],
+        [
+          "B",
+          "Yes, it runs every hour. The next one leaves at 8:30 from the main entrance.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there a shuttle to the airport? My flight is at 11.",
+          true
+        ],
+        [
+          "B",
+          "There's one at 8 and one at 9. I'd recommend the 8 o'clock to be safe.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 776,
+    "text": "Can you recommend any restaurants nearby?",
+    "translation": "您能推荐附近的餐厅吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you recommend any restaurants nearby?",
+          true
+        ],
+        [
+          "B",
+          "For Italian, there's a great place two blocks north. For sushi, head to the waterfront.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We're looking for something casual. Can you recommend any restaurants nearby?",
+          true
+        ],
+        [
+          "B",
+          "There's a fantastic burger place right around the corner, and a taco spot about a five-minute walk.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 777,
+    "text": "I locked myself out of my room.",
+    "translation": "我把自己锁在房间外面了。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I locked myself out of my room. Can you help?",
+          true
+        ],
+        [
+          "B",
+          "Of course! Can I see your ID and confirm your name?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I locked myself out of my room. I left my key inside.",
+          true
+        ],
+        [
+          "B",
+          "No worries. I'll have someone come up with a spare key right away.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 778,
+    "text": "There's a strange smell in my room.",
+    "translation": "我的房间里有一股奇怪的气味。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "There's a strange smell in my room. It's pretty strong.",
+          true
+        ],
+        [
+          "B",
+          "I'm sorry to hear that. Let me move you to a different room right away.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "There's a strange smell in my room. It smells like cigarette smoke.",
+          true
+        ],
+        [
+          "B",
+          "That shouldn't be happening in a non-smoking room. I'll look into it immediately.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 779,
+    "text": "The toilet is clogged.",
+    "translation": "马桶堵了。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The toilet is clogged. Can someone come fix it?",
+          true
+        ],
+        [
+          "B",
+          "Of course, I'll send maintenance right up.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm having an issue in my room. The toilet is clogged.",
+          true
+        ],
+        [
+          "B",
+          "I apologize for the inconvenience. Maintenance will be there within ten minutes.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 780,
+    "text": "Can housekeeping skip my room today?",
+    "translation": "今天能让客房服务跳过我的房间吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can housekeeping skip my room today? I'm working from my room all day.",
+          true
+        ],
+        [
+          "B",
+          "Of course. Just hang the 'Do Not Disturb' sign, or I can make a note for the team.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can housekeeping skip my room today?",
+          true
+        ],
+        [
+          "B",
+          "No problem at all. Many guests prefer that. We'll leave fresh towels by your door instead.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 781,
+    "text": "I need a crib for my baby.",
+    "translation": "我需要一张婴儿床。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I need a crib for my baby. I forgot to request one when I booked.",
+          true
+        ],
+        [
+          "B",
+          "No problem at all. I'll have one set up in your room within the hour.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I need a crib for my baby. Is that something you can provide?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely, we have portable cribs available at no extra charge.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 782,
+    "text": "Is the hotel pet-friendly?",
+    "translation": "这家酒店允许携带宠物吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is the hotel pet-friendly? I'm traveling with my dog.",
+          true
+        ],
+        [
+          "B",
+          "Yes, we welcome dogs under 25 pounds. There's a $50 pet deposit.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is the hotel pet-friendly?",
+          true
+        ],
+        [
+          "B",
+          "We are! We even have a pet menu and dog beds. Your furry friend will love it here.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 783,
+    "text": "Can I get a room on a higher floor?",
+    "translation": "能给我一间高楼层的房间吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get a room on a higher floor?",
+          true
+        ],
+        [
+          "B",
+          "I can put you on the 14th floor. The views are great from up there.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I get a room on a higher floor? I love the views.",
+          true
+        ],
+        [
+          "B",
+          "The higher floors fill up fast, but I have a room on the 12th available.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 784,
+    "text": "What's the checkout process?",
+    "translation": "退房流程是什么？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's the checkout process?",
+          true
+        ],
+        [
+          "B",
+          "Just drop off your key cards at the front desk and we'll email you a final receipt.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What's the checkout process? Do I need to come down in person?",
+          true
+        ],
+        [
+          "B",
+          "You can also do express checkout — just leave the keys in your room and we'll handle it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 785,
+    "text": "Can I pay with a credit card?",
+    "translation": "我可以用信用卡付款吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I pay with a credit card?",
+          true
+        ],
+        [
+          "B",
+          "Yes, we accept Visa, Mastercard, and American Express.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I don't have much cash on me. Can I pay with a credit card?",
+          true
+        ],
+        [
+          "B",
+          "Of course. We actually prefer card payments. Just tap or insert here.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 786,
+    "text": "There's a charge on my bill I don't recognize.",
+    "translation": "我的账单上有一笔我不认识的费用。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "There's a charge on my bill I don't recognize. It says 'resort fee.'",
+          true
+        ],
+        [
+          "B",
+          "That's a daily amenity fee covering the pool, gym, and Wi-Fi. It's listed in our booking policy.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "There's a charge on my bill I don't recognize.",
+          true
+        ],
+        [
+          "B",
+          "Let me take a look... That appears to be a minibar charge from room 307.",
+          false
+        ],
+        [
+          "A",
+          "I never touched the minibar.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 787,
+    "text": "Do you have any suites available?",
+    "translation": "你们有套房吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have any suites available? It's our anniversary.",
+          true
+        ],
+        [
+          "B",
+          "Congratulations! We have a corner suite with a great view — let me show you the details.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you have any suites available for this weekend?",
+          true
+        ],
+        [
+          "B",
+          "We have two left — the Garden Suite and the Executive Suite. Would you like to see the difference?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 788,
+    "text": "I'd like to request a king-size bed.",
+    "translation": "我想要一张特大号床。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like to request a king-size bed if possible.",
+          true
+        ],
+        [
+          "B",
+          "I'll note that on your reservation. I can't guarantee it, but we'll do our best.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd like to request a king-size bed.",
+          true
+        ],
+        [
+          "B",
+          "Of course! We have a king room available on the 8th floor.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 789,
+    "text": "Is there a business center I can use?",
+    "translation": "有我可以使用的商务中心吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a business center I can use? I need to print some documents.",
+          true
+        ],
+        [
+          "B",
+          "Yes, it's on the second floor next to the conference rooms. It's open 24 hours.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there a business center I can use?",
+          true
+        ],
+        [
+          "B",
+          "We have one on the lobby level. It has printers, scanners, and computers.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 790,
+    "text": "Can you send someone to fix the light bulb?",
+    "translation": "能派人来换灯泡吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you send someone to fix the light bulb? The one above the desk is out.",
+          true
+        ],
+        [
+          "B",
+          "Of course! I'll send maintenance up shortly.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The reading lamp doesn't work. Can you send someone to fix the light bulb?",
+          true
+        ],
+        [
+          "B",
+          "We'll take care of it right away. Is now a good time?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 791,
+    "text": "The TV remote isn't working.",
+    "translation": "电视遥控器不好使。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The TV remote isn't working. I changed the batteries but it's still dead.",
+          true
+        ],
+        [
+          "B",
+          "I'll bring you a new remote right away.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The TV remote isn't working.",
+          true
+        ],
+        [
+          "B",
+          "Try pressing the reset button on the back. If that doesn't help, I'll swap it out.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 792,
+    "text": "I need more pillows in my room.",
+    "translation": "我的房间需要更多枕头。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I need more pillows in my room. There are only two and there are four of us.",
+          true
+        ],
+        [
+          "B",
+          "I'll have a few more sent up right away.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I need more pillows in my room. I like to sleep with a lot of support.",
+          true
+        ],
+        [
+          "B",
+          "We have both firm and soft options. Which would you prefer?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 793,
+    "text": "Is the hotel bar open late?",
+    "translation": "酒店酒吧开到很晚吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is the hotel bar open late?",
+          true
+        ],
+        [
+          "B",
+          "It's open until midnight on weekdays and 2 AM on weekends.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is the hotel bar open late? We want to get a drink after dinner.",
+          true
+        ],
+        [
+          "B",
+          "Yes, last call is at 1 AM. It's just past the lobby on your right.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 794,
+    "text": "Can you call me a cab?",
+    "translation": "能帮我叫辆出租车吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you call me a cab? I need to get to the train station.",
+          true
+        ],
+        [
+          "B",
+          "Of course. It should arrive in about five minutes.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you call me a cab to the airport? My flight's in two hours.",
+          true
+        ],
+        [
+          "B",
+          "I'll call one right now. Given traffic, you should leave pretty soon.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 795,
+    "text": "Where can I do my laundry?",
+    "translation": "我在哪里可以洗衣服？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Where can I do my laundry?",
+          true
+        ],
+        [
+          "B",
+          "There's a self-service laundry room on the first floor near the elevators.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Where can I do my laundry? I'm running out of clean clothes.",
+          true
+        ],
+        [
+          "B",
+          "We offer a same-day laundry service, or there's a guest laundry room on floor two.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 796,
+    "text": "The view from my room is absolutely stunning.",
+    "translation": "我房间的景色简直令人惊叹。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Good morning! How is the room?",
+          false
+        ],
+        [
+          "B",
+          "The view from my room is absolutely stunning. I can see the whole harbor.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "The view from my room is absolutely stunning. I stayed up late just watching the city lights.",
+          true
+        ],
+        [
+          "B",
+          "I'm so glad you're enjoying it! That's one of our best rooms.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 797,
+    "text": "Do you have a safe in the room for valuables?",
+    "translation": "房间里有保险箱可以存放贵重物品吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have a safe in the room for valuables?",
+          true
+        ],
+        [
+          "B",
+          "Yes, there's an electronic safe in the closet. You set your own PIN.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm traveling with some jewelry and cash. Do you have a safe in the room for valuables?",
+          true
+        ],
+        [
+          "B",
+          "There's an in-room safe and we also have a safety deposit box at the front desk.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 798,
+    "text": "Is there a complimentary breakfast in the morning?",
+    "translation": "早上有免费早餐吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a complimentary breakfast in the morning?",
+          true
+        ],
+        [
+          "B",
+          "Yes, a full buffet breakfast is included and served from 6:30 to 10:30 AM.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there a complimentary breakfast in the morning?",
+          true
+        ],
+        [
+          "B",
+          "Our premium rooms include breakfast. Your room type includes a continental spread.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 799,
+    "text": "Can I get a copy of my receipt?",
+    "translation": "我可以得到一张收据副本吗？",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get a copy of my receipt? I need it for my expense report.",
+          true
+        ],
+        [
+          "B",
+          "Of course. Would you like it emailed or printed?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I get a copy of my receipt?",
+          true
+        ],
+        [
+          "B",
+          "I'll print one right now. Can I confirm your email address as well in case you need a digital copy?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 800,
+    "text": "Thank you, I had a wonderful stay.",
+    "translation": "谢谢，我住得非常愉快。",
+    "category": "酒店住宿",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Thank you, I had a wonderful stay. The staff was incredibly kind.",
+          true
+        ],
+        [
+          "B",
+          "That means so much to us. We hope to see you again!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Thank you, I had a wonderful stay.",
+          true
+        ],
+        [
+          "B",
+          "We're so glad to hear that. Safe travels!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 801,
+    "text": "How do I get to downtown from here?",
+    "translation": "从这里怎么去市中心？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Excuse me, how do I get to downtown from here?",
+          true
+        ],
+        [
+          "B",
+          "Take the number 5 bus from across the street. It'll drop you right at City Hall.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How do I get to downtown from here?",
+          true
+        ],
+        [
+          "B",
+          "It's about a 20-minute walk, or you can grab the subway on the corner.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 802,
+    "text": "Can I get a one-way ticket to Boston?",
+    "translation": "我能买一张去波士顿的单程票吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get a one-way ticket to Boston?",
+          true
+        ],
+        [
+          "B",
+          "Sure. The next train leaves at 2:15. That'll be $48.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I get a one-way ticket to Boston on the first morning train?",
+          true
+        ],
+        [
+          "B",
+          "That's the 6:05 departure. Would you like a window seat?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 803,
+    "text": "Which subway line goes to Central Park?",
+    "translation": "哪条地铁线去中央公园？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Which subway line goes to Central Park?",
+          true
+        ],
+        [
+          "B",
+          "Take the B, C, or D train to 72nd Street. It's a short walk from there.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Which subway line goes to Central Park?",
+          true
+        ],
+        [
+          "B",
+          "The A or C line will get you there. Get off at 59th Street.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 804,
+    "text": "How much is the fare to the airport?",
+    "translation": "去机场的票价是多少？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How much is the fare to the airport?",
+          true
+        ],
+        [
+          "B",
+          "It's a flat rate of $55 from downtown, not including tip.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How much is the fare to the airport by taxi?",
+          true
+        ],
+        [
+          "B",
+          "Expect around $40 to $60 depending on traffic. The express train is only $8.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 805,
+    "text": "Is this the right bus for the museum?",
+    "translation": "这班公共汽车去博物馆吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Excuse me, is this the right bus for the museum?",
+          true
+        ],
+        [
+          "B",
+          "Yes, this goes right past it. Get off at Oak Street.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is this the right bus for the museum?",
+          true
+        ],
+        [
+          "B",
+          "No, you need the 14. This one goes in the opposite direction.",
+          false
+        ],
+        [
+          "A",
+          "Oh, thank you so much!",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 806,
+    "text": "Can you drop me off at the next corner?",
+    "translation": "能在下个路口让我下车吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Actually, can you drop me off at the next corner?",
+          true
+        ],
+        [
+          "B",
+          "Sure thing.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you drop me off at the next corner? Right in front of the coffee shop.",
+          true
+        ],
+        [
+          "B",
+          "No problem. That'll be $14.50.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 807,
+    "text": "I'd like to rent a car for the week.",
+    "translation": "我想租一辆车用一周。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like to rent a car for the week. Do you have anything midsize?",
+          true
+        ],
+        [
+          "B",
+          "We have a Toyota Camry or a Honda Accord available.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd like to rent a car for the week.",
+          true
+        ],
+        [
+          "B",
+          "Great. Do you have a valid driver's license and a credit card?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 808,
+    "text": "Do I need an international driver's license?",
+    "translation": "我需要国际驾照吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do I need an international driver's license to rent a car here?",
+          true
+        ],
+        [
+          "B",
+          "In most European countries, yes. Your home license may not be enough.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do I need an international driver's license?",
+          true
+        ],
+        [
+          "B",
+          "Not in the US or Canada, but I'd recommend getting one if you're heading to Southeast Asia.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 809,
+    "text": "Where is the nearest gas station?",
+    "translation": "最近的加油站在哪里？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "We're almost out of gas. Where is the nearest gas station?",
+          true
+        ],
+        [
+          "B",
+          "There's one about half a mile ahead on the right.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Where is the nearest gas station?",
+          true
+        ],
+        [
+          "B",
+          "Take a left at the light and you'll see a Shell station about two blocks down.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 810,
+    "text": "How long does the train ride take?",
+    "translation": "坐火车要多长时间？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How long does the train ride take to get to the city?",
+          true
+        ],
+        [
+          "B",
+          "About 45 minutes on the express, or an hour on the local.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How long does the train ride take?",
+          true
+        ],
+        [
+          "B",
+          "The direct service is two hours. If you have a connection, add another 30 minutes.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 811,
+    "text": "Is the metro easy to navigate?",
+    "translation": "地铁容易找路吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is the metro easy to navigate?",
+          true
+        ],
+        [
+          "B",
+          "Very easy! The maps are in English and the lines are color-coded.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is the metro easy to navigate? This is my first time here.",
+          true
+        ],
+        [
+          "B",
+          "Once you get the hang of it, yes. Get the transit app — it maps out your whole route.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 812,
+    "text": "Can you call an Uber for me?",
+    "translation": "能帮我叫一辆Uber吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you call an Uber for me? My phone is dead.",
+          true
+        ],
+        [
+          "B",
+          "Sure, where are you headed?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you call an Uber for me?",
+          true
+        ],
+        [
+          "B",
+          "You can use the hotel's tablet in the lobby. It has the app set up.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 813,
+    "text": "I think we're going the wrong way.",
+    "translation": "我觉得我们走错方向了。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I think we're going the wrong way. The map says we should head north.",
+          true
+        ],
+        [
+          "B",
+          "You're right. Let me make a U-turn.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I think we're going the wrong way.",
+          true
+        ],
+        [
+          "B",
+          "Are you sure? I thought the hotel was past the bridge.",
+          false
+        ],
+        [
+          "A",
+          "No, it's definitely the other direction.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 814,
+    "text": "Can you turn on the meter?",
+    "translation": "能打开计价器吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you turn on the meter?",
+          true
+        ],
+        [
+          "B",
+          "Oh, my apologies — I forgot. It's on now.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you turn on the meter? I want to make sure I'm paying the right fare.",
+          true
+        ],
+        [
+          "B",
+          "Of course. Starting now.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 815,
+    "text": "Where can I buy a transit pass?",
+    "translation": "我在哪里可以买交通卡？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Where can I buy a transit pass?",
+          true
+        ],
+        [
+          "B",
+          "At any ticket machine in the subway station or at the customer service window.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Where can I buy a transit pass? I'll be here for a week.",
+          true
+        ],
+        [
+          "B",
+          "A weekly pass is the best deal. You can get one at any metro station.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 816,
+    "text": "How many stops until the city center?",
+    "translation": "到市中心还有几站？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How many stops until the city center?",
+          true
+        ],
+        [
+          "B",
+          "Three more stops. You'll get off at Central Station.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Excuse me, how many stops until the city center?",
+          true
+        ],
+        [
+          "B",
+          "Just two. The next one is yours.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 817,
+    "text": "Is there a bike rental nearby?",
+    "translation": "附近有自行车租赁吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a bike rental nearby? I'd love to explore the city on two wheels.",
+          true
+        ],
+        [
+          "B",
+          "There's a docking station right around the corner. You can rent with the city bike app.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there a bike rental nearby?",
+          true
+        ],
+        [
+          "B",
+          "Yes, about two blocks east. They have regular bikes and e-bikes.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 818,
+    "text": "Excuse me, is this seat taken?",
+    "translation": "打扰一下，这个座位有人坐吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Excuse me, is this seat taken?",
+          true
+        ],
+        [
+          "B",
+          "No, go right ahead.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Excuse me, is this seat taken?",
+          true
+        ],
+        [
+          "B",
+          "My friend is sitting there, actually. Sorry about that.",
+          false
+        ],
+        [
+          "A",
+          "No problem, I'll find another one.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 819,
+    "text": "The traffic is terrible today.",
+    "translation": "今天交通太糟糕了。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The traffic is terrible today. Any idea what's going on?",
+          true
+        ],
+        [
+          "B",
+          "There's a street fair downtown. It's backed up for miles.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "The traffic is terrible today. We might be late.",
+          true
+        ],
+        [
+          "B",
+          "I'll take a side street. It should be faster.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 820,
+    "text": "Can you take the highway instead?",
+    "translation": "能走高速公路吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you take the highway instead? I'm in a hurry.",
+          true
+        ],
+        [
+          "B",
+          "Sure, it might be faster this time of day.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you take the highway instead? The city streets look jammed.",
+          true
+        ],
+        [
+          "B",
+          "Good call. I'll hop on I-95.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 821,
+    "text": "I missed my bus.",
+    "translation": "我错过了公共汽车。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I missed my bus. When is the next one?",
+          true
+        ],
+        [
+          "B",
+          "About 20 minutes. Number 12 stops right here.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "You look frustrated.",
+          false
+        ],
+        [
+          "B",
+          "I missed my bus by like 30 seconds.",
+          true
+        ],
+        [
+          "A",
+          "That's the worst. Want to share a cab?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 822,
+    "text": "When is the last train tonight?",
+    "translation": "今晚最后一班火车是几点？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "When is the last train tonight?",
+          true
+        ],
+        [
+          "B",
+          "The last train to Westfield leaves at 11:45 PM.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "When is the last train tonight? I don't want to miss it.",
+          true
+        ],
+        [
+          "B",
+          "12:15 AM is the final departure. You've got plenty of time.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 823,
+    "text": "Do I transfer at Union Station?",
+    "translation": "我在联合车站换乘吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do I transfer at Union Station to get to the north side?",
+          true
+        ],
+        [
+          "B",
+          "Yes, take the red line there, then switch to the blue.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do I transfer at Union Station?",
+          true
+        ],
+        [
+          "B",
+          "That depends on your destination. Where are you headed?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 824,
+    "text": "I need to get to the hospital as fast as possible.",
+    "translation": "我需要尽快赶到医院。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I need to get to the hospital as fast as possible. Please hurry.",
+          true
+        ],
+        [
+          "B",
+          "On it. Is everything okay?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I need to get to the hospital as fast as possible. My wife is in labor.",
+          true
+        ],
+        [
+          "B",
+          "I know a shortcut — we'll be there in ten minutes.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 825,
+    "text": "How much will this ride cost?",
+    "translation": "这趟车费多少钱？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How much will this ride cost? Just a rough estimate.",
+          true
+        ],
+        [
+          "B",
+          "To the downtown area, probably around $18 to $22.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Before we go — how much will this ride cost?",
+          true
+        ],
+        [
+          "B",
+          "The app shows $14. Final price depends on traffic.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 826,
+    "text": "Can I pay with a credit card in the cab?",
+    "translation": "出租车里可以用信用卡付款吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I pay with a credit card in the cab?",
+          true
+        ],
+        [
+          "B",
+          "Yes, there's a card reader in the back seat.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I don't have any cash on me. Can I pay with a credit card in the cab?",
+          true
+        ],
+        [
+          "B",
+          "No problem. Tap or swipe when we arrive.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 827,
+    "text": "Is there parking available downtown?",
+    "translation": "市中心有停车位吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there parking available downtown?",
+          true
+        ],
+        [
+          "B",
+          "There are a few garages, but it gets expensive. Street parking is hard to find on weekdays.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there parking available downtown near the convention center?",
+          true
+        ],
+        [
+          "B",
+          "Yes, there's a public garage on Fifth and Main. It's $10 for the whole day.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 828,
+    "text": "I got a parking ticket.",
+    "translation": "我被贴了罚款单。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Ugh, I got a parking ticket.",
+          true
+        ],
+        [
+          "B",
+          "How much?",
+          false
+        ],
+        [
+          "A",
+          "Sixty dollars! I was only gone 20 minutes.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I got a parking ticket. Is this street really no-parking on Tuesdays?",
+          true
+        ],
+        [
+          "B",
+          "Yes, it's for street cleaning. There are signs, but they're easy to miss.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 829,
+    "text": "My GPS isn't working.",
+    "translation": "我的GPS不工作了。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "My GPS isn't working and I have no idea where I am.",
+          true
+        ],
+        [
+          "B",
+          "Pull over and I'll look it up on my phone.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My GPS isn't working.",
+          true
+        ],
+        [
+          "B",
+          "Try turning airplane mode on and off. Sometimes that resets the signal.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 830,
+    "text": "Can you help me read this map?",
+    "translation": "您能帮我看看这张地图吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Excuse me, can you help me read this map? I'm trying to find the old quarter.",
+          true
+        ],
+        [
+          "B",
+          "Sure! You're here, and the old quarter is about three blocks northeast.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you help me read this map? It's not very clear.",
+          true
+        ],
+        [
+          "B",
+          "Of course. What are you looking for?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 831,
+    "text": "The road is closed due to construction.",
+    "translation": "道路因施工关闭了。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The road is closed due to construction. We'll have to find another route.",
+          true
+        ],
+        [
+          "B",
+          "Let me check the GPS for an alternate path.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Why is traffic not moving?",
+          false
+        ],
+        [
+          "B",
+          "The road is closed due to construction up ahead.",
+          true
+        ],
+        [
+          "A",
+          "Great. We're going to be late.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 832,
+    "text": "Is there a toll on this road?",
+    "translation": "这条路收过路费吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a toll on this road?",
+          true
+        ],
+        [
+          "B",
+          "Yes, there's a $4 toll at the bridge about two miles ahead.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there a toll on this road? I don't have any cash on me.",
+          true
+        ],
+        [
+          "B",
+          "Most toll booths take cards now. You should be fine.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 833,
+    "text": "I need to return the rental car by noon.",
+    "translation": "我需要在中午之前还租赁的车。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I need to return the rental car by noon. How far is the rental office from here?",
+          true
+        ],
+        [
+          "B",
+          "About 15 minutes without traffic. You have plenty of time.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I need to return the rental car by noon or they'll charge me for another day.",
+          true
+        ],
+        [
+          "B",
+          "Let's head out now then. We can grab breakfast on the way back.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 834,
+    "text": "Does the bus stop at Fifth Avenue?",
+    "translation": "公共汽车在第五大道停吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Does the bus stop at Fifth Avenue?",
+          true
+        ],
+        [
+          "B",
+          "Yes, it's the third stop from here.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Does the bus stop at Fifth Avenue? I need to get to the department store.",
+          true
+        ],
+        [
+          "B",
+          "It does! Tell the driver your stop and he'll let you know.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 835,
+    "text": "Could you slow down a little, please?",
+    "translation": "请您开慢一点好吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Could you slow down a little, please? The road is wet.",
+          true
+        ],
+        [
+          "B",
+          "Of course, I apologize.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Could you slow down a little, please?",
+          true
+        ],
+        [
+          "B",
+          "Sorry about that. I'll ease up. We're in no rush.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 836,
+    "text": "I need a taxi receipt for my expenses.",
+    "translation": "我需要一张出租车收据报销。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I need a taxi receipt for my expenses. Can you print one?",
+          true
+        ],
+        [
+          "B",
+          "Sure, I'll print it now. One moment.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Before I go — I need a taxi receipt for my expenses.",
+          true
+        ],
+        [
+          "B",
+          "Got it. Here you go. It has the fare, date, and my driver ID.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 837,
+    "text": "Are you available for hire?",
+    "translation": "您现在可以载客吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Are you available for hire?",
+          true
+        ],
+        [
+          "B",
+          "Yes, hop in. Where are you headed?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Excuse me, are you available for hire?",
+          true
+        ],
+        [
+          "B",
+          "I just dropped someone off, so yes! Where to?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 838,
+    "text": "Please take me to the Hilton Hotel.",
+    "translation": "请送我去希尔顿酒店。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Please take me to the Hilton Hotel on Michigan Avenue.",
+          true
+        ],
+        [
+          "B",
+          "Sure thing. Traffic's light tonight, so about 15 minutes.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Please take me to the Hilton Hotel.",
+          true
+        ],
+        [
+          "B",
+          "Which one — the downtown location or the airport?",
+          false
+        ],
+        [
+          "A",
+          "Downtown, please.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 839,
+    "text": "I'll walk from here, thanks.",
+    "translation": "我从这里步行去，谢谢。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Should I drop you at the entrance?",
+          false
+        ],
+        [
+          "B",
+          "No, I'll walk from here, thanks. I could use the fresh air.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'll walk from here, thanks. How much do I owe you?",
+          true
+        ],
+        [
+          "B",
+          "That's $11. You can tap your card right here.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 840,
+    "text": "How do I validate my ticket?",
+    "translation": "我怎么给票打印验票？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How do I validate my ticket?",
+          true
+        ],
+        [
+          "B",
+          "Stick it into the yellow machine on the platform. It stamps the date and time.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How do I validate my ticket? I don't want to get fined.",
+          true
+        ],
+        [
+          "B",
+          "There's a validator right at the entrance — just tap or insert your ticket.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 841,
+    "text": "Is there a scenic route we could take?",
+    "translation": "我们可以走风景路线吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a scenic route we could take? I'm not in a rush.",
+          true
+        ],
+        [
+          "B",
+          "We can go along the coast road. It adds about 15 minutes but the views are worth it.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there a scenic route we could take?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely. I'll take you past the old bridge and through the historic district.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 842,
+    "text": "I'd like to buy a round-trip ticket.",
+    "translation": "我想买一张往返票。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like to buy a round-trip ticket to Philadelphia.",
+          true
+        ],
+        [
+          "B",
+          "Departing today and returning when?",
+          false
+        ],
+        [
+          "A",
+          "Returning Sunday evening.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd like to buy a round-trip ticket. It's usually cheaper, right?",
+          true
+        ],
+        [
+          "B",
+          "Yes, the round-trip fare saves you about $20 compared to two one-ways.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 843,
+    "text": "Can I bring my bicycle on the train?",
+    "translation": "我可以把自行车带上火车吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I bring my bicycle on the train?",
+          true
+        ],
+        [
+          "B",
+          "Yes, but only in the designated bike car. You'll need a bike ticket, which is $5.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I bring my bicycle on the train?",
+          true
+        ],
+        [
+          "B",
+          "During peak hours, bikes aren't allowed. Off-peak is fine.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 844,
+    "text": "The escalator to the subway is broken.",
+    "translation": "通往地铁的自动扶梯坏了。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "The escalator to the subway is broken. Are there stairs nearby?",
+          true
+        ],
+        [
+          "B",
+          "Yes, head to the left exit. There's also an elevator around the corner.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Great, the escalator to the subway is broken again.",
+          true
+        ],
+        [
+          "B",
+          "I saw the elevator is working at least. It's down that way.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 845,
+    "text": "Which platform does the train to Philadelphia leave from?",
+    "translation": "去费城的火车从哪个站台出发？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Which platform does the train to Philadelphia leave from?",
+          true
+        ],
+        [
+          "B",
+          "Platform 7. You'd better hurry — it departs in eight minutes.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Which platform does the train to Philadelphia leave from?",
+          true
+        ],
+        [
+          "B",
+          "Check the board. It usually alternates between 4 and 6 depending on the day.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 846,
+    "text": "My car broke down on the highway.",
+    "translation": "我的车在高速公路上抛锚了。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "My car broke down on the highway. I'm on the shoulder near mile marker 42.",
+          true
+        ],
+        [
+          "B",
+          "Stay in your car and turn on your hazard lights. I'll send a tow truck.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "My car broke down on the highway and I don't know what to do.",
+          true
+        ],
+        [
+          "B",
+          "Call roadside assistance. Do you have AAA or a rental insurance plan?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 847,
+    "text": "Can I get roadside assistance?",
+    "translation": "我能得到道路救援吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get roadside assistance? My tire blew out.",
+          true
+        ],
+        [
+          "B",
+          "Yes, are you a member? If so, help will be there within 45 minutes.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I get roadside assistance?",
+          true
+        ],
+        [
+          "B",
+          "Of course. Can you give me your location and the nature of the problem?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 848,
+    "text": "Is there a ferry to the island?",
+    "translation": "有去那个岛的渡轮吗？",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a ferry to the island?",
+          true
+        ],
+        [
+          "B",
+          "Yes, it runs every two hours from the main pier. First departure at 8 AM.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there a ferry to the island? I want to visit the lighthouse.",
+          true
+        ],
+        [
+          "B",
+          "There is! It's about a 40-minute crossing. Buy tickets at the dock.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 849,
+    "text": "I need directions to the convention center.",
+    "translation": "我需要去会议中心的路线。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I need directions to the convention center.",
+          true
+        ],
+        [
+          "B",
+          "Head straight on this road for about half a mile, then turn left at the light.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I need directions to the convention center. Is it walkable from here?",
+          true
+        ],
+        [
+          "B",
+          "It's about a 15-minute walk, or a five-minute cab ride.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 850,
+    "text": "Let me know when we arrive.",
+    "translation": "到了请告诉我。",
+    "category": "交通出行",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm going to close my eyes for a bit. Let me know when we arrive.",
+          true
+        ],
+        [
+          "B",
+          "Sure, I'll wake you up.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Let me know when we arrive. I want to take a picture of the skyline as we pull in.",
+          true
+        ],
+        [
+          "B",
+          "Will do. It's about 20 minutes out.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 851,
+    "text": "What time does the museum open?",
+    "translation": "博物馆几点开门？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What time does the museum open?",
+          true
+        ],
+        [
+          "B",
+          "It opens at 9 AM Tuesday through Sunday. It's closed on Mondays.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What time does the museum open? We want to be there first thing.",
+          true
+        ],
+        [
+          "B",
+          "Doors open at 10 AM. I'd recommend arriving early — it gets crowded.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 852,
+    "text": "How much is the admission fee?",
+    "translation": "门票多少钱？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How much is the admission fee?",
+          true
+        ],
+        [
+          "B",
+          "$22 for adults and $15 for children under 12.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How much is the admission fee for the botanical garden?",
+          true
+        ],
+        [
+          "B",
+          "It's free! Though they ask for a small donation at the entrance.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 853,
+    "text": "Do you offer student discounts?",
+    "translation": "有学生折扣吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you offer student discounts?",
+          true
+        ],
+        [
+          "B",
+          "Yes, students with a valid ID get 30% off the regular price.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you offer student discounts?",
+          true
+        ],
+        [
+          "B",
+          "We do! It's $12 with a student ID instead of $20.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 854,
+    "text": "Is photography allowed inside?",
+    "translation": "里面允许拍照吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is photography allowed inside?",
+          true
+        ],
+        [
+          "B",
+          "Personal photos are fine, but no flash and no tripods.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is photography allowed inside the gallery?",
+          true
+        ],
+        [
+          "B",
+          "Some exhibits allow it. You'll see signs indicating where it's permitted.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 855,
+    "text": "Can you take a photo of us?",
+    "translation": "您能帮我们拍张照吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Excuse me, can you take a photo of us?",
+          true
+        ],
+        [
+          "B",
+          "Of course! Just smile — say cheese!",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We'd love to have a picture in front of the fountain. Can you take a photo of us?",
+          true
+        ],
+        [
+          "B",
+          "Happy to! Should I take a few so you can choose the best one?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 856,
+    "text": "Where is the gift shop?",
+    "translation": "礼品店在哪里？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Where is the gift shop?",
+          true
+        ],
+        [
+          "B",
+          "It's on the ground floor near the main exit.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Where is the gift shop? I want to get some souvenirs.",
+          true
+        ],
+        [
+          "B",
+          "Follow the signs — it's right after the last exhibit hall.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 857,
+    "text": "What are the must-see attractions here?",
+    "translation": "这里有哪些必看的景点？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What are the must-see attractions here?",
+          true
+        ],
+        [
+          "B",
+          "The old cathedral, the harbor market, and the botanical garden are all worth your time.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "We only have one day. What are the must-see attractions here?",
+          true
+        ],
+        [
+          "B",
+          "The castle is a must. And don't miss the sunset from the hilltop — it's incredible.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 858,
+    "text": "Do you have a map of the city?",
+    "translation": "您有这座城市的地图吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have a map of the city?",
+          true
+        ],
+        [
+          "B",
+          "Yes! Here's a free one with all the main sights marked.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you have a map of the city? We just arrived and don't know our way around.",
+          true
+        ],
+        [
+          "B",
+          "Of course. There's also a QR code on the back for the digital version.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 859,
+    "text": "How far is it to the beach?",
+    "translation": "距离海滩有多远？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How far is it to the beach?",
+          true
+        ],
+        [
+          "B",
+          "About two miles. You can take the number 7 bus or walk in about 40 minutes.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How far is it to the beach from the hotel?",
+          true
+        ],
+        [
+          "B",
+          "It's just a ten-minute walk. Head south on Ocean Drive.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 860,
+    "text": "Is this area safe to walk around at night?",
+    "translation": "这个地区晚上走路安全吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is this area safe to walk around at night?",
+          true
+        ],
+        [
+          "B",
+          "Yes, it's generally quite safe. Just stick to the main streets and stay aware of your surroundings.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is this area safe to walk around at night?",
+          true
+        ],
+        [
+          "B",
+          "I'd avoid the blocks past the canal after dark, but the main square is fine.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 861,
+    "text": "Can I get a guided tour?",
+    "translation": "我能参加导游游览吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get a guided tour?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely. The next one starts in 20 minutes. It lasts about 90 minutes.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I get a guided tour in English?",
+          true
+        ],
+        [
+          "B",
+          "Yes, we have English tours twice a day — at 10 AM and 2 PM.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 862,
+    "text": "Where can I buy souvenirs?",
+    "translation": "我在哪里可以买纪念品？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Where can I buy souvenirs?",
+          true
+        ],
+        [
+          "B",
+          "There are vendors along the main promenade, and the market on Saturday is great.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Where can I buy souvenirs that aren't mass-produced?",
+          true
+        ],
+        [
+          "B",
+          "Try the artisan market on the east side. The work there is all locally handmade.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 863,
+    "text": "Is there an audio guide available?",
+    "translation": "有语音导览可以用吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there an audio guide available?",
+          true
+        ],
+        [
+          "B",
+          "Yes, you can rent one at the ticket desk for $5. It's available in 12 languages.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there an audio guide available? I'd love more context on the exhibits.",
+          true
+        ],
+        [
+          "B",
+          "There's a free app you can download. It works throughout the whole museum.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 864,
+    "text": "What's the best time to visit the falls?",
+    "translation": "参观瀑布的最佳时间是什么时候？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's the best time to visit the falls?",
+          true
+        ],
+        [
+          "B",
+          "Early morning on weekdays — fewer crowds and beautiful light for photos.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What's the best time to visit the falls?",
+          true
+        ],
+        [
+          "B",
+          "Late spring when the snowmelt peaks. The water volume is absolutely spectacular.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 865,
+    "text": "How long does the tour last?",
+    "translation": "游览需要多长时间？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How long does the tour last?",
+          true
+        ],
+        [
+          "B",
+          "About two hours, including a stop at the viewing platform.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How long does the tour last? We have dinner reservations at 7.",
+          true
+        ],
+        [
+          "B",
+          "It's 90 minutes, so you'll be back in plenty of time.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 866,
+    "text": "Is this item handmade?",
+    "translation": "这个物品是手工制作的吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is this item handmade?",
+          true
+        ],
+        [
+          "B",
+          "Yes, every piece is made by local artisans in the village.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is this item handmade?",
+          true
+        ],
+        [
+          "B",
+          "It is! The weaving pattern is traditional to this region. Takes about a week to make one.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 867,
+    "text": "How much does this cost?",
+    "translation": "这个多少钱？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How much does this cost?",
+          true
+        ],
+        [
+          "B",
+          "That one's $35.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How much does this cost? There's no price tag on it.",
+          true
+        ],
+        [
+          "B",
+          "Let me look it up. That scarf is $48.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 868,
+    "text": "Do you have this in a different size?",
+    "translation": "这个有不同尺寸吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have this in a different size? I need a large.",
+          true
+        ],
+        [
+          "B",
+          "Let me check the back. Yes, I have one large left.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you have this in a different size?",
+          true
+        ],
+        [
+          "B",
+          "We have small, medium, and extra-large. The medium is sold out.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 869,
+    "text": "Can I try this on?",
+    "translation": "我可以试穿吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I try this on?",
+          true
+        ],
+        [
+          "B",
+          "Of course! The fitting rooms are in the back on the left.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I try this on?",
+          true
+        ],
+        [
+          "B",
+          "Go ahead. Just let me remove the security tag.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 870,
+    "text": "Do you accept credit cards?",
+    "translation": "你们接受信用卡吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you accept credit cards?",
+          true
+        ],
+        [
+          "B",
+          "Yes, we take Visa, Mastercard, and American Express.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you accept credit cards? I ran out of cash.",
+          true
+        ],
+        [
+          "B",
+          "We do — contactless payment works too.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 871,
+    "text": "Can you give me a discount?",
+    "translation": "您能给我打个折扣吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm buying three of these. Can you give me a discount?",
+          true
+        ],
+        [
+          "B",
+          "I can do 10% off if you're buying three or more.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you give me a discount? I'm a loyal customer.",
+          true
+        ],
+        [
+          "B",
+          "I appreciate that! I can knock off $5, but that's the best I can do.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 872,
+    "text": "Is this tax-free?",
+    "translation": "这个免税吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is this tax-free?",
+          true
+        ],
+        [
+          "B",
+          "If you're a tourist, you can claim a VAT refund at the airport.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is this tax-free?",
+          true
+        ],
+        [
+          "B",
+          "Food items are tax-exempt, but clothing is not.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 873,
+    "text": "I'd like to return this item.",
+    "translation": "我想退回这件商品。",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd like to return this item. It has a defect.",
+          true
+        ],
+        [
+          "B",
+          "I'm sorry about that. Do you have your receipt?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'd like to return this item. I bought it yesterday and it doesn't fit.",
+          true
+        ],
+        [
+          "B",
+          "No problem. Would you like a refund or an exchange?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 874,
+    "text": "Do you ship internationally?",
+    "translation": "你们做国际配送吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you ship internationally? I live in Japan.",
+          true
+        ],
+        [
+          "B",
+          "Yes, international shipping usually takes 10 to 14 business days.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you ship internationally?",
+          true
+        ],
+        [
+          "B",
+          "We do, but there may be customs fees depending on your country.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 875,
+    "text": "Can you wrap this as a gift?",
+    "translation": "您能把这个包装成礼物吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you wrap this as a gift?",
+          true
+        ],
+        [
+          "B",
+          "Of course! We have a few paper options — which do you prefer?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you wrap this as a gift? It's for my sister's birthday.",
+          true
+        ],
+        [
+          "B",
+          "Sure! Would you like a ribbon on it too?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 876,
+    "text": "I'm just browsing, thanks.",
+    "translation": "我只是随便看看，谢谢。",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I help you find anything today?",
+          false
+        ],
+        [
+          "B",
+          "I'm just browsing, thanks.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "Looking for anything in particular?",
+          false
+        ],
+        [
+          "B",
+          "I'm just browsing, thanks. I'll let you know if I need help.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 877,
+    "text": "Where is the changing room?",
+    "translation": "更衣室在哪里？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Where is the changing room?",
+          true
+        ],
+        [
+          "B",
+          "Head to the back of the store and turn right. There are five rooms available.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Where is the changing room? I'd like to try this on.",
+          true
+        ],
+        [
+          "B",
+          "Right this way. I'll start a fitting room for you.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 878,
+    "text": "This is a great deal.",
+    "translation": "这个价格很划算。",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "This is a great deal. I can't believe it's only $15.",
+          true
+        ],
+        [
+          "B",
+          "It's end-of-season clearance. Everything is marked down.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Should I get it?",
+          false
+        ],
+        [
+          "B",
+          "This is a great deal. You'd pay double for this back home.",
+          true
+        ],
+        [
+          "A",
+          "You're right, I'll take it.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 879,
+    "text": "I'll take two of these.",
+    "translation": "这个我要两个。",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'll take two of these. They'd make perfect gifts.",
+          true
+        ],
+        [
+          "B",
+          "Great choice! I'll ring those up for you.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How many would you like?",
+          false
+        ],
+        [
+          "B",
+          "I'll take two of these.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 880,
+    "text": "Do you have anything cheaper?",
+    "translation": "有更便宜的吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have anything cheaper? This is a bit out of my budget.",
+          true
+        ],
+        [
+          "B",
+          "We have a similar style in a different fabric that's about 20% less.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you have anything cheaper?",
+          true
+        ],
+        [
+          "B",
+          "These over here start at $10. Same quality, simpler design.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 881,
+    "text": "What's the landmark everyone talks about?",
+    "translation": "大家都在说的那个地标是什么？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's the landmark everyone talks about here?",
+          true
+        ],
+        [
+          "B",
+          "The old lighthouse. It's been there for over 200 years and the view from the top is stunning.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What's the landmark everyone talks about?",
+          true
+        ],
+        [
+          "B",
+          "You have to see the arch. It's the symbol of this city — iconic.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 882,
+    "text": "The view from the top is breathtaking.",
+    "translation": "从顶上看下去的风景令人窒息。",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Was it worth the climb?",
+          false
+        ],
+        [
+          "B",
+          "Absolutely. The view from the top is breathtaking. You can see the whole coastline.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "The view from the top is breathtaking. I could stay up here all day.",
+          true
+        ],
+        [
+          "B",
+          "I know! This might be the best spot in the whole city.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 883,
+    "text": "I got totally lost in the old town.",
+    "translation": "我在老城区迷路了。",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How was your afternoon?",
+          false
+        ],
+        [
+          "B",
+          "I got totally lost in the old town. But honestly, it was kind of magical.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "I got totally lost in the old town. The streets all look the same.",
+          true
+        ],
+        [
+          "B",
+          "That happens to everyone! Did you find your way back eventually?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 884,
+    "text": "Is there a local market I should check out?",
+    "translation": "有我应该去看看的当地市场吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is there a local market I should check out?",
+          true
+        ],
+        [
+          "B",
+          "The Sunday farmers market on Elm Street is amazing — fresh produce and great street food.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is there a local market I should check out? I love that kind of thing.",
+          true
+        ],
+        [
+          "B",
+          "The night market near the river is incredible. Go after 7 PM.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 885,
+    "text": "What's the best neighborhood for shopping?",
+    "translation": "购物最好的街区是哪里？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "What's the best neighborhood for shopping?",
+          true
+        ],
+        [
+          "B",
+          "The Garment District for fashion, and the Old Port for handmade goods.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "What's the best neighborhood for shopping? We're looking for local brands.",
+          true
+        ],
+        [
+          "B",
+          "The arts district has a ton of independent boutiques. That's your best bet.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 886,
+    "text": "This place is way more crowded than I expected.",
+    "translation": "这个地方比我预期的要拥挤得多。",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "This place is way more crowded than I expected.",
+          true
+        ],
+        [
+          "B",
+          "It's peak season. Come back on a weekday morning and it's totally different.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "This place is way more crowded than I expected. I can barely move.",
+          true
+        ],
+        [
+          "B",
+          "Yeah, it's always like this on weekends. Want to try the side entrance?",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 887,
+    "text": "Can I get a receipt?",
+    "translation": "我能要张收据吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I get a receipt?",
+          true
+        ],
+        [
+          "B",
+          "Of course! Would you like a paper receipt or should I email it to you?",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I get a receipt? I might need to return this.",
+          true
+        ],
+        [
+          "B",
+          "Here you go. Keep it — returns are accepted within 30 days.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 888,
+    "text": "Do you have a loyalty program?",
+    "translation": "你们有会员积分计划吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Do you have a loyalty program?",
+          true
+        ],
+        [
+          "B",
+          "Yes! Sign up today and you'll get 10% off your first purchase.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Do you have a loyalty program? I'm here every time I visit the city.",
+          true
+        ],
+        [
+          "B",
+          "We do. You earn points on every purchase and can redeem them for discounts.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 889,
+    "text": "Is this the original or a replica?",
+    "translation": "这是真品还是复制品？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is this the original or a replica?",
+          true
+        ],
+        [
+          "B",
+          "It's a licensed replica. The original is in the national museum.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is this the original or a replica?",
+          true
+        ],
+        [
+          "B",
+          "This is an original hand-carved piece. The replicas are on the shelf over there.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 890,
+    "text": "Where should I go for the best local food?",
+    "translation": "我应该去哪里吃最好的当地食物？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Where should I go for the best local food?",
+          true
+        ],
+        [
+          "B",
+          "Skip the touristy spots and head to the market on Canal Street. Incredible stuff.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Where should I go for the best local food? We want something authentic.",
+          true
+        ],
+        [
+          "B",
+          "The neighborhood joints near the fish dock are amazing and dirt cheap.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 891,
+    "text": "Can you point me to the nearest ATM?",
+    "translation": "您能告诉我最近的ATM在哪里吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can you point me to the nearest ATM?",
+          true
+        ],
+        [
+          "B",
+          "There's one right around the corner in the pharmacy.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can you point me to the nearest ATM?",
+          true
+        ],
+        [
+          "B",
+          "Down this street, left at the light. You'll see a bank on the corner.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 892,
+    "text": "The botanical garden was absolutely beautiful.",
+    "translation": "植物园美极了。",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How was the botanical garden?",
+          false
+        ],
+        [
+          "B",
+          "The botanical garden was absolutely beautiful. The orchid exhibit was my favorite.",
+          true
+        ]
+      ],
+      [
+        [
+          "A",
+          "The botanical garden was absolutely beautiful. I took about 200 photos.",
+          true
+        ],
+        [
+          "B",
+          "Right? The rose section in spring is something else.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 893,
+    "text": "How do I get back to the main square?",
+    "translation": "我怎么回到主广场？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "How do I get back to the main square?",
+          true
+        ],
+        [
+          "B",
+          "Walk straight down this road for about five minutes and you'll see the fountain.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "I'm completely turned around. How do I get back to the main square?",
+          true
+        ],
+        [
+          "B",
+          "Turn left at the church, go past the market, and you're there.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 894,
+    "text": "Is the castle open to the public?",
+    "translation": "城堡对公众开放吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Is the castle open to the public?",
+          true
+        ],
+        [
+          "B",
+          "Yes, it's open daily from 9 AM to 5 PM. Admission is $12.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Is the castle open to the public?",
+          true
+        ],
+        [
+          "B",
+          "It is, though the east wing is under restoration. The main hall and grounds are fully accessible.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 895,
+    "text": "This street art is incredible.",
+    "translation": "这幅街头艺术作品太令人难以置信了。",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "This street art is incredible. Do you know who the artist is?",
+          true
+        ],
+        [
+          "B",
+          "A local collective called the Urban Canvas Project. They've been doing this for years.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "This street art is incredible.",
+          true
+        ],
+        [
+          "B",
+          "I know! This whole neighborhood has become an open-air gallery.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 896,
+    "text": "I'd love to see the sunset from up here.",
+    "translation": "我很想在这里看日落。",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'd love to see the sunset from up here.",
+          true
+        ],
+        [
+          "B",
+          "We have about an hour. It's worth the wait — the sky turns every shade of orange.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Should we head back down?",
+          false
+        ],
+        [
+          "B",
+          "Not yet. I'd love to see the sunset from up here.",
+          true
+        ],
+        [
+          "A",
+          "Agreed. Let's stay a little longer.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 897,
+    "text": "Can I haggle at this market?",
+    "translation": "在这个市场可以讨价还价吗？",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "Can I haggle at this market?",
+          true
+        ],
+        [
+          "B",
+          "Absolutely. Most vendors expect it. Start at about half the asking price.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I haggle at this market?",
+          true
+        ],
+        [
+          "B",
+          "The produce stalls are fixed price, but the crafts section is totally open to negotiation.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 898,
+    "text": "I'm looking for something locally made.",
+    "translation": "我在找当地制造的东西。",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I'm looking for something locally made. I don't want mass-produced stuff.",
+          true
+        ],
+        [
+          "B",
+          "Then you want the artisan section in the back. Everything there is handcrafted.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Can I help you?",
+          false
+        ],
+        [
+          "B",
+          "I'm looking for something locally made — something unique to this region.",
+          true
+        ],
+        [
+          "A",
+          "These ceramics are all made by potters in the village nearby.",
+          false
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 899,
+    "text": "This trip has been absolutely amazing.",
+    "translation": "这次旅行真是太棒了。",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "This trip has been absolutely amazing. I don't want to go home.",
+          true
+        ],
+        [
+          "B",
+          "Same here. We have to come back next year.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "How has the trip been so far?",
+          false
+        ],
+        [
+          "B",
+          "This trip has been absolutely amazing. Every day has been better than the last.",
+          true
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 900,
+    "text": "I can't wait to come back here someday.",
+    "translation": "我迫不及待地想有朝一日再来这里。",
+    "category": "观光购物",
+    "dialogues": [
+      [
+        [
+          "A",
+          "I can't wait to come back here someday.",
+          true
+        ],
+        [
+          "B",
+          "You should! There's so much more to explore.",
+          false
+        ]
+      ],
+      [
+        [
+          "A",
+          "Are you sad to be leaving?",
+          false
+        ],
+        [
+          "B",
+          "Honestly, yes. I can't wait to come back here someday.",
+          true
+        ],
+        [
+          "A",
+          "Me too. This city really gets under your skin.",
+          false
+        ]
+      ]
+    ]
+  }
+]
